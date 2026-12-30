@@ -23,5 +23,5 @@ jobs:
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: |
           python scripts/discover_books.py --output dist/popularity.json
-          python scripts/build_catalog.py --popularity dist/popularity.json --asset-base "https://github.com/${{ github.repository }}/releases/download/library-v1"
-          python scripts/prepare_release.py --tag library-v1
+          python scripts/build_catalog.py --popularity dist/popularity.json --asset-base "https://github.com/${{ github.repository }}/releases/download/library-v2"
+          python scripts/prepare_release.py --tag library-v2

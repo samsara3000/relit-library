@@ -144,6 +144,16 @@ def parse_html(data, rule):
     else:
         doc = etree.fromstring(data, PARSER)
     title = doc.xpath('string(//*[local-name()="title"])').strip()
+    for item in doc.xpath(rule.get("heading_xpath", "/*[false()]")):
+        item.tag = "h2"
+    for item in doc.xpath(rule.get("remove_xpath", "/*[false()]")):
+        previous = item.getprevious()
+        if previous is not None:
+            previous.tail = (previous.tail or "") + (item.tail or "")
+        else:
+            parent = item.getparent()
+            parent.text = (parent.text or "") + (item.tail or "")
+        item.getparent().remove(item)
     roots = doc.xpath(rule["xpath"])
     if not roots:
         raise ValueError(f"Раздел не найден: {title}")

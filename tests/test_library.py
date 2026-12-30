@@ -8,7 +8,7 @@ from zipfile import ZipFile
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from build_catalog import approved, check_book, compress, decompress, load, parse_source, schema
+from build_catalog import approved, check_book, compress, decompress, load, parse_html, parse_source, schema
 from discover_books import aggregate, matching_ids
 from prepare_release import stage_release
 
@@ -76,6 +76,13 @@ class LibraryTests(unittest.TestCase):
             self.assertGreater(check_book(book, entry), 40)
             self.assertIn("<em>сохраняется курсив</em>", book["chapters"][0]["html"])
             self.assertIn('<p>Строка первая.</p><p>Строка вторая.</p>', book["chapters"][0]["html"])
+
+    def test_edition_markup_preserves_text_after_line_number(self):
+        source = b'<html><title>Title</title><body><div class="chapter">I</div><p>First <span class="linenum">100</span>second.</p></body></html>'
+        rule = {"xpath": "//body/*", "heading_xpath": "//div[@class='chapter']",
+                "remove_xpath": "//span[@class='linenum']"}
+        chapter = parse_html(source, rule)
+        self.assertEqual(chapter["html"], "<h2>I</h2><p>First second.</p>")
 
     def test_rights_gate(self):
         entry = self.entry()
