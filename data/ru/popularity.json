@@ -1,0 +1,2172 @@
+{
+  "territory": "RU",
+  "method": "weighted_reciprocal_rank",
+  "coverage": "Доступные открытые наблюдения российских сервисов",
+  "found": 106,
+  "sources": [
+    {
+      "id": "kion-autumn",
+      "url": "https://stroki.mts.ru/selections/top-100-knig-oseni-2610",
+      "signal": "platform_popularity",
+      "description": "Топ-100 книг осени — открытая часть списка текстовых книг",
+      "observed": 18,
+      "reported_total": 88
+    },
+    {
+      "id": "kion-january",
+      "url": "https://stroki.mts.ru/selections/top-knig-yanvarya-2656",
+      "signal": "platform_popularity",
+      "description": "Топ книг января — открытая часть списка текстовых книг",
+      "observed": 18,
+      "reported_total": 45
+    },
+    {
+      "id": "kion-july",
+      "url": "https://stroki.mts.ru/selections/top-knig-iyulya-1939",
+      "signal": "platform_popularity",
+      "description": "Топ книг июля — открытая часть списка текстовых книг",
+      "observed": 18,
+      "reported_total": 38
+    },
+    {
+      "id": "kion-mix",
+      "url": "https://stroki.mts.ru/selections/populyarnoye-2417",
+      "signal": "platform_popularity",
+      "description": "Популярное — открытая часть списка текстовых книг",
+      "observed": 18,
+      "reported_total": 19
+    },
+    {
+      "id": "kion-older",
+      "url": "https://stroki.mts.ru/selections/top-20-knig-goda-2403",
+      "signal": "platform_popularity",
+      "description": "Топ-20 книг года — открытая часть списка текстовых книг",
+      "observed": 18,
+      "reported_total": 19
+    },
+    {
+      "id": "kion-ongoing",
+      "url": "https://stroki.mts.ru/selections/populyarnoye-336",
+      "signal": "platform_popularity",
+      "description": "Популярное — открытая часть списка текстовых книг",
+      "observed": 18,
+      "reported_total": 650
+    },
+    {
+      "id": "kion-popular",
+      "url": "https://stroki.mts.ru/selections/populyarnyye-knigi-1261",
+      "signal": "platform_popularity",
+      "description": "Популярные книги — открытая часть списка текстовых книг",
+      "observed": 18,
+      "reported_total": 69
+    },
+    {
+      "id": "kion-read",
+      "url": "https://stroki.mts.ru/selections/top-10-knig-1324",
+      "signal": "reported_reading",
+      "description": "Топ-10 книг — открытая часть списка текстовых книг",
+      "observed": 9,
+      "reported_total": 9
+    },
+    {
+      "id": "kion-summer25",
+      "url": "https://stroki.mts.ru/selections/top-knig-leta-2541",
+      "signal": "platform_popularity",
+      "description": "Топ книг лета — открытая часть списка текстовых книг",
+      "observed": 18,
+      "reported_total": 28
+    },
+    {
+      "id": "kion-summer26",
+      "url": "https://stroki.mts.ru/selections/top-knig-leta-2854",
+      "signal": "platform_popularity",
+      "description": "Топ книг лета — открытая часть списка текстовых книг",
+      "observed": 18,
+      "reported_total": 30
+    },
+    {
+      "id": "kion",
+      "url": "https://stroki.mts.ru/selections/top-knig-2025-goda-2629",
+      "signal": "platform_popularity",
+      "description": "Топ книг 2025 года — открытая часть списка текстовых книг",
+      "observed": 18,
+      "reported_total": 23
+    },
+    {
+      "id": "kion-read-summer-2024",
+      "url": "https://stroki.mts.ru/articles/top-10-knig-leta-2024-v-strokakh-samoye-populyarnoye-1675",
+      "signal": "reported_reading",
+      "description": "Рейтинг по фактическому чтению летом 2024 года",
+      "observed": 10,
+      "reported_total": 10
+    },
+    {
+      "id": "yandex-2025-rbu",
+      "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56",
+      "signal": "platform_popularity",
+      "description": "Данные Яндекс Книг в отчёте Российского книжного союза, 2025, таблица 15",
+      "observed": 10,
+      "reported_total": 10
+    },
+    {
+      "id": "litres-ratings",
+      "url": "https://www.litres.ru/journal/top-knig-po-otsenkam-chitatelei-za-2025-god/",
+      "signal": "reader_ratings",
+      "description": "Открытые карточки текстовых книг в рейтинге Литрес по оценкам читателей 2025 года",
+      "observed": 7,
+      "reported_total": null
+    }
+  ],
+  "priority": [
+    {
+      "title": "Думай медленно... Решай быстро",
+      "author": "Даниэль Канеман",
+      "url": "https://stroki.mts.ru/book/dumay-medlenno-reshay-bystro-39912",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 1,
+          "url": "https://stroki.mts.ru/book/dumay-medlenno-reshay-bystro-39912"
+        },
+        {
+          "source": "kion-january",
+          "position": 1,
+          "url": "https://stroki.mts.ru/book/dumay-medlenno-reshay-bystro-39912"
+        },
+        {
+          "source": "kion-july",
+          "position": 1,
+          "url": "https://stroki.mts.ru/book/dumay-medlenno-reshay-bystro-39912"
+        },
+        {
+          "source": "kion-older",
+          "position": 1,
+          "url": "https://stroki.mts.ru/book/dumay-medlenno-reshay-bystro-39912"
+        },
+        {
+          "source": "kion-summer26",
+          "position": 2,
+          "url": "https://stroki.mts.ru/book/dumay-medlenno-reshay-bystro-39912"
+        },
+        {
+          "source": "kion",
+          "position": 1,
+          "url": "https://stroki.mts.ru/book/dumay-medlenno-reshay-bystro-39912"
+        },
+        {
+          "source": "kion-read-summer-2024",
+          "position": 2,
+          "url": "https://stroki.mts.ru/articles/top-10-knig-leta-2024-v-strokakh-samoye-populyarnoye-1675"
+        },
+        {
+          "source": "litres-ratings",
+          "position": 4,
+          "url": "https://www.litres.ru/book/daniel-kaneman/dumay-medlenno-reshay-bystro-6444517/"
+        }
+      ],
+      "score": 0.79058442,
+      "rank": 1
+    },
+    {
+      "title": "Мастер и Маргарита",
+      "author": "Михаил Булгаков",
+      "url": "https://stroki.mts.ru/book/master-i-margarita-237557",
+      "work_id": "bulgakov-master-and-margarita",
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 3,
+          "url": "https://stroki.mts.ru/book/master-i-margarita-237557"
+        },
+        {
+          "source": "kion-january",
+          "position": 3,
+          "url": "https://stroki.mts.ru/book/master-i-margarita-237557"
+        },
+        {
+          "source": "kion-july",
+          "position": 2,
+          "url": "https://stroki.mts.ru/book/master-i-margarita-237557"
+        },
+        {
+          "source": "kion-older",
+          "position": 2,
+          "url": "https://stroki.mts.ru/book/master-i-margarita-237557"
+        },
+        {
+          "source": "kion-summer25",
+          "position": 2,
+          "url": "https://stroki.mts.ru/book/master-i-margarita-237557"
+        },
+        {
+          "source": "kion-summer26",
+          "position": 4,
+          "url": "https://stroki.mts.ru/book/master-i-margarita-237557"
+        },
+        {
+          "source": "kion",
+          "position": 3,
+          "url": "https://stroki.mts.ru/book/master-i-margarita-237557"
+        },
+        {
+          "source": "yandex-2025-rbu",
+          "position": 2,
+          "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56"
+        }
+      ],
+      "score": 0.70783926,
+      "rank": 2
+    },
+    {
+      "title": "К себе нежно. Книга о том, как ценить и беречь себя",
+      "author": "Ольга Примаченко",
+      "url": "https://stroki.mts.ru/book/k-sebe-nezhno-kniga-o-tom-kak-tsenit-i-berech-sebya-22019",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 6,
+          "url": "https://stroki.mts.ru/book/k-sebe-nezhno-kniga-o-tom-kak-tsenit-i-berech-sebya-22019"
+        },
+        {
+          "source": "kion-january",
+          "position": 6,
+          "url": "https://stroki.mts.ru/book/k-sebe-nezhno-kniga-o-tom-kak-tsenit-i-berech-sebya-22019"
+        },
+        {
+          "source": "kion-july",
+          "position": 4,
+          "url": "https://stroki.mts.ru/book/k-sebe-nezhno-kniga-o-tom-kak-tsenit-i-berech-sebya-22019"
+        },
+        {
+          "source": "kion-ongoing",
+          "position": 2,
+          "url": "https://stroki.mts.ru/book/k-sebe-nezhno-kniga-o-tom-kak-tsenit-i-berech-sebya-22019"
+        },
+        {
+          "source": "kion-read",
+          "position": 1,
+          "url": "https://stroki.mts.ru/book/k-sebe-nezhno-kniga-o-tom-kak-tsenit-i-berech-sebya-22019"
+        },
+        {
+          "source": "kion-summer26",
+          "position": 6,
+          "url": "https://stroki.mts.ru/book/k-sebe-nezhno-kniga-o-tom-kak-tsenit-i-berech-sebya-22019"
+        },
+        {
+          "source": "kion",
+          "position": 6,
+          "url": "https://stroki.mts.ru/book/k-sebe-nezhno-kniga-o-tom-kak-tsenit-i-berech-sebya-22019"
+        }
+      ],
+      "score": 0.67241092,
+      "rank": 3
+    },
+    {
+      "title": "Бог всегда путешествует инкогнито",
+      "author": "Лоран Гунель",
+      "url": "https://stroki.mts.ru/book/bog-vsegda-puteshestvuyet-inkognito-28679",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 2,
+          "url": "https://stroki.mts.ru/book/bog-vsegda-puteshestvuyet-inkognito-28679"
+        },
+        {
+          "source": "kion-january",
+          "position": 2,
+          "url": "https://stroki.mts.ru/book/bog-vsegda-puteshestvuyet-inkognito-28679"
+        },
+        {
+          "source": "kion-summer25",
+          "position": 1,
+          "url": "https://stroki.mts.ru/book/bog-vsegda-puteshestvuyet-inkognito-28679"
+        },
+        {
+          "source": "kion-summer26",
+          "position": 3,
+          "url": "https://stroki.mts.ru/book/bog-vsegda-puteshestvuyet-inkognito-28679"
+        },
+        {
+          "source": "kion",
+          "position": 2,
+          "url": "https://stroki.mts.ru/book/bog-vsegda-puteshestvuyet-inkognito-28679"
+        },
+        {
+          "source": "yandex-2025-rbu",
+          "position": 7,
+          "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56"
+        },
+        {
+          "source": "litres-ratings",
+          "position": 7,
+          "url": "https://www.litres.ru/book/loran-gunel/bog-vsegda-puteshestvuet-inkognito-38682472/"
+        }
+      ],
+      "score": 0.566033,
+      "rank": 4
+    },
+    {
+      "title": "Анна Каренина",
+      "author": "Лев Толстой",
+      "url": "https://stroki.mts.ru/book/anna-karenina-6610",
+      "work_id": "tolstoy-anna-karenina",
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 17,
+          "url": "https://stroki.mts.ru/book/anna-karenina-6610"
+        },
+        {
+          "source": "kion-january",
+          "position": 14,
+          "url": "https://stroki.mts.ru/book/anna-karenina-6610"
+        },
+        {
+          "source": "kion-july",
+          "position": 7,
+          "url": "https://stroki.mts.ru/book/anna-karenina-6610"
+        },
+        {
+          "source": "kion-older",
+          "position": 8,
+          "url": "https://stroki.mts.ru/book/anna-karenina-6610"
+        },
+        {
+          "source": "kion-popular",
+          "position": 2,
+          "url": "https://stroki.mts.ru/book/anna-karenina-6610"
+        },
+        {
+          "source": "kion-summer25",
+          "position": 11,
+          "url": "https://stroki.mts.ru/book/anna-karenina-6610"
+        },
+        {
+          "source": "kion-read-summer-2024",
+          "position": 10,
+          "url": "https://stroki.mts.ru/articles/top-10-knig-leta-2024-v-strokakh-samoye-populyarnoye-1675"
+        }
+      ],
+      "score": 0.54713878,
+      "rank": 5
+    },
+    {
+      "title": "Четвертое крыло",
+      "author": "Ребекка Яррос",
+      "url": "https://stroki.mts.ru/book/chetvertoye-krylo-240562",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 5,
+          "url": "https://stroki.mts.ru/book/chetvertoye-krylo-240562"
+        },
+        {
+          "source": "kion-january",
+          "position": 5,
+          "url": "https://stroki.mts.ru/book/chetvertoye-krylo-240562"
+        },
+        {
+          "source": "kion-july",
+          "position": 3,
+          "url": "https://stroki.mts.ru/book/chetvertoye-krylo-240562"
+        },
+        {
+          "source": "kion-older",
+          "position": 4,
+          "url": "https://stroki.mts.ru/book/chetvertoye-krylo-240562"
+        },
+        {
+          "source": "kion-summer25",
+          "position": 3,
+          "url": "https://stroki.mts.ru/book/chetvertoye-krylo-240562"
+        },
+        {
+          "source": "kion",
+          "position": 5,
+          "url": "https://stroki.mts.ru/book/chetvertoye-krylo-240562"
+        },
+        {
+          "source": "litres-ratings",
+          "position": 5,
+          "url": "https://www.litres.ru/book/rebekka-yarros/chetvertoe-krylo-69747151/"
+        }
+      ],
+      "score": 0.53724638,
+      "rank": 6
+    },
+    {
+      "title": "Граф Аверин. Колдун Российской империи",
+      "author": "Виктор Дашкевич",
+      "url": "https://stroki.mts.ru/book/graf-averin-koldun-rossiyskoy-imperii-132886",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 7,
+          "url": "https://stroki.mts.ru/book/graf-averin-koldun-rossiyskoy-imperii-132886"
+        },
+        {
+          "source": "kion-january",
+          "position": 7,
+          "url": "https://stroki.mts.ru/book/graf-averin-koldun-rossiyskoy-imperii-132886"
+        },
+        {
+          "source": "kion-july",
+          "position": 5,
+          "url": "https://stroki.mts.ru/book/graf-averin-koldun-rossiyskoy-imperii-132886"
+        },
+        {
+          "source": "kion-older",
+          "position": 6,
+          "url": "https://stroki.mts.ru/book/graf-averin-koldun-rossiyskoy-imperii-132886"
+        },
+        {
+          "source": "kion-summer25",
+          "position": 4,
+          "url": "https://stroki.mts.ru/book/graf-averin-koldun-rossiyskoy-imperii-132886"
+        },
+        {
+          "source": "kion-summer26",
+          "position": 7,
+          "url": "https://stroki.mts.ru/book/graf-averin-koldun-rossiyskoy-imperii-132886"
+        },
+        {
+          "source": "kion",
+          "position": 7,
+          "url": "https://stroki.mts.ru/book/graf-averin-koldun-rossiyskoy-imperii-132886"
+        }
+      ],
+      "score": 0.53655271,
+      "rank": 7
+    },
+    {
+      "title": "Если все кошки в мире исчезнут",
+      "author": "Гэнки Кавамура",
+      "url": "https://stroki.mts.ru/book/yesli-vse-koshki-v-mire-ischeznut-20602",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 10,
+          "url": "https://stroki.mts.ru/book/yesli-vse-koshki-v-mire-ischeznut-20602"
+        },
+        {
+          "source": "kion-january",
+          "position": 10,
+          "url": "https://stroki.mts.ru/book/yesli-vse-koshki-v-mire-ischeznut-20602"
+        },
+        {
+          "source": "kion-mix",
+          "position": 1,
+          "url": "https://stroki.mts.ru/book/yesli-vse-koshki-v-mire-ischeznut-20602"
+        },
+        {
+          "source": "kion-ongoing",
+          "position": 3,
+          "url": "https://stroki.mts.ru/book/yesli-vse-koshki-v-mire-ischeznut-20602"
+        },
+        {
+          "source": "kion-summer26",
+          "position": 9,
+          "url": "https://stroki.mts.ru/book/yesli-vse-koshki-v-mire-ischeznut-20602"
+        },
+        {
+          "source": "kion",
+          "position": 10,
+          "url": "https://stroki.mts.ru/book/yesli-vse-koshki-v-mire-ischeznut-20602"
+        }
+      ],
+      "score": 0.45116013,
+      "rank": 8
+    },
+    {
+      "title": "Интимная Русь. Жизнь без Домостроя, грех, любовь и колдовство",
+      "author": "Наталья Серёгина, Надежда Адамович",
+      "url": "https://stroki.mts.ru/book/intimnaya-rus-zhizn-bez-domostroya-grekh-lyubov-i-koldovstvo-206744",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-january",
+          "position": 17,
+          "url": "https://stroki.mts.ru/book/intimnaya-rus-zhizn-bez-domostroya-grekh-lyubov-i-koldovstvo-206744"
+        },
+        {
+          "source": "kion-july",
+          "position": 9,
+          "url": "https://stroki.mts.ru/book/intimnaya-rus-zhizn-bez-domostroya-grekh-lyubov-i-koldovstvo-206744"
+        },
+        {
+          "source": "kion-ongoing",
+          "position": 5,
+          "url": "https://stroki.mts.ru/book/intimnaya-rus-zhizn-bez-domostroya-grekh-lyubov-i-koldovstvo-206744"
+        },
+        {
+          "source": "kion",
+          "position": 14,
+          "url": "https://stroki.mts.ru/book/intimnaya-rus-zhizn-bez-domostroya-grekh-lyubov-i-koldovstvo-206744"
+        },
+        {
+          "source": "kion-read-summer-2024",
+          "position": 3,
+          "url": "https://stroki.mts.ru/articles/top-10-knig-leta-2024-v-strokakh-samoye-populyarnoye-1675"
+        }
+      ],
+      "score": 0.43575614,
+      "rank": 9
+    },
+    {
+      "title": "Преступление и наказание",
+      "author": "Фёдор Достоевский",
+      "url": "https://stroki.mts.ru/book/prestupleniye-i-nakazaniye-6602",
+      "work_id": "dostoevsky-crime-and-punishment",
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 8,
+          "url": "https://stroki.mts.ru/book/prestupleniye-i-nakazaniye-6602"
+        },
+        {
+          "source": "kion-january",
+          "position": 8,
+          "url": "https://stroki.mts.ru/book/prestupleniye-i-nakazaniye-6602"
+        },
+        {
+          "source": "kion-popular",
+          "position": 1,
+          "url": "https://stroki.mts.ru/book/prestupleniye-i-nakazaniye-6602"
+        },
+        {
+          "source": "kion-summer25",
+          "position": 5,
+          "url": "https://stroki.mts.ru/book/prestupleniye-i-nakazaniye-6602"
+        },
+        {
+          "source": "kion",
+          "position": 8,
+          "url": "https://stroki.mts.ru/book/prestupleniye-i-nakazaniye-6602"
+        }
+      ],
+      "score": 0.38952381,
+      "rank": 10
+    },
+    {
+      "title": "Завет воды",
+      "author": "Абрахам Вергезе",
+      "url": "https://stroki.mts.ru/book/zavet-vody-243652",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-july",
+          "position": 12,
+          "url": "https://stroki.mts.ru/book/zavet-vody-243652"
+        },
+        {
+          "source": "kion-older",
+          "position": 9,
+          "url": "https://stroki.mts.ru/book/zavet-vody-243652"
+        },
+        {
+          "source": "kion-summer25",
+          "position": 15,
+          "url": "https://stroki.mts.ru/book/zavet-vody-243652"
+        },
+        {
+          "source": "kion-read-summer-2024",
+          "position": 1,
+          "url": "https://stroki.mts.ru/articles/top-10-knig-leta-2024-v-strokakh-samoye-populyarnoye-1675"
+        }
+      ],
+      "score": 0.37908456,
+      "rank": 11
+    },
+    {
+      "title": "Железное пламя",
+      "author": "Ребекка Яррос",
+      "url": "https://stroki.mts.ru/book/zheleznoye-plamya-276422",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 16,
+          "url": "https://stroki.mts.ru/book/zheleznoye-plamya-276422"
+        },
+        {
+          "source": "kion-january",
+          "position": 13,
+          "url": "https://stroki.mts.ru/book/zheleznoye-plamya-276422"
+        },
+        {
+          "source": "kion-older",
+          "position": 7,
+          "url": "https://stroki.mts.ru/book/zheleznoye-plamya-276422"
+        },
+        {
+          "source": "kion-summer25",
+          "position": 10,
+          "url": "https://stroki.mts.ru/book/zheleznoye-plamya-276422"
+        },
+        {
+          "source": "kion",
+          "position": 13,
+          "url": "https://stroki.mts.ru/book/zheleznoye-plamya-276422"
+        },
+        {
+          "source": "litres-ratings",
+          "position": 6,
+          "url": "https://www.litres.ru/book/rebekka-yarros/zheleznoe-plamya-70595056/"
+        }
+      ],
+      "score": 0.35596996,
+      "rank": 12
+    },
+    {
+      "title": "Тонкое искусство пофигизма: Парадоксальный способ жить счастливо",
+      "author": "Марк Мэнсон",
+      "url": "https://stroki.mts.ru/book/tonkoye-iskusstvo-pofigizma-paradoksalniy-sposob-zhit-schastlivo-2026",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 4,
+          "url": "https://stroki.mts.ru/book/tonkoye-iskusstvo-pofigizma-paradoksalniy-sposob-zhit-schastlivo-2026"
+        },
+        {
+          "source": "kion-january",
+          "position": 4,
+          "url": "https://stroki.mts.ru/book/tonkoye-iskusstvo-pofigizma-paradoksalniy-sposob-zhit-schastlivo-2026"
+        },
+        {
+          "source": "kion-ongoing",
+          "position": 1,
+          "url": "https://stroki.mts.ru/book/tonkoye-iskusstvo-pofigizma-paradoksalniy-sposob-zhit-schastlivo-2026"
+        },
+        {
+          "source": "kion",
+          "position": 4,
+          "url": "https://stroki.mts.ru/book/tonkoye-iskusstvo-pofigizma-paradoksalniy-sposob-zhit-schastlivo-2026"
+        }
+      ],
+      "score": 0.3452381,
+      "rank": 13
+    },
+    {
+      "title": "Братья Карамазовы",
+      "author": "Фёдор Достоевский",
+      "url": "https://stroki.mts.ru/book/bratya-karamazovy-6601",
+      "work_id": "dostoevsky-brothers-karamazov",
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 18,
+          "url": "https://stroki.mts.ru/book/bratya-karamazovy-6601"
+        },
+        {
+          "source": "kion-january",
+          "position": 15,
+          "url": "https://stroki.mts.ru/book/bratya-karamazovy-6601"
+        },
+        {
+          "source": "kion-july",
+          "position": 8,
+          "url": "https://stroki.mts.ru/book/bratya-karamazovy-6601"
+        },
+        {
+          "source": "kion-popular",
+          "position": 3,
+          "url": "https://stroki.mts.ru/book/bratya-karamazovy-6601"
+        },
+        {
+          "source": "kion-summer25",
+          "position": 12,
+          "url": "https://stroki.mts.ru/book/bratya-karamazovy-6601"
+        }
+      ],
+      "score": 0.33065953,
+      "rank": 14
+    },
+    {
+      "title": "Безмолвный пациент",
+      "author": "Алекс Михаэлидес",
+      "url": "https://stroki.mts.ru/book/bezmolvniy-patsiyent-19235",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 13,
+          "url": "https://stroki.mts.ru/book/bezmolvniy-patsiyent-19235"
+        },
+        {
+          "source": "kion-july",
+          "position": 6,
+          "url": "https://stroki.mts.ru/book/bezmolvniy-patsiyent-19235"
+        },
+        {
+          "source": "kion-read",
+          "position": 2,
+          "url": "https://stroki.mts.ru/book/bezmolvniy-patsiyent-19235"
+        }
+      ],
+      "score": 0.31934732,
+      "rank": 15
+    },
+    {
+      "title": "Шантарам",
+      "author": "Грегори Дэвид Робертс",
+      "url": "https://stroki.mts.ru/book/shantaram-29344",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-july",
+          "position": 10,
+          "url": "https://stroki.mts.ru/book/shantaram-29344"
+        },
+        {
+          "source": "kion-ongoing",
+          "position": 10,
+          "url": "https://stroki.mts.ru/book/shantaram-29344"
+        },
+        {
+          "source": "kion-summer25",
+          "position": 14,
+          "url": "https://stroki.mts.ru/book/shantaram-29344"
+        },
+        {
+          "source": "kion-summer26",
+          "position": 15,
+          "url": "https://stroki.mts.ru/book/shantaram-29344"
+        },
+        {
+          "source": "kion",
+          "position": 17,
+          "url": "https://stroki.mts.ru/book/shantaram-29344"
+        }
+      ],
+      "score": 0.30335377,
+      "rank": 16
+    },
+    {
+      "title": "Лес",
+      "author": "Светлана Тюльбашева",
+      "url": "https://stroki.mts.ru/book/les-283200",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 9,
+          "url": "https://stroki.mts.ru/book/les-283200"
+        },
+        {
+          "source": "kion-january",
+          "position": 9,
+          "url": "https://stroki.mts.ru/book/les-283200"
+        },
+        {
+          "source": "kion-summer25",
+          "position": 6,
+          "url": "https://stroki.mts.ru/book/les-283200"
+        },
+        {
+          "source": "kion",
+          "position": 9,
+          "url": "https://stroki.mts.ru/book/les-283200"
+        }
+      ],
+      "score": 0.28381963,
+      "rank": 17
+    },
+    {
+      "title": "48 законов власти",
+      "author": "Роберт Грин",
+      "url": "https://stroki.mts.ru/book/48-zakonov-vlasti-55686",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 11,
+          "url": "https://stroki.mts.ru/book/48-zakonov-vlasti-55686"
+        },
+        {
+          "source": "kion-january",
+          "position": 11,
+          "url": "https://stroki.mts.ru/book/48-zakonov-vlasti-55686"
+        },
+        {
+          "source": "kion-summer25",
+          "position": 7,
+          "url": "https://stroki.mts.ru/book/48-zakonov-vlasti-55686"
+        },
+        {
+          "source": "kion",
+          "position": 11,
+          "url": "https://stroki.mts.ru/book/48-zakonov-vlasti-55686"
+        }
+      ],
+      "score": 0.26762246,
+      "rank": 18
+    },
+    {
+      "title": "Доля вероятности",
+      "author": "Ребекка Яррос",
+      "url": "https://stroki.mts.ru/book/dolya-veroyatnosti-281903",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 14,
+          "url": "https://stroki.mts.ru/book/dolya-veroyatnosti-281903"
+        },
+        {
+          "source": "kion-summer25",
+          "position": 8,
+          "url": "https://stroki.mts.ru/book/dolya-veroyatnosti-281903"
+        },
+        {
+          "source": "kion-summer26",
+          "position": 10,
+          "url": "https://stroki.mts.ru/book/dolya-veroyatnosti-281903"
+        },
+        {
+          "source": "kion",
+          "position": 12,
+          "url": "https://stroki.mts.ru/book/dolya-veroyatnosti-281903"
+        }
+      ],
+      "score": 0.25941877,
+      "rank": 19
+    },
+    {
+      "title": "Укрытие. Книга 1. Иллюзия",
+      "author": "Хью Хауи",
+      "url": "https://stroki.mts.ru/book/ukrytiye-kniga-1-illyuziya-242934",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-january",
+          "position": 18,
+          "url": "https://stroki.mts.ru/book/ukrytiye-kniga-1-illyuziya-242934"
+        },
+        {
+          "source": "kion-ongoing",
+          "position": 7,
+          "url": "https://stroki.mts.ru/book/ukrytiye-kniga-1-illyuziya-242934"
+        },
+        {
+          "source": "kion-summer26",
+          "position": 13,
+          "url": "https://stroki.mts.ru/book/ukrytiye-kniga-1-illyuziya-242934"
+        },
+        {
+          "source": "kion",
+          "position": 16,
+          "url": "https://stroki.mts.ru/book/ukrytiye-kniga-1-illyuziya-242934"
+        }
+      ],
+      "score": 0.24286727,
+      "rank": 20
+    },
+    {
+      "title": "Демон из Пустоши. Колдун Российской империи",
+      "author": "Виктор Дашкевич",
+      "url": "https://stroki.mts.ru/book/demon-iz-pustoshi-koldun-rossiyskoy-imperii-250348",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-july",
+          "position": 13,
+          "url": "https://stroki.mts.ru/book/demon-iz-pustoshi-koldun-rossiyskoy-imperii-250348"
+        },
+        {
+          "source": "kion-older",
+          "position": 11,
+          "url": "https://stroki.mts.ru/book/demon-iz-pustoshi-koldun-rossiyskoy-imperii-250348"
+        },
+        {
+          "source": "kion-summer25",
+          "position": 17,
+          "url": "https://stroki.mts.ru/book/demon-iz-pustoshi-koldun-rossiyskoy-imperii-250348"
+        },
+        {
+          "source": "kion",
+          "position": 18,
+          "url": "https://stroki.mts.ru/book/demon-iz-pustoshi-koldun-rossiyskoy-imperii-250348"
+        }
+      ],
+      "score": 0.23180782,
+      "rank": 21
+    },
+    {
+      "title": "Мара и Морок",
+      "author": "Лия Арден",
+      "url": "https://stroki.mts.ru/book/mara-i-morok-25984",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-read",
+          "position": 3,
+          "url": "https://stroki.mts.ru/book/mara-i-morok-25984"
+        },
+        {
+          "source": "kion-summer26",
+          "position": 17,
+          "url": "https://stroki.mts.ru/book/mara-i-morok-25984"
+        }
+      ],
+      "score": 0.2279671,
+      "rank": 22
+    },
+    {
+      "title": "Идиот",
+      "author": "Фёдор Достоевский",
+      "url": "https://stroki.mts.ru/book/idiot-6652",
+      "work_id": "dostoevsky-idiot",
+      "observations": [
+        {
+          "source": "kion-january",
+          "position": 16,
+          "url": "https://stroki.mts.ru/book/idiot-6652"
+        },
+        {
+          "source": "kion-ongoing",
+          "position": 4,
+          "url": "https://stroki.mts.ru/book/idiot-6652"
+        },
+        {
+          "source": "kion-popular",
+          "position": 4,
+          "url": "https://stroki.mts.ru/book/idiot-6652"
+        }
+      ],
+      "score": 0.22222222,
+      "rank": 23
+    },
+    {
+      "title": "Творец слез",
+      "author": "Эрин Дум",
+      "url": "https://stroki.mts.ru/book/tvorets-slez-235798",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-older",
+          "position": 16,
+          "url": "https://stroki.mts.ru/book/tvorets-slez-235798"
+        },
+        {
+          "source": "kion-read-summer-2024",
+          "position": 7,
+          "url": "https://stroki.mts.ru/articles/top-10-knig-leta-2024-v-strokakh-samoye-populyarnoye-1675"
+        }
+      ],
+      "score": 0.2037037,
+      "rank": 24
+    },
+    {
+      "title": "Надеюсь, ты это не прочтешь",
+      "author": "Энн Лян",
+      "url": "https://stroki.mts.ru/book/nadeyus-ty-eto-prochtesh-259746",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-july",
+          "position": 11,
+          "url": "https://stroki.mts.ru/book/nadeyus-ty-eto-prochtesh-259746"
+        },
+        {
+          "source": "kion-read-summer-2024",
+          "position": 9,
+          "url": "https://stroki.mts.ru/articles/top-10-knig-leta-2024-v-strokakh-samoye-populyarnoye-1675"
+        }
+      ],
+      "score": 0.20244716,
+      "rank": 25
+    },
+    {
+      "title": "Атлант расправил плечи",
+      "author": "Айн Рэнд",
+      "url": "https://stroki.mts.ru/book/atlant-raspravil-plechi-121081",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-older",
+          "position": 5,
+          "url": "https://stroki.mts.ru/book/atlant-raspravil-plechi-121081"
+        },
+        {
+          "source": "kion-ongoing",
+          "position": 13,
+          "url": "https://stroki.mts.ru/book/atlant-raspravil-plechi-3-toma-2289"
+        },
+        {
+          "source": "kion-summer25",
+          "position": 16,
+          "url": "https://stroki.mts.ru/book/atlant-raspravil-plechi-3-toma-2289"
+        }
+      ],
+      "score": 0.19616162,
+      "rank": 26
+    },
+    {
+      "title": "Игра в городки",
+      "author": "Юрий Стоянов",
+      "url": "https://stroki.mts.ru/book/igra-v-gorodki-283130",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 15,
+          "url": "https://stroki.mts.ru/book/igra-v-gorodki-283130"
+        },
+        {
+          "source": "kion-summer25",
+          "position": 9,
+          "url": "https://stroki.mts.ru/book/igra-v-gorodki-283130"
+        },
+        {
+          "source": "kion-summer26",
+          "position": 11,
+          "url": "https://stroki.mts.ru/book/igra-v-gorodki-283130"
+        }
+      ],
+      "score": 0.1906245,
+      "rank": 27
+    },
+    {
+      "title": "Воспитание бабочек",
+      "author": "Донато Карризи",
+      "url": "https://stroki.mts.ru/book/vospitaniye-babochek-297442",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-summer25",
+          "position": 13,
+          "url": "https://stroki.mts.ru/book/vospitaniye-babochek-297442"
+        },
+        {
+          "source": "kion-summer26",
+          "position": 12,
+          "url": "https://stroki.mts.ru/book/vospitaniye-babochek-297442"
+        },
+        {
+          "source": "kion",
+          "position": 15,
+          "url": "https://stroki.mts.ru/book/vospitaniye-babochek-297442"
+        }
+      ],
+      "score": 0.18024892,
+      "rank": 28
+    },
+    {
+      "title": "Сказки печали и радости",
+      "author": "Джезебел Морган, Дарина Стрельченко, Екатерина Звонцова, Ксения Власова, Надя Сова, Яна Лехчина, Диана Чайковская",
+      "url": "https://stroki.mts.ru/articles/top-10-knig-leta-2024-v-strokakh-samoye-populyarnoye-1675",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-read-summer-2024",
+          "position": 4,
+          "url": "https://stroki.mts.ru/articles/top-10-knig-leta-2024-v-strokakh-samoye-populyarnoye-1675"
+        }
+      ],
+      "score": 0.16666667,
+      "rank": 29
+    },
+    {
+      "title": "Там, где раки поют",
+      "author": "Делия Оуэнс",
+      "url": "https://stroki.mts.ru/book/tam-gde-raki-poyut-5704",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-read",
+          "position": 4,
+          "url": "https://stroki.mts.ru/book/tam-gde-raki-poyut-5704"
+        }
+      ],
+      "score": 0.16666667,
+      "rank": 30
+    },
+    {
+      "title": "Москва и москвичи",
+      "author": "Владимир Алексеевич Гиляровский",
+      "url": "https://stroki.mts.ru/book/moskva-i-moskvichi-6588",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-read",
+          "position": 5,
+          "url": "https://stroki.mts.ru/book/moskva-i-moskvichi-6588"
+        }
+      ],
+      "score": 0.16,
+      "rank": 31
+    },
+    {
+      "title": "Планы на лето",
+      "author": "Ася Лавринович",
+      "url": "https://stroki.mts.ru/articles/top-10-knig-leta-2024-v-strokakh-samoye-populyarnoye-1675",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-read-summer-2024",
+          "position": 5,
+          "url": "https://stroki.mts.ru/articles/top-10-knig-leta-2024-v-strokakh-samoye-populyarnoye-1675"
+        }
+      ],
+      "score": 0.16,
+      "rank": 32
+    },
+    {
+      "title": "Гипотеза любви",
+      "author": "Али Хейзелвуд",
+      "url": "https://stroki.mts.ru/book/gipoteza-lyubvi-36386",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-read",
+          "position": 6,
+          "url": "https://stroki.mts.ru/book/gipoteza-lyubvi-36386"
+        }
+      ],
+      "score": 0.15384615,
+      "rank": 33
+    },
+    {
+      "title": "Нелюбимые",
+      "author": "Дмитрий Болдин",
+      "url": "https://stroki.mts.ru/articles/top-10-knig-leta-2024-v-strokakh-samoye-populyarnoye-1675",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-read-summer-2024",
+          "position": 6,
+          "url": "https://stroki.mts.ru/articles/top-10-knig-leta-2024-v-strokakh-samoye-populyarnoye-1675"
+        }
+      ],
+      "score": 0.15384615,
+      "rank": 34
+    },
+    {
+      "title": "Смотри от страха не умри",
+      "author": "Екатерина Земляничкина, Лариса Назарова",
+      "url": "https://stroki.mts.ru/book/smotri-ot-strakha-ne-umri-85431",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-read",
+          "position": 7,
+          "url": "https://stroki.mts.ru/book/smotri-ot-strakha-ne-umri-85431"
+        }
+      ],
+      "score": 0.14814815,
+      "rank": 35
+    },
+    {
+      "title": "Джон Стрелеки. Кафе на краю земли. Сборник книг, который подарит счастье",
+      "author": "Джон П. Стрелеки",
+      "url": "https://stroki.mts.ru/book/dzhon-streleki-kafe-na-krayu-zemli-sbornik-knig-kotoriy-podarit-schaste-225977",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-mix",
+          "position": 2,
+          "url": "https://stroki.mts.ru/book/dzhon-streleki-kafe-na-krayu-zemli-sbornik-knig-kotoriy-podarit-schaste-225977"
+        },
+        {
+          "source": "kion-ongoing",
+          "position": 18,
+          "url": "https://stroki.mts.ru/book/dzhon-streleki-kafe-na-krayu-zemli-sbornik-knig-kotoriy-podarit-schaste-225977"
+        }
+      ],
+      "score": 0.14354067,
+      "rank": 36
+    },
+    {
+      "title": "Лишний",
+      "author": "Дмитрий Болдин",
+      "url": "https://stroki.mts.ru/book/lishniy-82733",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-read",
+          "position": 8,
+          "url": "https://stroki.mts.ru/book/lishniy-82733"
+        }
+      ],
+      "score": 0.14285714,
+      "rank": 37
+    },
+    {
+      "title": "Мой тёмный Ромео",
+      "author": "Л. Дж. Шэн, Паркер С. Хантингтон",
+      "url": "https://stroki.mts.ru/articles/top-10-knig-leta-2024-v-strokakh-samoye-populyarnoye-1675",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-read-summer-2024",
+          "position": 8,
+          "url": "https://stroki.mts.ru/articles/top-10-knig-leta-2024-v-strokakh-samoye-populyarnoye-1675"
+        }
+      ],
+      "score": 0.14285714,
+      "rank": 38
+    },
+    {
+      "title": "Ведьмак. Когти и клыки. Сказания из мира ведьмака",
+      "author": "",
+      "url": "https://stroki.mts.ru/book/vedmak-kogti-i-klyki-skazaniya-iz-mira-vedmaka-49704",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-read",
+          "position": 9,
+          "url": "https://stroki.mts.ru/book/vedmak-kogti-i-klyki-skazaniya-iz-mira-vedmaka-49704"
+        }
+      ],
+      "score": 0.13793103,
+      "rank": 39
+    },
+    {
+      "title": "Заброшенные города СССР",
+      "author": "Арсений Котов",
+      "url": "https://stroki.mts.ru/book/zabroshennyye-goroda-sssr-103921",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-ongoing",
+          "position": 14,
+          "url": "https://stroki.mts.ru/book/zabroshennyye-goroda-sssr-103921"
+        },
+        {
+          "source": "kion-popular",
+          "position": 9,
+          "url": "https://stroki.mts.ru/book/zabroshennyye-goroda-sssr-103921"
+        }
+      ],
+      "score": 0.12778905,
+      "rank": 40
+    },
+    {
+      "title": "#Золушка в постель",
+      "author": "Анна Веммер",
+      "url": "https://stroki.mts.ru/book/zolushka-v-postel-103230",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-autumn",
+          "position": 12,
+          "url": "https://stroki.mts.ru/book/zolushka-v-postel-103230"
+        },
+        {
+          "source": "kion-january",
+          "position": 12,
+          "url": "https://stroki.mts.ru/book/zolushka-v-postel-103230"
+        }
+      ],
+      "score": 0.125,
+      "rank": 41
+    },
+    {
+      "title": "Зацепить 13-го",
+      "author": "Хлоя Уолш",
+      "url": "https://stroki.mts.ru/book/zatsepit-13-go-224515",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-july",
+          "position": 14,
+          "url": "https://stroki.mts.ru/book/zatsepit-13-go-224515"
+        },
+        {
+          "source": "kion-older",
+          "position": 12,
+          "url": "https://stroki.mts.ru/book/zatsepit-13-go-224515"
+        }
+      ],
+      "score": 0.12132353,
+      "rank": 42
+    },
+    {
+      "title": "Таинственный остров",
+      "author": "Жюль Верн",
+      "url": "https://stroki.mts.ru/book/tainstvenniy-ostrov-6586",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-july",
+          "position": 15,
+          "url": "https://stroki.mts.ru/book/tainstvenniy-ostrov-6586"
+        },
+        {
+          "source": "kion-older",
+          "position": 13,
+          "url": "https://stroki.mts.ru/book/tainstvenniy-ostrov-6586"
+        }
+      ],
+      "score": 0.11774892,
+      "rank": 43
+    },
+    {
+      "title": "Удержать 13-го",
+      "author": "Хлоя Уолш",
+      "url": "https://stroki.mts.ru/book/uderzhat-13-go-238077",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-july",
+          "position": 17,
+          "url": "https://stroki.mts.ru/book/uderzhat-13-go-238077"
+        },
+        {
+          "source": "kion-older",
+          "position": 15,
+          "url": "https://stroki.mts.ru/book/uderzhat-13-go-238077"
+        }
+      ],
+      "score": 0.11119691,
+      "rank": 44
+    },
+    {
+      "title": "Отпечатки",
+      "author": "Антон Мамон",
+      "url": "https://stroki.mts.ru/book/otpechatki-365810",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-summer26",
+          "position": 1,
+          "url": "https://stroki.mts.ru/book/otpechatki-365810"
+        }
+      ],
+      "score": 0.0952381,
+      "rank": 45
+    },
+    {
+      "title": "Темная психология и манипуляции. Нападай и защищайся",
+      "author": "Джеймс Скотт",
+      "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "yandex-2025-rbu",
+          "position": 1,
+          "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56"
+        }
+      ],
+      "score": 0.0952381,
+      "rank": 46
+    },
+    {
+      "title": "30 привычек за 30 дней. План-капкан по наведению полного порядка в жизни",
+      "author": "Деймон Захариадис",
+      "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "yandex-2025-rbu",
+          "position": 3,
+          "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56"
+        }
+      ],
+      "score": 0.08695652,
+      "rank": 47
+    },
+    {
+      "title": "Дом огней",
+      "author": "Донато Карризи",
+      "url": "https://stroki.mts.ru/book/dom-ogney-222248",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-mix",
+          "position": 3,
+          "url": "https://stroki.mts.ru/book/dom-ogney-222248"
+        }
+      ],
+      "score": 0.08695652,
+      "rank": 48
+    },
+    {
+      "title": "Дюна",
+      "author": "Фрэнк Герберт",
+      "url": "https://stroki.mts.ru/book/dyuna-244901",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-older",
+          "position": 3,
+          "url": "https://stroki.mts.ru/book/dyuna-244901"
+        }
+      ],
+      "score": 0.08695652,
+      "rank": 49
+    },
+    {
+      "title": "Вавилон. Сокрытая история",
+      "author": "Ребекка Ф. Куанг",
+      "url": "https://stroki.mts.ru/book/vavilon-sokrytaya-istoriya-156309",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-mix",
+          "position": 4,
+          "url": "https://stroki.mts.ru/book/vavilon-sokrytaya-istoriya-156309"
+        }
+      ],
+      "score": 0.08333333,
+      "rank": 50
+    },
+    {
+      "title": "Перекресток воронов",
+      "author": "Анджей Сапковский",
+      "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "yandex-2025-rbu",
+          "position": 4,
+          "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56"
+        }
+      ],
+      "score": 0.08333333,
+      "rank": 51
+    },
+    {
+      "title": "Все, что мы не завершили",
+      "author": "Ребекка Яррос",
+      "url": "https://stroki.mts.ru/book/vse-chto-my-ne-zavershili-354096",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-summer26",
+          "position": 5,
+          "url": "https://stroki.mts.ru/book/vse-chto-my-ne-zavershili-354096"
+        }
+      ],
+      "score": 0.08,
+      "rank": 52
+    },
+    {
+      "title": "Евгений Онегин. Поэмы",
+      "author": "Александр Пушкин",
+      "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "yandex-2025-rbu",
+          "position": 5,
+          "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56"
+        }
+      ],
+      "score": 0.08,
+      "rank": 53
+    },
+    {
+      "title": "Испорченный король",
+      "author": "Рина Кент",
+      "url": "https://stroki.mts.ru/book/isporchenniy-korol-250394",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-mix",
+          "position": 5,
+          "url": "https://stroki.mts.ru/book/isporchenniy-korol-250394"
+        }
+      ],
+      "score": 0.08,
+      "rank": 54
+    },
+    {
+      "title": "Яма",
+      "author": "Александр Куприн",
+      "url": "https://stroki.mts.ru/book/yama-6618",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-popular",
+          "position": 5,
+          "url": "https://stroki.mts.ru/book/yama-6618"
+        }
+      ],
+      "score": 0.08,
+      "rank": 55
+    },
+    {
+      "title": "Божественная комедия",
+      "author": "Данте Алигьери",
+      "url": "https://stroki.mts.ru/book/bozhestvennaya-komediya-6598",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-popular",
+          "position": 6,
+          "url": "https://stroki.mts.ru/book/bozhestvennaya-komediya-6598"
+        }
+      ],
+      "score": 0.07692308,
+      "rank": 56
+    },
+    {
+      "title": "Ежевичная зима",
+      "author": "Сара Джио",
+      "url": "https://stroki.mts.ru/book/yezhevichnaya-zima-19880",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-mix",
+          "position": 6,
+          "url": "https://stroki.mts.ru/book/yezhevichnaya-zima-19880"
+        }
+      ],
+      "score": 0.07692308,
+      "rank": 57
+    },
+    {
+      "title": "Убийства и кексики. Детективное агентство «Благотворительный магазин»",
+      "author": "Питер Боланд",
+      "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "yandex-2025-rbu",
+          "position": 6,
+          "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56"
+        }
+      ],
+      "score": 0.07692308,
+      "rank": 58
+    },
+    {
+      "title": "Улица светлячков",
+      "author": "Кристин Ханна",
+      "url": "https://stroki.mts.ru/book/ulitsa-svetlyachkov-5698",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-ongoing",
+          "position": 6,
+          "url": "https://stroki.mts.ru/book/ulitsa-svetlyachkov-5698"
+        }
+      ],
+      "score": 0.07692308,
+      "rank": 59
+    },
+    {
+      "title": "Бесы",
+      "author": "Фёдор Достоевский",
+      "url": "https://stroki.mts.ru/book/besy-6664",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-popular",
+          "position": 7,
+          "url": "https://stroki.mts.ru/book/besy-6664"
+        }
+      ],
+      "score": 0.07407407,
+      "rank": 60
+    },
+    {
+      "title": "Профайлер",
+      "author": "Лэй Ми",
+      "url": "https://stroki.mts.ru/book/profayler-98847",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-mix",
+          "position": 7,
+          "url": "https://stroki.mts.ru/book/profayler-98847"
+        }
+      ],
+      "score": 0.07407407,
+      "rank": 61
+    },
+    {
+      "title": "Дерзкий Уайлдер",
+      "author": "Ребекка Яррос",
+      "url": "https://stroki.mts.ru/book/derzkiy-uaylder-364218",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-summer26",
+          "position": 8,
+          "url": "https://stroki.mts.ru/book/derzkiy-uaylder-364218"
+        }
+      ],
+      "score": 0.07142857,
+      "rank": 62
+    },
+    {
+      "title": "Дикий зверь",
+      "author": "Жоэль Диккер",
+      "url": "https://stroki.mts.ru/book/dikiy-zver-289137",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-mix",
+          "position": 8,
+          "url": "https://stroki.mts.ru/book/dikiy-zver-289137"
+        }
+      ],
+      "score": 0.07142857,
+      "rank": 63
+    },
+    {
+      "title": "Дракула",
+      "author": "Брэм Стокер",
+      "url": "https://stroki.mts.ru/book/drakula-6578",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-popular",
+          "position": 8,
+          "url": "https://stroki.mts.ru/book/drakula-6578"
+        }
+      ],
+      "score": 0.07142857,
+      "rank": 64
+    },
+    {
+      "title": "Стихотворения",
+      "author": "Сергей Есенин",
+      "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "yandex-2025-rbu",
+          "position": 8,
+          "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56"
+        }
+      ],
+      "score": 0.07142857,
+      "rank": 65
+    },
+    {
+      "title": "Фиеста (И восходит солнце)",
+      "author": "Эрнест Хемингуэй",
+      "url": "https://stroki.mts.ru/book/fiyesta-i-voskhodit-solntse-40993",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-ongoing",
+          "position": 8,
+          "url": "https://stroki.mts.ru/book/fiyesta-i-voskhodit-solntse-40993"
+        }
+      ],
+      "score": 0.07142857,
+      "rank": 66
+    },
+    {
+      "title": "Atomic Heart. Далекое светлое будущее",
+      "author": "",
+      "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "yandex-2025-rbu",
+          "position": 9,
+          "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56"
+        }
+      ],
+      "score": 0.06896552,
+      "rank": 67
+    },
+    {
+      "title": "Богатый папа, бедный папа",
+      "author": "Роберт Кийосаки",
+      "url": "https://stroki.mts.ru/book/bogatiy-papa-bedniy-papa-266644",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-ongoing",
+          "position": 9,
+          "url": "https://stroki.mts.ru/book/bogatiy-papa-bedniy-papa-266644"
+        }
+      ],
+      "score": 0.06896552,
+      "rank": 68
+    },
+    {
+      "title": "Сезон отравленных плодов",
+      "author": "Вера Богданова",
+      "url": "https://stroki.mts.ru/book/sezon-otravlennykh-plodov-106833",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-mix",
+          "position": 9,
+          "url": "https://stroki.mts.ru/book/sezon-otravlennykh-plodov-106833"
+        }
+      ],
+      "score": 0.06896552,
+      "rank": 69
+    },
+    {
+      "title": "Записки юного врача",
+      "author": "Михаил Булгаков",
+      "url": "https://stroki.mts.ru/book/zapiski-yunogo-vracha-6585",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-popular",
+          "position": 10,
+          "url": "https://stroki.mts.ru/book/zapiski-yunogo-vracha-6585"
+        }
+      ],
+      "score": 0.06666667,
+      "rank": 70
+    },
+    {
+      "title": "Непара",
+      "author": "Эллин Ти",
+      "url": "https://stroki.mts.ru/book/nepara-169690",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-mix",
+          "position": 10,
+          "url": "https://stroki.mts.ru/book/nepara-169690"
+        }
+      ],
+      "score": 0.06666667,
+      "rank": 71
+    },
+    {
+      "title": "Связанные поневоле",
+      "author": "Галина Чередий",
+      "url": "https://stroki.mts.ru/book/svyazannyye-ponevole-82646",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-older",
+          "position": 10,
+          "url": "https://stroki.mts.ru/book/svyazannyye-ponevole-82646"
+        }
+      ],
+      "score": 0.06666667,
+      "rank": 72
+    },
+    {
+      "title": "Тайна мертвого ректора. Книга 1",
+      "author": "Виктор Дашкевич",
+      "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "yandex-2025-rbu",
+          "position": 10,
+          "url": "https://bookunion.ru/media/files/Bookmarket-2026.pdf#page=56"
+        }
+      ],
+      "score": 0.06666667,
+      "rank": 73
+    },
+    {
+      "title": "Гранатовый браслет",
+      "author": "Александр Куприн",
+      "url": "https://stroki.mts.ru/book/granatoviy-braslet-6558",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-popular",
+          "position": 11,
+          "url": "https://stroki.mts.ru/book/granatoviy-braslet-6558"
+        }
+      ],
+      "score": 0.06451613,
+      "rank": 74
+    },
+    {
+      "title": "За закрытой дверью",
+      "author": "Б. Э. Пэрис",
+      "url": "https://stroki.mts.ru/book/zazakrytoy-dveryu-37520",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-ongoing",
+          "position": 11,
+          "url": "https://stroki.mts.ru/book/zazakrytoy-dveryu-37520"
+        }
+      ],
+      "score": 0.06451613,
+      "rank": 75
+    },
+    {
+      "title": "Имя ей Хель",
+      "author": "Елена Анатольевна Кондрацкая",
+      "url": "https://stroki.mts.ru/book/imya-yey-khel-260594",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-mix",
+          "position": 11,
+          "url": "https://stroki.mts.ru/book/imya-yey-khel-260594"
+        }
+      ],
+      "score": 0.06451613,
+      "rank": 76
+    },
+    {
+      "title": "Война и мир. Том I–II",
+      "author": "Лев Толстой",
+      "url": "https://stroki.mts.ru/book/voyna-i-mir-tom-i-ii-6611",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-popular",
+          "position": 12,
+          "url": "https://stroki.mts.ru/book/voyna-i-mir-tom-i-ii-6611"
+        }
+      ],
+      "score": 0.0625,
+      "rank": 77
+    },
+    {
+      "title": "Жареные зеленые помидоры в кафе «Полустанок»",
+      "author": "Фэнни Флэгг",
+      "url": "https://stroki.mts.ru/book/zharenyye-zelenyye-pomidory-v-kafe-polustanok-5745",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-ongoing",
+          "position": 12,
+          "url": "https://stroki.mts.ru/book/zharenyye-zelenyye-pomidory-v-kafe-polustanok-5745"
+        }
+      ],
+      "score": 0.0625,
+      "rank": 78
+    },
+    {
+      "title": "Мечтают ли андроиды об электроовцах?",
+      "author": "Филип К. Дик",
+      "url": "https://stroki.mts.ru/book/mechtayut-li-androidy-ob-elektroovtsakh-20037",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-mix",
+          "position": 12,
+          "url": "https://stroki.mts.ru/book/mechtayut-li-androidy-ob-elektroovtsakh-20037"
+        }
+      ],
+      "score": 0.0625,
+      "rank": 79
+    },
+    {
+      "title": "Искупление",
+      "author": "Иэн Макьюэн",
+      "url": "https://stroki.mts.ru/book/iskupleniye-13511",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-mix",
+          "position": 13,
+          "url": "https://stroki.mts.ru/book/iskupleniye-13511"
+        }
+      ],
+      "score": 0.06060606,
+      "rank": 80
+    },
+    {
+      "title": "Униженные и оскорбленные",
+      "author": "Фёдор Достоевский",
+      "url": "https://stroki.mts.ru/book/unizhennyye-i-oskorblennyye-6624",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-popular",
+          "position": 13,
+          "url": "https://stroki.mts.ru/book/unizhennyye-i-oskorblennyye-6624"
+        }
+      ],
+      "score": 0.06060606,
+      "rank": 81
+    },
+    {
+      "title": "Вариация",
+      "author": "Ребекка Яррос",
+      "url": "https://stroki.mts.ru/book/variatsiya-329690",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-summer26",
+          "position": 14,
+          "url": "https://stroki.mts.ru/book/variatsiya-329690"
+        }
+      ],
+      "score": 0.05882353,
+      "rank": 82
+    },
+    {
+      "title": "Граф Монте-Кристо",
+      "author": "Александр Дюма",
+      "url": "https://stroki.mts.ru/book/graf-monte-kristo-23523",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-older",
+          "position": 14,
+          "url": "https://stroki.mts.ru/book/graf-monte-kristo-23523"
+        }
+      ],
+      "score": 0.05882353,
+      "rank": 83
+    },
+    {
+      "title": "Игрок",
+      "author": "Фёдор Достоевский",
+      "url": "https://stroki.mts.ru/book/igrok-6640",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-popular",
+          "position": 14,
+          "url": "https://stroki.mts.ru/book/igrok-6640"
+        }
+      ],
+      "score": 0.05882353,
+      "rank": 84
+    },
+    {
+      "title": "Разрушенная клятва",
+      "author": "Софи Ларк",
+      "url": "https://stroki.mts.ru/book/razrushennaya-klyatva-291531",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-mix",
+          "position": 14,
+          "url": "https://stroki.mts.ru/book/razrushennaya-klyatva-291531"
+        }
+      ],
+      "score": 0.05882353,
+      "rank": 85
+    },
+    {
+      "title": "Лишний в его игре",
+      "author": "Алёна Филипенко",
+      "url": "https://stroki.mts.ru/book/lishniy-v-yego-igre-247780",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-mix",
+          "position": 15,
+          "url": "https://stroki.mts.ru/book/lishniy-v-yego-igre-247780"
+        }
+      ],
+      "score": 0.05714286,
+      "rank": 86
+    },
+    {
+      "title": "Фауст",
+      "author": "Иоганн Вольфганг Гёте",
+      "url": "https://stroki.mts.ru/book/faust-6587",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-popular",
+          "position": 15,
+          "url": "https://stroki.mts.ru/book/faust-6587"
+        }
+      ],
+      "score": 0.05714286,
+      "rank": 87
+    },
+    {
+      "title": "Черные кувшинки",
+      "author": "Мишель Бюсси",
+      "url": "https://stroki.mts.ru/book/chernyye-kuvshinki-5691",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-ongoing",
+          "position": 15,
+          "url": "https://stroki.mts.ru/book/chernyye-kuvshinki-5691"
+        }
+      ],
+      "score": 0.05714286,
+      "rank": 88
+    },
+    {
+      "title": "Записки из Мёртвого дома",
+      "author": "Фёдор Достоевский",
+      "url": "https://stroki.mts.ru/book/zapiski-iz-myortvogo-doma-6468",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-popular",
+          "position": 16,
+          "url": "https://stroki.mts.ru/book/zapiski-iz-myortvogo-doma-6468"
+        }
+      ],
+      "score": 0.05555556,
+      "rank": 89
+    },
+    {
+      "title": "Мы — Легион. Мы — Боб",
+      "author": "Деннис Тейлор",
+      "url": "https://stroki.mts.ru/book/my-legion-my-bob-23944",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-mix",
+          "position": 16,
+          "url": "https://stroki.mts.ru/book/my-legion-my-bob-23944"
+        }
+      ],
+      "score": 0.05555556,
+      "rank": 90
+    },
+    {
+      "title": "Преследуя Аделин",
+      "author": "Х. Д. Карлтон",
+      "url": "https://stroki.mts.ru/book/presleduya-adelin-252575",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-summer26",
+          "position": 16,
+          "url": "https://stroki.mts.ru/book/presleduya-adelin-252575"
+        }
+      ],
+      "score": 0.05555556,
+      "rank": 91
+    },
+    {
+      "title": "Семь навыков высокоэффективных людей: Мощные инструменты развития личности",
+      "author": "Стивен Кови",
+      "url": "https://stroki.mts.ru/book/sem-navykov-vysokoeffektivnykh-lyudey-moschnyye-instrumenty-razvitiya-lichnosti-1322",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-ongoing",
+          "position": 16,
+          "url": "https://stroki.mts.ru/book/sem-navykov-vysokoeffektivnykh-lyudey-moschnyye-instrumenty-razvitiya-lichnosti-1322"
+        }
+      ],
+      "score": 0.05555556,
+      "rank": 92
+    },
+    {
+      "title": "Тьма после рассвета",
+      "author": "Александра Маринина",
+      "url": "https://stroki.mts.ru/book/tma-posle-rassveta-37769",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-july",
+          "position": 16,
+          "url": "https://stroki.mts.ru/book/tma-posle-rassveta-37769"
+        }
+      ],
+      "score": 0.05555556,
+      "rank": 93
+    },
+    {
+      "title": "Вишневый сад",
+      "author": "Антон Чехов",
+      "url": "https://stroki.mts.ru/book/vishneviy-sad-6647",
+      "work_id": "chekhov-cherry-orchard",
+      "observations": [
+        {
+          "source": "kion-popular",
+          "position": 17,
+          "url": "https://stroki.mts.ru/book/vishneviy-sad-6647"
+        }
+      ],
+      "score": 0.05405405,
+      "rank": 94
+    },
+    {
+      "title": "Маньяк Гуревич",
+      "author": "Дина Ильинична Рубина",
+      "url": "https://stroki.mts.ru/book/manyak-gurevich-23570",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-mix",
+          "position": 17,
+          "url": "https://stroki.mts.ru/book/manyak-gurevich-23570"
+        }
+      ],
+      "score": 0.05405405,
+      "rank": 95
+    },
+    {
+      "title": "Почему мне так хреново, хотя вроде бы всё нормально",
+      "author": "Е. Павлова",
+      "url": "https://stroki.mts.ru/book/pochemu-mne-tak-khrenovo-khotya-vrode-by-vsyo-normalno-4419",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-ongoing",
+          "position": 17,
+          "url": "https://stroki.mts.ru/book/pochemu-mne-tak-khrenovo-khotya-vrode-by-vsyo-normalno-4419"
+        }
+      ],
+      "score": 0.05405405,
+      "rank": 96
+    },
+    {
+      "title": "Слово пацана. Криминальный Татарстан 1970–2010-х",
+      "author": "Роберт Гараев",
+      "url": "https://stroki.mts.ru/book/slovo-patsana-kriminalniy-tatarstan-19702010-kh-225814",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-older",
+          "position": 17,
+          "url": "https://stroki.mts.ru/book/slovo-patsana-kriminalniy-tatarstan-19702010-kh-225814"
+        }
+      ],
+      "score": 0.05405405,
+      "rank": 97
+    },
+    {
+      "title": "Дети в гараже моего папы",
+      "author": "Анастасия Максимова",
+      "url": "https://stroki.mts.ru/book/deti-v-garazhe-moyego-papy-238347",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-older",
+          "position": 18,
+          "url": "https://stroki.mts.ru/book/deti-v-garazhe-moyego-papy-238347"
+        }
+      ],
+      "score": 0.05263158,
+      "rank": 98
+    },
+    {
+      "title": "Игра престолов",
+      "author": "Джордж Мартин",
+      "url": "https://stroki.mts.ru/book/igra-prestolov-73195",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-summer26",
+          "position": 18,
+          "url": "https://stroki.mts.ru/book/igra-prestolov-73195"
+        }
+      ],
+      "score": 0.05263158,
+      "rank": 99
+    },
+    {
+      "title": "Императорский Див. Колдун Российской империи",
+      "author": "Виктор Дашкевич",
+      "url": "https://stroki.mts.ru/book/imperatorskiy-div-koldun-rossiyskoy-imperii-224307",
+      "work_id": null,
+      "observations": [
+        {
+          "source": "kion-summer25",
+          "position": 18,
+          "url": "https://stroki.mts.ru/book/imperatorskiy-div-koldun-rossiyskoy-imperii-224307"
+        }
+      ],
+      "score": 0.05263158,
+      "rank": 100
+    }
+  ]
+}
