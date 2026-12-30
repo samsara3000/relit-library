@@ -1,0 +1,242 @@
+[
+  {
+    "id": "chekhov",
+    "author": "Антон Павлович Чехов",
+    "surname": "Чехов",
+    "death_year": 1904,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%90%D0%BD%D1%82%D0%BE%D0%BD_%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B8%D1%87_%D0%A7%D0%B5%D1%85%D0%BE%D0%B2",
+    "bylines": [
+      "Антон Павлович Чехов",
+      "Антон Чехов"
+    ]
+  },
+  {
+    "id": "pushkin",
+    "author": "Александр Сергеевич Пушкин",
+    "surname": "Пушкин",
+    "death_year": 1837,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B5%D0%B2%D0%B8%D1%87_%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD",
+    "bylines": [
+      "Александр Сергеевич Пушкин",
+      "Александр Пушкин"
+    ]
+  },
+  {
+    "id": "tolstoy",
+    "author": "Лев Николаевич Толстой",
+    "surname": "Толстой",
+    "death_year": 1910,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%9B%D0%B5%D0%B2_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87_%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9",
+    "bylines": [
+      "Лев Николаевич Толстой",
+      "Лев Толстой"
+    ]
+  },
+  {
+    "id": "gogol",
+    "author": "Николай Васильевич Гоголь",
+    "surname": "Гоголь",
+    "death_year": 1852,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8C",
+    "bylines": [
+      "Николай Васильевич Гоголь",
+      "Николай Гоголь"
+    ]
+  },
+  {
+    "id": "turgenev",
+    "author": "Иван Сергеевич Тургенев",
+    "surname": "Тургенев",
+    "death_year": 1883,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%98%D0%B2%D0%B0%D0%BD_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B5%D0%B2%D0%B8%D1%87_%D0%A2%D1%83%D1%80%D0%B3%D0%B5%D0%BD%D0%B5%D0%B2",
+    "bylines": [
+      "Иван Сергеевич Тургенев",
+      "Иван Тургенев"
+    ]
+  },
+  {
+    "id": "dostoevsky",
+    "author": "Фёдор Михайлович Достоевский",
+    "surname": "Достоевский",
+    "death_year": 1881,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%A4%D1%91%D0%B4%D0%BE%D1%80_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87_%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9",
+    "bylines": [
+      "Фёдор Михайлович Достоевский",
+      "Фёдор Достоевский"
+    ]
+  },
+  {
+    "id": "leskov",
+    "author": "Николай Семёнович Лесков",
+    "surname": "Лесков",
+    "death_year": 1895,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%A1%D0%B5%D0%BC%D1%91%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%9B%D0%B5%D1%81%D0%BA%D0%BE%D0%B2",
+    "bylines": [
+      "Николай Семёнович Лесков",
+      "Николай Лесков"
+    ]
+  },
+  {
+    "id": "kuprin",
+    "author": "Александр Иванович Куприн",
+    "surname": "Куприн",
+    "death_year": 1938,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%9A%D1%83%D0%BF%D1%80%D0%B8%D0%BD",
+    "bylines": [
+      "Александр Иванович Куприн",
+      "Александр Куприн"
+    ]
+  },
+  {
+    "id": "andreev",
+    "author": "Леонид Николаевич Андреев",
+    "surname": "Андреев",
+    "death_year": 1919,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%9B%D0%B5%D0%BE%D0%BD%D0%B8%D0%B4_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2",
+    "bylines": [
+      "Леонид Николаевич Андреев",
+      "Леонид Андреев"
+    ]
+  },
+  {
+    "id": "saltykov",
+    "author": "Михаил Евграфович Салтыков-Щедрин",
+    "surname": "Салтыков-Щедрин",
+    "death_year": 1889,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%95%D0%B2%D0%B3%D1%80%D0%B0%D1%84%D0%BE%D0%B2%D0%B8%D1%87_%D0%A1%D0%B0%D0%BB%D1%82%D1%8B%D0%BA%D0%BE%D0%B2-%D0%A9%D0%B5%D0%B4%D1%80%D0%B8%D0%BD",
+    "bylines": [
+      "Михаил Евграфович Салтыков-Щедрин",
+      "Михаил Салтыков-Щедрин"
+    ]
+  },
+  {
+    "id": "garshin",
+    "author": "Всеволод Михайлович Гаршин",
+    "surname": "Гаршин",
+    "death_year": 1888,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%92%D1%81%D0%B5%D0%B2%D0%BE%D0%BB%D0%BE%D0%B4_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87_%D0%93%D0%B0%D1%80%D1%88%D0%B8%D0%BD",
+    "bylines": [
+      "Всеволод Михайлович Гаршин",
+      "Всеволод Гаршин"
+    ]
+  },
+  {
+    "id": "lermontov",
+    "author": "Михаил Юрьевич Лермонтов",
+    "surname": "Лермонтов",
+    "death_year": 1841,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%AE%D1%80%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2",
+    "bylines": [
+      "Михаил Юрьевич Лермонтов",
+      "Михаил Лермонтов"
+    ]
+  },
+  {
+    "id": "gorky",
+    "author": "Максим Горький",
+    "surname": "Горький",
+    "death_year": 1936,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC_%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%B8%D0%B9",
+    "bylines": [
+      "Максим Горький"
+    ]
+  },
+  {
+    "id": "goncharov",
+    "author": "Иван Александрович Гончаров",
+    "surname": "Гончаров",
+    "death_year": 1891,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%98%D0%B2%D0%B0%D0%BD_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87_%D0%93%D0%BE%D0%BD%D1%87%D0%B0%D1%80%D0%BE%D0%B2",
+    "bylines": [
+      "Иван Александрович Гончаров",
+      "Иван Гончаров"
+    ]
+  },
+  {
+    "id": "ostrovsky",
+    "author": "Александр Николаевич Островский",
+    "surname": "Островский",
+    "death_year": 1886,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87_%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9",
+    "bylines": [
+      "Александр Николаевич Островский",
+      "Александр Островский"
+    ]
+  },
+  {
+    "id": "krylov",
+    "author": "Иван Андреевич Крылов",
+    "surname": "Крылов",
+    "death_year": 1844,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%98%D0%B2%D0%B0%D0%BD_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D0%B8%D1%87_%D0%9A%D1%80%D1%8B%D0%BB%D0%BE%D0%B2",
+    "bylines": [
+      "Иван Андреевич Крылов",
+      "Иван Крылов"
+    ]
+  },
+  {
+    "id": "karonin",
+    "author": "Николай Елпидифорович Каронин-Петропавловский",
+    "surname": "Каронин-Петропавловский",
+    "death_year": 1892,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%95%D0%BB%D0%BF%D0%B8%D0%B4%D0%B8%D1%84%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%87_%D0%9A%D0%B0%D1%80%D0%BE%D0%BD%D0%B8%D0%BD-%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9",
+    "bylines": [
+      "Николай Елпидифорович Каронин-Петропавловский",
+      "Николай Каронин-Петропавловский"
+    ]
+  },
+  {
+    "id": "mamin",
+    "author": "Дмитрий Наркисович Мамин-Сибиряк",
+    "surname": "Мамин-Сибиряк",
+    "death_year": 1912,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%9D%D0%B0%D1%80%D0%BA%D0%B8%D1%81%D0%BE%D0%B2%D0%B8%D1%87_%D0%9C%D0%B0%D0%BC%D0%B8%D0%BD-%D0%A1%D0%B8%D0%B1%D0%B8%D1%80%D1%8F%D0%BA",
+    "bylines": [
+      "Дмитрий Наркисович Мамин-Сибиряк",
+      "Дмитрий Мамин-Сибиряк"
+    ]
+  },
+  {
+    "id": "argunov",
+    "author": "Николай Александрович Лейкин",
+    "surname": "Лейкин",
+    "death_year": 1906,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87_%D0%9B%D0%B5%D0%B9%D0%BA%D0%B8%D0%BD",
+    "bylines": [
+      "Николай Александрович Лейкин",
+      "Николай Лейкин"
+    ]
+  },
+  {
+    "id": "reshetnikov",
+    "author": "Фёдор Михайлович Решетников",
+    "surname": "Решетников",
+    "death_year": 1871,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%A4%D1%91%D0%B4%D0%BE%D1%80_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87_%D0%A0%D0%B5%D1%88%D0%B5%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2",
+    "bylines": [
+      "Фёдор Михайлович Решетников",
+      "Фёдор Решетников"
+    ]
+  },
+  {
+    "id": "averc",
+    "author": "Аркадий Тимофеевич Аверченко",
+    "surname": "Аверченко",
+    "death_year": 1925,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%90%D1%80%D0%BA%D0%B0%D0%B4%D0%B8%D0%B9_%D0%A2%D0%B8%D0%BC%D0%BE%D1%84%D0%B5%D0%B5%D0%B2%D0%B8%D1%87_%D0%90%D0%B2%D0%B5%D1%80%D1%87%D0%B5%D0%BD%D0%BA%D0%BE",
+    "bylines": [
+      "Аркадий Тимофеевич Аверченко",
+      "Аркадий Аверченко"
+    ]
+  },
+  {
+    "id": "seraf",
+    "author": "Александр Серафимович",
+    "surname": "Серафимович",
+    "death_year": 1949,
+    "url": "https://ru.wikisource.org/wiki/Автор:%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%A1%D0%B5%D1%80%D0%B0%D1%84%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D1%87",
+    "bylines": [
+      "Александр Серафимович"
+    ]
+  }
+]

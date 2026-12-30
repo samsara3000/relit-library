@@ -10,6 +10,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 from build_catalog import approved, check_book, compress, decompress, load, parse_html, parse_source, schema
 from discover_books import aggregate, matching_ids
+from discover_wikisource import find_entries, source_key
 from prepare_release import stage_release
 
 
@@ -105,6 +106,19 @@ class LibraryTests(unittest.TestCase):
         self.assertEqual(count, 2)
         self.assertEqual(ranking[0]["work_id"], "tolstoy-anna")
         self.assertEqual(len(ranking[0]["observations"]), 2)
+
+    def test_wikisource_queue_keeps_unreviewed_prose_only(self):
+        page = """<div class="mw-parser-output"><h2>Проза</h2><h3>Повести</h3>
+        <a href="/wiki/First" title="Первое (Автор)">Первое</a>
+        <a href="/wiki/First/Глава" title="Первое/Глава (Автор)">Глава</a>
+        <a href="/wiki/Second" title="Второе (Автор)">Второе</a>
+        <a href="/wiki/Missing" class="new" title="Пропуск (Автор)">Пропуск</a>
+        <h3>Письма</h3><a href="/wiki/Letter" title="Письмо (Автор)">Письмо</a></div>"""
+        index = {"url": "https://ru.wikisource.org/wiki/Автор", "surname": "Автор",
+                 "author": "Иван Автор", "death_year": 1890}
+        known = {source_key("https://ru.wikisource.org/wiki/Second")}
+        candidates = list(find_entries(page.encode(), index, set(), known))
+        self.assertEqual([(r["title"], r["rights_status"]) for r in candidates], [("Первое", "UNKNOWN")])
 
     def test_zstd_round_trip(self):
         raw = json.dumps({"text": "абзац"}, ensure_ascii=False).encode("utf-8")

@@ -1767,7 +1767,7 @@
       "title": "Гранатовый браслет",
       "author": "Александр Куприн",
       "url": "https://stroki.mts.ru/book/granatoviy-braslet-6558",
-      "work_id": null,
+      "work_id": "kuprin-garnet-bracelet",
       "observations": [
         {
           "source": "kion-popular",
@@ -1917,7 +1917,7 @@
       "title": "Игрок",
       "author": "Фёдор Достоевский",
       "url": "https://stroki.mts.ru/book/igrok-6640",
-      "work_id": null,
+      "work_id": "dostoevsky-gambler",
       "observations": [
         {
           "source": "kion-popular",
