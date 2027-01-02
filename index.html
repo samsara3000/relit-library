@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Библиотека Relit</title>
+  <style>
+    :root { color-scheme: light; font: 100%/1.55 system-ui, sans-serif; color: #292820; background: #f6f3e9; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(100% - 2.5rem, 54rem); margin-inline: auto; padding-block: clamp(2rem, 9vw, 6rem); }
+    header { padding-bottom: 2rem; border-bottom: 1px solid #c6c0ad; }
+    h1 { margin: 0; font: 400 clamp(2.75rem, 9vw, 6rem)/1 Georgia, serif; letter-spacing: -.045em; }
+    p { margin-block: 1rem; }
+    a { color: #294e3c; text-underline-offset: .2em; }
+    label { display: block; margin-top: 2rem; margin-bottom: .5rem; font-weight: 600; }
+    input { display: block; width: 100%; font: inherit; color: inherit; padding: .7rem .9rem; background: #fdfbf4; border: 1px solid #827e6e; border-radius: .25rem; }
+    :focus-visible { outline: 2px solid #294e3c; outline-offset: 3px; }
+    #status, .author { color: #5d594d; }
+    ul { margin: 0; padding: 0; list-style: none; }
+    li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem 1rem; align-items: center; padding-block: .9rem; border-top: 1px solid #c6c0ad; }
+    .title { font: 400 1.3rem/1.25 Georgia, serif; overflow-wrap: anywhere; }
+    .author { font-size: .92rem; }
+    footer { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; padding-top: 1.5rem; border-top: 1px solid #c6c0ad; }
+    li a { white-space: nowrap; padding-block: .5rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Библиотека Relit</h1>
+      <p>280 книг на русском языке. Скачайте любую книгу в формате FB2.</p>
+      <a href="./api/v1/catalog.json">Каталог JSON</a>
+    </header>
+    <label for="search">Поиск по названию или автору</label>
+    <input id="search" type="search" autocomplete="off" disabled>
+    <p id="status" role="status">Загружаем каталог…</p>
+    <ul id="books"></ul>
+    <noscript><p>Для поиска и отображения списка нужен JavaScript. Ссылки на книги доступны в каталоге JSON.</p></noscript>
+    <footer aria-label="Источники и атрибуция">
+      <a href="https://github.com/samsara3000/relit-library/blob/main/SOURCES.md">Источники коллекции</a>
+      <a href="https://github.com/samsara3000/relit-library/blob/main/NOTICE.md">Атрибуция</a>
+      <a href="./Relit-280.csv" download>Таблица источников CSV</a>
+    </footer>
+  </main>
+  <script type="module">
+    const search = document.querySelector('#search');
+    const status = document.querySelector('#status');
+    const list = document.querySelector('#books');
+    const normalize = (value) => value.toLocaleLowerCase('ru').replaceAll('ё', 'е');
+
+    function showBooks(books) {
+      const query = normalize(search.value.trim());
+      const matches = books.filter((book) =>
+        normalize(book.title).includes(query) || normalize(book.author).includes(query));
+      const rows = document.createDocumentFragment();
+      for (const book of matches) {
+        const row = document.createElement('li');
+        const description = document.createElement('div');
+        const title = document.createElement('div');
+        title.className = 'title';
+        title.textContent = book.title;
+        const author = document.createElement('div');
+        author.className = 'author';
+        author.textContent = book.author;
+        description.append(title, author);
+
+        const link = document.createElement('a');
+        link.href = book.url;
+        link.download = book.title.replaceAll('/', '–') + '.fb2';
+        link.textContent = 'Скачать FB2';
+        link.setAttribute('aria-label', 'Скачать «' + book.title + '» в формате FB2');
+        row.append(description, link);
+        rows.append(row);
+      }
+      list.replaceChildren(rows);
+      status.textContent = matches.length ? 'Книг в списке: ' + matches.length : 'Книги не найдены';
+    }
+
+    try {
+      const response = await fetch('./api/v1/catalog.json');
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      const catalog = await response.json();
+      if (catalog.schema !== 1 || !Array.isArray(catalog.books) || !catalog.books.every(
+        (book) => /^src_[a-f0-9]{24}$/.test(book.id) && typeof book.title === 'string' && typeof book.author === 'string' &&
+        book.url === 'https://samsara3000.github.io/relit-library/books/' + book.id + '.fb2'
+      )) throw new Error('Catalog format');
+      showBooks(catalog.books);
+      search.disabled = false;
+      search.addEventListener('input', () => showBooks(catalog.books));
+    } catch {
+      status.textContent = 'Не удалось загрузить каталог. Обновите страницу, чтобы повторить попытку.';
+    }
+  </script>
+</body>
+</html>

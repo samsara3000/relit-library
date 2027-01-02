@@ -1,0 +1,2805 @@
+{
+  "schema": 1,
+  "books": [
+    {
+      "id": "src_ad5ead90af507f648424f474",
+      "title": "Собака Баскервилей",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Ломиковская",
+      "url": "https://samsara3000.github.io/relit-library/books/src_ad5ead90af507f648424f474.fb2",
+      "size": 595092,
+      "sha256": "689c8254079e28d72e81abb6c403a314bedb1e1073a9735af8ee878756a7cc5f"
+    },
+    {
+      "id": "src_7e60e60948462ca4c7388bb5",
+      "title": "Витязь в барсовой шкуре",
+      "author": "Шота Руставели",
+      "genre": "Поэма",
+      "translator": "Константин Дмитриевич Бальмонт",
+      "url": "https://samsara3000.github.io/relit-library/books/src_7e60e60948462ca4c7388bb5.fb2",
+      "size": 798649,
+      "sha256": "1b7e7da74c692bbb2ee11dc14c738c9abf01b4e5d1c012b9c838f6fc75f88e36"
+    },
+    {
+      "id": "src_fa58c90a6ab712a399106abf",
+      "title": "Анна Каренина",
+      "author": "Лев Николаевич Толстой",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_fa58c90a6ab712a399106abf.fb2",
+      "size": 3132498,
+      "sha256": "fa58c90a6ab712a399106abfb59cb3ac4dd7be7059d41581c9782d768aafc2ef"
+    },
+    {
+      "id": "src_e4793c294e7a2dd0e7022191",
+      "title": "Кофейная",
+      "author": "Карло Гольдони",
+      "genre": "Пьеса",
+      "translator": "Александр Николаевич Островский",
+      "url": "https://samsara3000.github.io/relit-library/books/src_e4793c294e7a2dd0e7022191.fb2",
+      "size": 227064,
+      "sha256": "4d12629db9964c0578abffa2a51b16f8b98069aae49fc97d1e1da49a0f961f8e"
+    },
+    {
+      "id": "src_a0d3063b43555e0f070df73c",
+      "title": "Затерянный мир",
+      "author": "Артур Конан Дойл",
+      "genre": "Роман и повесть",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_a0d3063b43555e0f070df73c.fb2",
+      "size": 794077,
+      "sha256": "8ab73d624e453bb6f31acc8bb9285b87f0e73ca9fd7ac558e7d786c02810c58e"
+    },
+    {
+      "id": "src_8d059b42a1fef8f3d78542dd",
+      "title": "Мы",
+      "author": "Евгений Иванович Замятин",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_8d059b42a1fef8f3d78542dd.fb2",
+      "size": 547813,
+      "sha256": "8d059b42a1fef8f3d78542ddf15a67e013b1a84ac936479617e453c9b2acdbce"
+    },
+    {
+      "id": "src_20bc625480660a2fc6cbeb39",
+      "title": "Ундина",
+      "author": "Фридрих де ла Мотт Фуке",
+      "genre": "Стихотворное переложение",
+      "translator": "Василий Андреевич Жуковский",
+      "url": "https://samsara3000.github.io/relit-library/books/src_20bc625480660a2fc6cbeb39.fb2",
+      "size": 260004,
+      "sha256": "76d121082b466ae4699daee7d26d64ffc19867d015baf5bfa8322e448796c74f"
+    },
+    {
+      "id": "src_ef27bebcbeda25352f4869b3",
+      "title": "Капитанская дочка",
+      "author": "Александр Сергеевич Пушкин",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_ef27bebcbeda25352f4869b3.fb2",
+      "size": 427449,
+      "sha256": "ef27bebcbeda25352f4869b3134167e3963fbfc6c253e10f5a02d43ef26f517e"
+    },
+    {
+      "id": "src_5b19f12b0316bcb82f8f72f8",
+      "title": "Этюд в багровых тонах",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Облеухов",
+      "url": "https://samsara3000.github.io/relit-library/books/src_5b19f12b0316bcb82f8f72f8.fb2",
+      "size": 471706,
+      "sha256": "b79349a2d3e41c9056e937450bcc118476bb3d9ff34163e0e54a7f554d9d6885"
+    },
+    {
+      "id": "src_26c813cea61dfb3d248e4cde",
+      "title": "Дэвадаса (Баядера)",
+      "author": "Паришурама",
+      "genre": "Пьеса",
+      "translator": "Александр Николаевич Островский",
+      "url": "https://samsara3000.github.io/relit-library/books/src_26c813cea61dfb3d248e4cde.fb2",
+      "size": 31491,
+      "sha256": "57f2838932c04f1bb6b96fa78f294f5594cc9b966225c7079911cac076166816"
+    },
+    {
+      "id": "src_5e040cdd18b8bbcdbee95d6c",
+      "title": "Наль и Дамаянти",
+      "author": "Из «Махабхараты»",
+      "genre": "Стихотворное переложение",
+      "translator": "Василий Андреевич Жуковский",
+      "url": "https://samsara3000.github.io/relit-library/books/src_5e040cdd18b8bbcdbee95d6c.fb2",
+      "size": 263021,
+      "sha256": "d5f933f0396244bed911ea71ff92bf3365b9d939441ba76ec430855bed3f920d"
+    },
+    {
+      "id": "src_1c25eda77d39fdb6ce462d89",
+      "title": "Рустем и Зораб",
+      "author": "По «Шахнаме» Фирдоуси",
+      "genre": "Стихотворное переложение",
+      "translator": "Василий Андреевич Жуковский",
+      "url": "https://samsara3000.github.io/relit-library/books/src_1c25eda77d39fdb6ce462d89.fb2",
+      "size": 292327,
+      "sha256": "1deacb00291e59817f68f3f181dd168a8f30cb66098cbefe1bffa516ca78666b"
+    },
+    {
+      "id": "src_f8c9ade05dd08534165459ff",
+      "title": "Армянская средневековая лирика",
+      "author": "Разные авторы",
+      "genre": "Поэзия",
+      "translator": "Валерий Яковлевич Брюсов",
+      "url": "https://samsara3000.github.io/relit-library/books/src_f8c9ade05dd08534165459ff.fb2",
+      "size": 135344,
+      "sha256": "ddc07ad9d32db6a06d970857078d6001ddf076f992683d71c4feca9d8bcc2ffd"
+    },
+    {
+      "id": "src_dbb4ff08940232eec70fdd2c",
+      "title": "Любовь и ненависть",
+      "author": "Народные песни",
+      "genre": "Поэзия",
+      "translator": "Константин Дмитриевич Бальмонт",
+      "url": "https://samsara3000.github.io/relit-library/books/src_dbb4ff08940232eec70fdd2c.fb2",
+      "size": 219675,
+      "sha256": "d6944a0546e54f5a835d38bcf9e976b35a8ecd1e77ba00445819647cb11f6624"
+    },
+    {
+      "id": "src_a58e6403c0cf7d52ceecc029",
+      "title": "Песни славянских народов",
+      "author": "Разные авторы",
+      "genre": "Поэзия",
+      "translator": "Аполлон Николаевич Майков",
+      "url": "https://samsara3000.github.io/relit-library/books/src_a58e6403c0cf7d52ceecc029.fb2",
+      "size": 62672,
+      "sha256": "9a1b9db08b31ad046f012882994c51ca8f90d44a3323519dbb06d33f2ed80d48"
+    },
+    {
+      "id": "src_9a1b6429dc67b173c0e3eb6c",
+      "title": "Из еврейских поэтов",
+      "author": "Разные авторы",
+      "genre": "Поэзия",
+      "translator": "Владислав Фелицианович Ходасевич",
+      "url": "https://samsara3000.github.io/relit-library/books/src_9a1b6429dc67b173c0e3eb6c.fb2",
+      "size": 260175,
+      "sha256": "926fb67681d0bcf7a0c2632c982c21124b472cde36d8853b909dcfd36f4985b4"
+    },
+    {
+      "id": "src_bb225b89a207fedb5a609aba",
+      "title": "Идиот",
+      "author": "Федор Михайлович Достоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_bb225b89a207fedb5a609aba.fb2",
+      "size": 2644809,
+      "sha256": "bb225b89a207fedb5a609aba0d31d572cae3a09d9d5d0474eeec708bfe9756f0"
+    },
+    {
+      "id": "src_ef9dc4e0363df3e2384c5d16",
+      "title": "Обрыв",
+      "author": "Иван Александрович Гончаров",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_ef9dc4e0363df3e2384c5d16.fb2",
+      "size": 2641289,
+      "sha256": "ef9dc4e0363df3e2384c5d16df433f03baa3a36198fb351eb6b093d7a35cf1e0"
+    },
+    {
+      "id": "src_1012fd7cee04068e77a3789d",
+      "title": "Бесы",
+      "author": "Федор Михайлович Достоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_1012fd7cee04068e77a3789d.fb2",
+      "size": 3511984,
+      "sha256": "1012fd7cee04068e77a3789ddcc494d0c2dc0468f741c77937799b143c56f73b"
+    },
+    {
+      "id": "src_817a87d6097a4550d7ecb589",
+      "title": "Воскресение",
+      "author": "Лев Николаевич Толстой",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_817a87d6097a4550d7ecb589.fb2",
+      "size": 1807003,
+      "sha256": "817a87d6097a4550d7ecb589efeae5368888c15c769e1cdd83a20ee258a784ad"
+    },
+    {
+      "id": "src_19c8876ab59bf13875490350",
+      "title": "Олеся",
+      "author": "Александр Иванович Куприн",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_19c8876ab59bf13875490350.fb2",
+      "size": 266688,
+      "sha256": "19c8876ab59bf13875490350da5356f9ed1d3326da3fd3f9eb576bc2b392f130"
+    },
+    {
+      "id": "src_b963b86af73eb50431a5315d",
+      "title": "Герой нашего времени",
+      "author": "Михаил Юрьевич Лермонтов",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_b963b86af73eb50431a5315d.fb2",
+      "size": 586907,
+      "sha256": "b963b86af73eb50431a5315dd1cc8c85097b16772546ae84fa76aeaec98ead4c"
+    },
+    {
+      "id": "src_c700e88b5f3df81d58be1699",
+      "title": "Отцы и дети",
+      "author": "Иван Сергеевич Тургенев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_c700e88b5f3df81d58be1699.fb2",
+      "size": 657823,
+      "sha256": "c700e88b5f3df81d58be169977f7d82eb69634b4e65e7a43a76cd689e019f1b6"
+    },
+    {
+      "id": "src_ef392672683d7ec66a508bd8",
+      "title": "Санин",
+      "author": "Михаил Петрович Арцыбашев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_ef392672683d7ec66a508bd8.fb2",
+      "size": 1058258,
+      "sha256": "ef392672683d7ec66a508bd8756734c784d5a283e39d3fe2797245cc150057ec"
+    },
+    {
+      "id": "src_b1696c7e8e3c6ee42545aa29",
+      "title": "Бедные люди",
+      "author": "Федор Михайлович Достоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_b1696c7e8e3c6ee42545aa29.fb2",
+      "size": 537138,
+      "sha256": "b1696c7e8e3c6ee42545aa2918b52ed902d4d561b80785e67f183df6227680bb"
+    },
+    {
+      "id": "src_285f11bc27eddd9e7cb786ae",
+      "title": "Белые ночи",
+      "author": "Федор Михайлович Достоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_285f11bc27eddd9e7cb786ae.fb2",
+      "size": 213677,
+      "sha256": "285f11bc27eddd9e7cb786ae32b2fbf000fa65ae693259f900336b9fd54d28e3"
+    },
+    {
+      "id": "src_492be13bd8ec2ebfc5f0c314",
+      "title": "Вечный муж",
+      "author": "Федор Михайлович Достоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_492be13bd8ec2ebfc5f0c314.fb2",
+      "size": 570702,
+      "sha256": "492be13bd8ec2ebfc5f0c314b3318895c71d50aa03ee379d51a94ffd8a19d58d"
+    },
+    {
+      "id": "src_84c953eff921399ac0532829",
+      "title": "Дядюшкин сон",
+      "author": "Федор Михайлович Достоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_84c953eff921399ac0532829.fb2",
+      "size": 534229,
+      "sha256": "84c953eff921399ac0532829218ffe5d0528907ddcd05c336f9c81a10095f5c3"
+    },
+    {
+      "id": "src_1f24f02a6ec9ec2158ca04ed",
+      "title": "Записки из подполья",
+      "author": "Федор Михайлович Достоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_1f24f02a6ec9ec2158ca04ed.fb2",
+      "size": 472151,
+      "sha256": "1f24f02a6ec9ec2158ca04ed1dccdde626b19f8c81117c01f5658adedb44b759"
+    },
+    {
+      "id": "src_bacf69f89dfbf2231e989726",
+      "title": "Игрок",
+      "author": "Федор Михайлович Достоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_bacf69f89dfbf2231e989726.fb2",
+      "size": 545564,
+      "sha256": "bacf69f89dfbf2231e989726ad57ba0d63122522807301c940706b5eeaf2e276"
+    },
+    {
+      "id": "src_8dc23a86c9c9639bad156d65",
+      "title": "Кроткая",
+      "author": "Федор Михайлович Достоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_8dc23a86c9c9639bad156d65.fb2",
+      "size": 143957,
+      "sha256": "8dc23a86c9c9639bad156d6579c4c7aea985a9601c71b23beff25e3e571de831"
+    },
+    {
+      "id": "src_a957a4e197eb9b263a82001e",
+      "title": "Подросток",
+      "author": "Федор Михайлович Достоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_a957a4e197eb9b263a82001e.fb2",
+      "size": 2478614,
+      "sha256": "a957a4e197eb9b263a82001e44e0a0f523d50d14ec8cd77874b0f54beb71479e"
+    },
+    {
+      "id": "src_60762d8b44d3cf7eee86dab5",
+      "title": "Село Степанчиково и его обитатели",
+      "author": "Федор Михайлович Достоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_60762d8b44d3cf7eee86dab5.fb2",
+      "size": 896645,
+      "sha256": "60762d8b44d3cf7eee86dab516160fd151776add39a50682640fcccdfb942c67"
+    },
+    {
+      "id": "src_96f799622fc667d4fe504472",
+      "title": "Униженные и оскорбленные",
+      "author": "Федор Михайлович Достоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_96f799622fc667d4fe504472.fb2",
+      "size": 1418380,
+      "sha256": "96f799622fc667d4fe50447260df4f46620c7b6de3b081ac4a133c8ddb192124"
+    },
+    {
+      "id": "src_58afda1139623a1a0eab12ca",
+      "title": "Записки из мертвого дома",
+      "author": "Федор Михайлович Достоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_58afda1139623a1a0eab12ca.fb2",
+      "size": 1206344,
+      "sha256": "58afda1139623a1a0eab12ca45dded7b00ef149e20b745733fd66aa0bec69d81"
+    },
+    {
+      "id": "src_bb799e6628a9d4e571198240",
+      "title": "Рассказ о семи повешенных",
+      "author": "Леонид Николаевич Андреев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_bb799e6628a9d4e571198240.fb2",
+      "size": 249038,
+      "sha256": "bb799e6628a9d4e5711982406558e13c07beb85f526121df08215f0f883c9a88"
+    },
+    {
+      "id": "src_6ede45e68a4e13b764ae2565",
+      "title": "В тумане",
+      "author": "Леонид Николаевич Андреев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_6ede45e68a4e13b764ae2565.fb2",
+      "size": 164889,
+      "sha256": "6ede45e68a4e13b764ae256552afd3d0d49dc0b92581f1ad644ec76fb6d88162"
+    },
+    {
+      "id": "src_d85639b907324d3273ccc9ab",
+      "title": "Губернатор",
+      "author": "Леонид Николаевич Андреев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_d85639b907324d3273ccc9ab.fb2",
+      "size": 210857,
+      "sha256": "d85639b907324d3273ccc9abf9de41ec0cf6a36fecc5d4f025325cd760edcbf8"
+    },
+    {
+      "id": "src_8484778b94b4a03b7e255371",
+      "title": "Жизнь Василия Фивейского",
+      "author": "Леонид Николаевич Андреев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_8484778b94b4a03b7e255371.fb2",
+      "size": 262158,
+      "sha256": "8484778b94b4a03b7e255371622f8b97fabbd874f3c7abba93d6dc1fafb620e5"
+    },
+    {
+      "id": "src_878ccae458b9e1bf36a6f375",
+      "title": "Иуда Искариот",
+      "author": "Леонид Николаевич Андреев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_878ccae458b9e1bf36a6f375.fb2",
+      "size": 216639,
+      "sha256": "878ccae458b9e1bf36a6f375b3f6465097d6fd0f69084d0ab11d3a83ec30761b"
+    },
+    {
+      "id": "src_d2f6203a35b1f5c9faae261f",
+      "title": "Красный смех",
+      "author": "Леонид Николаевич Андреев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_d2f6203a35b1f5c9faae261f.fb2",
+      "size": 244809,
+      "sha256": "d2f6203a35b1f5c9faae261f295a6c31a85a6614fd47e8af2567400c16cb34d3"
+    },
+    {
+      "id": "src_3cde9b3ad030b661c411895b",
+      "title": "Иго войны",
+      "author": "Леонид Николаевич Андреев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_3cde9b3ad030b661c411895b.fb2",
+      "size": 350943,
+      "sha256": "3cde9b3ad030b661c411895b62066e5d677017dc29470bb65a3034a177400182"
+    },
+    {
+      "id": "src_ce25e13ff4b0db0145ad0f2a",
+      "title": "Рабочий Шевырев",
+      "author": "Михаил Петрович Арцыбашев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_ce25e13ff4b0db0145ad0f2a.fb2",
+      "size": 316950,
+      "sha256": "ce25e13ff4b0db0145ad0f2ac0112eb5514eb78df16539c66c8bbb345c677c6c"
+    },
+    {
+      "id": "src_3409cdaa9f4eb136c28b550a",
+      "title": "Роман маленькой женщины",
+      "author": "Михаил Петрович Арцыбашев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_3409cdaa9f4eb136c28b550a.fb2",
+      "size": 114239,
+      "sha256": "3409cdaa9f4eb136c28b550a1d8149a6f7193e2ffd6a82e7238088813e7df5ba"
+    },
+    {
+      "id": "src_2a8cc2db370f4c507603149b",
+      "title": "Смерть Ланде",
+      "author": "Михаил Петрович Арцыбашев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_2a8cc2db370f4c507603149b.fb2",
+      "size": 385286,
+      "sha256": "2a8cc2db370f4c507603149b5d9a4f3f01921570a2584b252b7273f1aad0f6b5"
+    },
+    {
+      "id": "src_c34164dd2d21ab7cc362c4db",
+      "title": "У последней черты",
+      "author": "Михаил Петрович Арцыбашев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_c34164dd2d21ab7cc362c4db.fb2",
+      "size": 1582256,
+      "sha256": "c34164dd2d21ab7cc362c4db61f06b21c509bf17ae3bc2b3606be32efd1ce8a6"
+    },
+    {
+      "id": "src_24275dde70136a8a97db9c16",
+      "title": "Аммалат-бек",
+      "author": "Александр Александрович Бестужев-Марлинский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_24275dde70136a8a97db9c16.fb2",
+      "size": 460652,
+      "sha256": "24275dde70136a8a97db9c169ddd5f9553b3b7bac4c88293d8cd7604f28c20bb"
+    },
+    {
+      "id": "src_407d5fbf75828fd02f282baf",
+      "title": "Испытание",
+      "author": "Александр Александрович Бестужев-Марлинский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_407d5fbf75828fd02f282baf.fb2",
+      "size": 241861,
+      "sha256": "407d5fbf75828fd02f282baff685cb0cf5fe7ca5a29a3274abb2e9009bb94188"
+    },
+    {
+      "id": "src_116ee7287697aedd6d08ab92",
+      "title": "Латник",
+      "author": "Александр Александрович Бестужев-Марлинский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_116ee7287697aedd6d08ab92.fb2",
+      "size": 184560,
+      "sha256": "116ee7287697aedd6d08ab920054c2cf6c7335df511302b4848bfbcecc4d7745"
+    },
+    {
+      "id": "src_6cc532d1b5280263b6a2a8f1",
+      "title": "Лейтенант Белозор",
+      "author": "Александр Александрович Бестужев-Марлинский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_6cc532d1b5280263b6a2a8f1.fb2",
+      "size": 299587,
+      "sha256": "6cc532d1b5280263b6a2a8f19ca2acd4989f621567676605c518342603390cc9"
+    },
+    {
+      "id": "src_e65d73f0fff3e42acaa1fc24",
+      "title": "Мореход Никитин",
+      "author": "Александр Александрович Бестужев-Марлинский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_e65d73f0fff3e42acaa1fc24.fb2",
+      "size": 137232,
+      "sha256": "e65d73f0fff3e42acaa1fc24b7d7fa145224cbd910588e30e032d7fdb56fbc26"
+    },
+    {
+      "id": "src_3eaa8a5bf86e76c693de1db6",
+      "title": "Мулла-нур",
+      "author": "Александр Александрович Бестужев-Марлинский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_3eaa8a5bf86e76c693de1db6.fb2",
+      "size": 568907,
+      "sha256": "3eaa8a5bf86e76c693de1db67361f7cda79d0e2e96df37fa7d1063389c20acf1"
+    },
+    {
+      "id": "src_5e706470263b3d6eadf4782e",
+      "title": "Ревельский турнир",
+      "author": "Александр Александрович Бестужев-Марлинский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_5e706470263b3d6eadf4782e.fb2",
+      "size": 124502,
+      "sha256": "5e706470263b3d6eadf4782ed8e7825b58aa8c647de4433150197913252c6442"
+    },
+    {
+      "id": "src_7a4efc0311c03d3d3854c444",
+      "title": "Роман и Ольга",
+      "author": "Александр Александрович Бестужев-Марлинский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_7a4efc0311c03d3d3854c444.fb2",
+      "size": 138051,
+      "sha256": "7a4efc0311c03d3d3854c444ec028ad4e57b859dc7f3e0d70fc456b9c0116a46"
+    },
+    {
+      "id": "src_b92b1755a88d333de38ebdea",
+      "title": "Фрегат \"Надежда\"",
+      "author": "Александр Александрович Бестужев-Марлинский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_b92b1755a88d333de38ebdea.fb2",
+      "size": 441659,
+      "sha256": "b92b1755a88d333de38ebdeaffdebd6a623e84a71efb412cb9708af3de5faf10"
+    },
+    {
+      "id": "src_637514f7033a3a5a56f2356b",
+      "title": "Яр",
+      "author": "Сергей Александрович Есенин",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_637514f7033a3a5a56f2356b.fb2",
+      "size": 564553,
+      "sha256": "637514f7033a3a5a56f2356b76f7343c0a04fcaaa164c1ff8b25a727b712a1fa"
+    },
+    {
+      "id": "src_3d8818590e0c9345aa34efe7",
+      "title": "Семейство Гольц",
+      "author": "Афанасий Афанасьевич Фет",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_3d8818590e0c9345aa34efe7.fb2",
+      "size": 155665,
+      "sha256": "3d8818590e0c9345aa34efe704b808e32b6946ab50867ed323e402f36a13b5c9"
+    },
+    {
+      "id": "src_f397fd92413724394623c1e0",
+      "title": "Надежда Николаевна",
+      "author": "Всеволод Михайлович Гаршин",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_f397fd92413724394623c1e0.fb2",
+      "size": 223599,
+      "sha256": "f397fd92413724394623c1e07560cd2b492e92161afc57848e5e5df01f848455"
+    },
+    {
+      "id": "src_11a81922e36f54e3c9ba8a1f",
+      "title": "Кто виноват?",
+      "author": "Александр Иванович Герцен",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_11a81922e36f54e3c9ba8a1f.fb2",
+      "size": 804472,
+      "sha256": "11a81922e36f54e3c9ba8a1f7c632c9902d88370c4ae503dbbbd18b389f8a1e7"
+    },
+    {
+      "id": "src_3b776c8388dcda6d6cfbc12e",
+      "title": "Чертова кукла",
+      "author": "Зинаида Николаевна Гиппиус",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_3b776c8388dcda6d6cfbc12e.fb2",
+      "size": 575575,
+      "sha256": "3b776c8388dcda6d6cfbc12eb6b0f2df7e4a57fb712cd80966f6314f0b14514c"
+    },
+    {
+      "id": "src_66f631ecab3cd0131f294a4e",
+      "title": "Вий",
+      "author": "Николай Васильевич Гоголь",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_66f631ecab3cd0131f294a4e.fb2",
+      "size": 142503,
+      "sha256": "66f631ecab3cd0131f294a4eec617d4f19de014f1833589ca2b4d307ac0d5a11"
+    },
+    {
+      "id": "src_c36b3145a77e8a6cd7f5d351",
+      "title": "Невский проспект",
+      "author": "Николай Васильевич Гоголь",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_c36b3145a77e8a6cd7f5d351.fb2",
+      "size": 133346,
+      "sha256": "c36b3145a77e8a6cd7f5d3517a05a851a1748de8d4f83ce6b528d884ddf846fb"
+    },
+    {
+      "id": "src_9a445b7f43a9a8f6886dca8f",
+      "title": "Нос",
+      "author": "Николай Васильевич Гоголь",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_9a445b7f43a9a8f6886dca8f.fb2",
+      "size": 93058,
+      "sha256": "9a445b7f43a9a8f6886dca8faa634578ea5b4899bb5721249a071d5d26d2505d"
+    },
+    {
+      "id": "src_24727aeac3b6952a7981160a",
+      "title": "Портрет",
+      "author": "Николай Васильевич Гоголь",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_24727aeac3b6952a7981160a.fb2",
+      "size": 211369,
+      "sha256": "24727aeac3b6952a7981160a85eb175e97ffe6741603ea8d0383a896f1e6197b"
+    },
+    {
+      "id": "src_1474ffa3e675eedbe89fe2c3",
+      "title": "Тарас Бульба",
+      "author": "Николай Васильевич Гоголь",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_1474ffa3e675eedbe89fe2c3.fb2",
+      "size": 433779,
+      "sha256": "1474ffa3e675eedbe89fe2c341a123042c7747e954fcbf658f61f5c8d094d970"
+    },
+    {
+      "id": "src_1236859158c709aec9ac81b3",
+      "title": "Шинель",
+      "author": "Николай Васильевич Гоголь",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_1236859158c709aec9ac81b3.fb2",
+      "size": 120912,
+      "sha256": "1236859158c709aec9ac81b3150300adf4386a16c6de38524c063a2a6cbaf096"
+    },
+    {
+      "id": "src_fa0d01e6467af548cb8e814c",
+      "title": "Бывшие люди",
+      "author": "Максим Горький",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_fa0d01e6467af548cb8e814c.fb2",
+      "size": 214944,
+      "sha256": "fa0d01e6467af548cb8e814c251d4619deeb1d91a6894cdb5333154504da6a79"
+    },
+    {
+      "id": "src_60df39c25716850077b9034f",
+      "title": "В людях",
+      "author": "Максим Горький",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_60df39c25716850077b9034f.fb2",
+      "size": 986904,
+      "sha256": "60df39c25716850077b9034fe5b2fbc861644d8a46799bd7269da77ec84f13bd"
+    },
+    {
+      "id": "src_da121e90b3446ecc4780a20b",
+      "title": "Варенька Олесова",
+      "author": "Максим Горький",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_da121e90b3446ecc4780a20b.fb2",
+      "size": 308206,
+      "sha256": "da121e90b3446ecc4780a20bd3a4ac630943c08aa0587dc239dd7d240cfb1ecb"
+    },
+    {
+      "id": "src_40edc08e4ed3b33e8acad42a",
+      "title": "Дело Артамоновых",
+      "author": "Максим Горький",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_40edc08e4ed3b33e8acad42a.fb2",
+      "size": 867765,
+      "sha256": "40edc08e4ed3b33e8acad42a989d3eb29777001c331a9e663bc7cce44343faa0"
+    },
+    {
+      "id": "src_e8dfd204750aca1c47dabb0b",
+      "title": "Жизнь ненужного человека",
+      "author": "Максим Горький",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_e8dfd204750aca1c47dabb0b.fb2",
+      "size": 655506,
+      "sha256": "e8dfd204750aca1c47dabb0b8ae8dc9759c15e04ba5ecb5ce894fbf8f5fa24fc"
+    },
+    {
+      "id": "src_46ee51c65c113cb4fe044040",
+      "title": "Мать",
+      "author": "Максим Горький",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_46ee51c65c113cb4fe044040.fb2",
+      "size": 1039684,
+      "sha256": "46ee51c65c113cb4fe0440407be730c6c1e5ae3aa71a506085c7dbe0c0318ed0"
+    },
+    {
+      "id": "src_9149ff32721225c86650b256",
+      "title": "Мои университеты",
+      "author": "Максим Горький",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_9149ff32721225c86650b256.fb2",
+      "size": 427056,
+      "sha256": "9149ff32721225c86650b256e0e6a58c9d9c82d3db83322f9a2eaf9c694d6145"
+    },
+    {
+      "id": "src_67327fd4ea237bfc0384b02e",
+      "title": "Супруги Орловы",
+      "author": "Максим Горький",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_67327fd4ea237bfc0384b02e.fb2",
+      "size": 191678,
+      "sha256": "67327fd4ea237bfc0384b02edb575f6da8fd3a45f516134e2af27ee667b9419c"
+    },
+    {
+      "id": "src_8acc6bd2992fa0535505f73b",
+      "title": "Трое",
+      "author": "Максим Горький",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_8acc6bd2992fa0535505f73b.fb2",
+      "size": 935990,
+      "sha256": "8acc6bd2992fa0535505f73bba31f0031939c6ee2886cfb435bb16347cee9b80"
+    },
+    {
+      "id": "src_dac034c4072dd67ef2384c31",
+      "title": "Фома Гордеев",
+      "author": "Максим Горький",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_dac034c4072dd67ef2384c31.fb2",
+      "size": 899226,
+      "sha256": "dac034c4072dd67ef2384c31cf0eedb6759055a556af836379ea7f3a7d789c4a"
+    },
+    {
+      "id": "src_f8071b9a618b42a49bcc5720",
+      "title": "Антон-Горемыка",
+      "author": "Дмитрий Васильевич Григорович",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_f8071b9a618b42a49bcc5720.fb2",
+      "size": 384228,
+      "sha256": "f8071b9a618b42a49bcc572030755c9f25494e3c13896f5041e4e0e024fd50a5"
+    },
+    {
+      "id": "src_7fde9105117b069142fae2c3",
+      "title": "Гуттаперчевый мальчик",
+      "author": "Дмитрий Васильевич Григорович",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_7fde9105117b069142fae2c3.fb2",
+      "size": 159001,
+      "sha256": "7fde9105117b069142fae2c32aea5e000433db30e56c8110548aab2577193577"
+    },
+    {
+      "id": "src_8a2544898c3478c9d7547f8e",
+      "title": "Деревня",
+      "author": "Дмитрий Васильевич Григорович",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_8a2544898c3478c9d7547f8e.fb2",
+      "size": 232666,
+      "sha256": "8a2544898c3478c9d7547f8e8dda1a0f8b7dbe4e6fb203ea396b49bb5077b869"
+    },
+    {
+      "id": "src_2c0a716ca17eac456e3bd9bc",
+      "title": "Переселенцы",
+      "author": "Дмитрий Васильевич Григорович",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_2c0a716ca17eac456e3bd9bc.fb2",
+      "size": 1622607,
+      "sha256": "2c0a716ca17eac456e3bd9bce196b86fc88ee331c2a38d83cbf9d5ca1064a563"
+    },
+    {
+      "id": "src_938548616ded12e23e5bee23",
+      "title": "Рыбаки",
+      "author": "Дмитрий Васильевич Григорович",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_938548616ded12e23e5bee23.fb2",
+      "size": 1286389,
+      "sha256": "938548616ded12e23e5bee2353c854877c28014fa7febe86df0c99ff97da88a7"
+    },
+    {
+      "id": "src_db1bc894f116a927a8f2d03c",
+      "title": "Двенадцать стульев",
+      "author": "Илья Ильф и Евгений Петров",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_db1bc894f116a927a8f2d03c.fb2",
+      "size": 1749137,
+      "sha256": "7dbcc690f583416cbf24d273ff8fd76aef653651ab0fe2f7abd6f07f5cc38682"
+    },
+    {
+      "id": "src_b4e3e776797ea17d93a336a7",
+      "title": "Золотой теленок",
+      "author": "Илья Ильф и Евгений Петров",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_b4e3e776797ea17d93a336a7.fb2",
+      "size": 1741013,
+      "sha256": "47aa1b237a9cdebe026884fdd471647a77be74ab7a41508f2d65da72c743ea1f"
+    },
+    {
+      "id": "src_c1f775f3053fecc5afc1be60",
+      "title": "Светлая личность",
+      "author": "Илья Ильф и Евгений Петров",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_c1f775f3053fecc5afc1be60.fb2",
+      "size": 263725,
+      "sha256": "994bb96a6ed4295676bf48a772b448e5eaf9be30b37082cf4376b9ea5f592624"
+    },
+    {
+      "id": "src_a17ec89348c667d490274f97",
+      "title": "Без языка",
+      "author": "Владимир Галактионович Короленко",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_a17ec89348c667d490274f97.fb2",
+      "size": 502337,
+      "sha256": "a17ec89348c667d490274f97fb782497c80300371bd8303fd5510b18abf45a4b"
+    },
+    {
+      "id": "src_76ffc202320cf78b7a3378c1",
+      "title": "В дурном обществе",
+      "author": "Владимир Галактионович Короленко",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_76ffc202320cf78b7a3378c1.fb2",
+      "size": 218174,
+      "sha256": "76ffc202320cf78b7a3378c19803bfc33de489662d8b0a957975605423f4734b"
+    },
+    {
+      "id": "src_c503be66c987abc7e072f20b",
+      "title": "Слепой музыкант",
+      "author": "Владимир Галактионович Короленко",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_c503be66c987abc7e072f20b.fb2",
+      "size": 467456,
+      "sha256": "c503be66c987abc7e072f20b5014dce7df9e266091b4a655996ce5ccd0edbb62"
+    },
+    {
+      "id": "src_54f7b20de859d3445e29038e",
+      "title": "Впотьмах",
+      "author": "Александр Иванович Куприн",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_54f7b20de859d3445e29038e.fb2",
+      "size": 269843,
+      "sha256": "54f7b20de859d3445e29038e7926d34ec836a184fee416e46b290faf2a9c834f"
+    },
+    {
+      "id": "src_ebc7a239a72644033df4f5b8",
+      "title": "Гранатовый браслет",
+      "author": "Александр Иванович Куприн",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_ebc7a239a72644033df4f5b8.fb2",
+      "size": 172360,
+      "sha256": "ebc7a239a72644033df4f5b8b302d7932f4d0e4ba242ab0d0192c5906c00973b"
+    },
+    {
+      "id": "src_44518714edaca752a727df6a",
+      "title": "Жанета",
+      "author": "Александр Иванович Куприн",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_44518714edaca752a727df6a.fb2",
+      "size": 225499,
+      "sha256": "44518714edaca752a727df6a92624b4508f2b6345667de96f323b166b0e268af"
+    },
+    {
+      "id": "src_9bff9c6884eb550ca5c88c6d",
+      "title": "Колесо времени",
+      "author": "Александр Иванович Куприн",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_9bff9c6884eb550ca5c88c6d.fb2",
+      "size": 238688,
+      "sha256": "9bff9c6884eb550ca5c88c6d6adf975796ba61113b9aa5ba04c8fdce6294d8bc"
+    },
+    {
+      "id": "src_fec78aba6cbcd9c4d281f19a",
+      "title": "Молох",
+      "author": "Александр Иванович Куприн",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_fec78aba6cbcd9c4d281f19a.fb2",
+      "size": 289334,
+      "sha256": "fec78aba6cbcd9c4d281f19af2a48f93ad95953dbf9c51e729d6e2a96a4b46e1"
+    },
+    {
+      "id": "src_5cdf1e11fcc50a4eb6b52963",
+      "title": "На переломе (Кадеты)",
+      "author": "Александр Иванович Куприн",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_5cdf1e11fcc50a4eb6b52963.fb2",
+      "size": 253667,
+      "sha256": "5cdf1e11fcc50a4eb6b529636f2665ccf489873e0ca4830a44cde8f315810667"
+    },
+    {
+      "id": "src_8d6b01d9e2e742561c0ce8df",
+      "title": "Поединок",
+      "author": "Александр Иванович Куприн",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_8d6b01d9e2e742561c0ce8df.fb2",
+      "size": 806133,
+      "sha256": "8d6b01d9e2e742561c0ce8dff51168f010e59b7f68861c0a8ac8554e797f4628"
+    },
+    {
+      "id": "src_57d3cb2a3b4bb68c29679232",
+      "title": "Суламифь",
+      "author": "Александр Иванович Куприн",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_57d3cb2a3b4bb68c29679232.fb2",
+      "size": 192540,
+      "sha256": "57d3cb2a3b4bb68c296792322a346394d99a76f7b78535964a4c997ea6ed58ac"
+    },
+    {
+      "id": "src_7d08911ed262902e3f00f26d",
+      "title": "Юнкера",
+      "author": "Александр Иванович Куприн",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_7d08911ed262902e3f00f26d.fb2",
+      "size": 852375,
+      "sha256": "7d08911ed262902e3f00f26de14c807db7e22bfe8d907e1de7cc825916f5c3df"
+    },
+    {
+      "id": "src_9f2b0177dfcd6acb9719fb2c",
+      "title": "Яма",
+      "author": "Александр Иванович Куприн",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_9f2b0177dfcd6acb9719fb2c.fb2",
+      "size": 1087050,
+      "sha256": "9f2b0177dfcd6acb9719fb2c5591b0714299d1ecfdd7a2da75c0bc76a3335e0a"
+    },
+    {
+      "id": "src_c8ea0d10766801dee31680ea",
+      "title": "Княжна Зизи",
+      "author": "Владимир Федорович Одоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_c8ea0d10766801dee31680ea.fb2",
+      "size": 190790,
+      "sha256": "c8ea0d10766801dee31680ead8ac8e7fb8e94290abbd84884a4976ec87179e40"
+    },
+    {
+      "id": "src_8aca7072a59e1f9576ef7da6",
+      "title": "Княжна Мими",
+      "author": "Владимир Федорович Одоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_8aca7072a59e1f9576ef7da6.fb2",
+      "size": 161509,
+      "sha256": "8aca7072a59e1f9576ef7da67303ec29f88b34b580ea77eb97d5ec4beb1ade79"
+    },
+    {
+      "id": "src_23ffbb8f2be05d9687ec516e",
+      "title": "Косморама",
+      "author": "Владимир Федорович Одоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_23ffbb8f2be05d9687ec516e.fb2",
+      "size": 198967,
+      "sha256": "23ffbb8f2be05d9687ec516e1896c29f1b9a94e19d48b2aad809e687976ee91b"
+    },
+    {
+      "id": "src_074ffde3a47fd8fd6f84d9ec",
+      "title": "Русские ночи",
+      "author": "Владимир Федорович Одоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_074ffde3a47fd8fd6f84d9ec.fb2",
+      "size": 1243356,
+      "sha256": "074ffde3a47fd8fd6f84d9ec38fbb280576fd61bed2610d75b4e07dbdf41eae9"
+    },
+    {
+      "id": "src_4c53ba665b1f1a0cee8f1a72",
+      "title": "Саламандра",
+      "author": "Владимир Федорович Одоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_4c53ba665b1f1a0cee8f1a72.fb2",
+      "size": 326087,
+      "sha256": "4c53ba665b1f1a0cee8f1a720ff83a68c555d1f94b17ae0fa01d35050420263e"
+    },
+    {
+      "id": "src_31c2c41d9a119cd7ae36473d",
+      "title": "Сильфида",
+      "author": "Владимир Федорович Одоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_31c2c41d9a119cd7ae36473d.fb2",
+      "size": 92074,
+      "sha256": "31c2c41d9a119cd7ae36473d51203009e22b4f165a5b9c3f5bd0e2dca1bc5c33"
+    },
+    {
+      "id": "src_c0fafca94aa8ea2b3554e540",
+      "title": "Пиковая дама",
+      "author": "Александр Сергеевич Пушкин",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_c0fafca94aa8ea2b3554e540.fb2",
+      "size": 94991,
+      "sha256": "c0fafca94aa8ea2b3554e5400fe64472db0b817ccc4d8200950804c51b015958"
+    },
+    {
+      "id": "src_523045bee1d60b7c43eaaf5a",
+      "title": "Где лучше?",
+      "author": "Федор Михайлович Решетников",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_523045bee1d60b7c43eaaf5a.fb2",
+      "size": 1573257,
+      "sha256": "523045bee1d60b7c43eaaf5a84e631854c181ce2d4a5d17f2a3f5e42db684cde"
+    },
+    {
+      "id": "src_c352f3249f518b25bb81e7df",
+      "title": "Глумовы",
+      "author": "Федор Михайлович Решетников",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_c352f3249f518b25bb81e7df.fb2",
+      "size": 824649,
+      "sha256": "c352f3249f518b25bb81e7dfa58f19c4907f867b8a079cd8883f73ef804d3b4b"
+    },
+    {
+      "id": "src_9c635655eb6f0b47ae078c5c",
+      "title": "Горнорабочие",
+      "author": "Федор Михайлович Решетников",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_9c635655eb6f0b47ae078c5c.fb2",
+      "size": 386603,
+      "sha256": "9c635655eb6f0b47ae078c5c1a43c608e1850b9524052dbce754298eb5807f6f"
+    },
+    {
+      "id": "src_458fcd3b563c36314a185183",
+      "title": "Подлиповцы",
+      "author": "Федор Михайлович Решетников",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_458fcd3b563c36314a185183.fb2",
+      "size": 529528,
+      "sha256": "458fcd3b563c36314a1851831c2cd585f2b12cf22a74273884638bc3c638006f"
+    },
+    {
+      "id": "src_a4839678ed407680f2d3ae1c",
+      "title": "Свой хлеб",
+      "author": "Федор Михайлович Решетников",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_a4839678ed407680f2d3ae1c.fb2",
+      "size": 1506503,
+      "sha256": "a4839678ed407680f2d3ae1cf7f8fe0a2fdd9928efac89ed58d96d8d0f69bf9c"
+    },
+    {
+      "id": "src_5e6121a9734d9488e090eec2",
+      "title": "Господа Головлевы",
+      "author": "Михаил Евграфович Салтыков-Щедрин",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_5e6121a9734d9488e090eec2.fb2",
+      "size": 1073868,
+      "sha256": "5e6121a9734d9488e090eec2425bd2ebf96cdaa53986fe86d551ba561248e844"
+    },
+    {
+      "id": "src_25d9e81cf4111623e92728b8",
+      "title": "История одного города",
+      "author": "Михаил Евграфович Салтыков-Щедрин",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_25d9e81cf4111623e92728b8.fb2",
+      "size": 1124064,
+      "sha256": "25d9e81cf4111623e92728b89caaf59dd16c70d08dcc7eca20ea5b1b8c2f1730"
+    },
+    {
+      "id": "src_2e5ce8ce11fb062699cd35da",
+      "title": "Мелкий бес",
+      "author": "Федор Сологуб",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_2e5ce8ce11fb062699cd35da.fb2",
+      "size": 983884,
+      "sha256": "2e5ce8ce11fb062699cd35da10d142ad4fce81e3aa3ef78ed0e0d728e6b9843e"
+    },
+    {
+      "id": "src_81ca3f1c28b9e39a4c0c2a86",
+      "title": "Тяжелые сны",
+      "author": "Федор Сологуб",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_81ca3f1c28b9e39a4c0c2a86.fb2",
+      "size": 1117782,
+      "sha256": "81ca3f1c28b9e39a4c0c2a86ca384d8de15393e32fc1d716387eb6c3a245ccdf"
+    },
+    {
+      "id": "src_f65bb4ef524df938e82db23f",
+      "title": "Упырь",
+      "author": "Алексей Константинович Толстой",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_f65bb4ef524df938e82db23f.fb2",
+      "size": 260838,
+      "sha256": "f65bb4ef524df938e82db23f041b7aa39ab21ef0d16d83b8edcfdc530cbb6aab"
+    },
+    {
+      "id": "src_a5172ec1a1942ef560bb8d17",
+      "title": "Детство",
+      "author": "Лев Николаевич Толстой",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_a5172ec1a1942ef560bb8d17.fb2",
+      "size": 353191,
+      "sha256": "a5172ec1a1942ef560bb8d173a199cd22c060488db76ce2a25660bbd7383dbb7"
+    },
+    {
+      "id": "src_fe149dbf335de5fc4d1c03b2",
+      "title": "Казаки",
+      "author": "Лев Николаевич Толстой",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_fe149dbf335de5fc4d1c03b2.fb2",
+      "size": 535555,
+      "sha256": "fe149dbf335de5fc4d1c03b2268debf71b26b8d984ea919f44f88632eb46273f"
+    },
+    {
+      "id": "src_9d67d28b8f8ddb5065bd8cb8",
+      "title": "Крейцерова соната",
+      "author": "Лев Николаевич Толстой",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_9d67d28b8f8ddb5065bd8cb8.fb2",
+      "size": 282103,
+      "sha256": "9d67d28b8f8ddb5065bd8cb854c40646aec290bd1fe04ee9cf6cb9ecdff9ab1b"
+    },
+    {
+      "id": "src_e056716cb2180153a607e8fe",
+      "title": "Отец Сергий",
+      "author": "Лев Николаевич Толстой",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_e056716cb2180153a607e8fe.fb2",
+      "size": 153819,
+      "sha256": "e056716cb2180153a607e8fe44b30cac02823447fcdef1e437dfc3b26bdb4d98"
+    },
+    {
+      "id": "src_fdfee93c7d3b9866883576ad",
+      "title": "Отрочество",
+      "author": "Лев Николаевич Толстой",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_fdfee93c7d3b9866883576ad.fb2",
+      "size": 272171,
+      "sha256": "fdfee93c7d3b9866883576adc28486ea52898589b1b4e789fd840db6bb7fe1e3"
+    },
+    {
+      "id": "src_6a0ff31143e6bf8faefb0f5e",
+      "title": "Поликушка",
+      "author": "Лев Николаевич Толстой",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_6a0ff31143e6bf8faefb0f5e.fb2",
+      "size": 196839,
+      "sha256": "6a0ff31143e6bf8faefb0f5ec33e88d919cc749d830c445399f048c40e1c7aae"
+    },
+    {
+      "id": "src_aa6292d5246330fc2a674056",
+      "title": "Смерть Ивана Ильича",
+      "author": "Лев Николаевич Толстой",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_aa6292d5246330fc2a674056.fb2",
+      "size": 218803,
+      "sha256": "aa6292d5246330fc2a67405634255a5538d2f83f840ba3470bd3d45638b5cd69"
+    },
+    {
+      "id": "src_ebb85d4ec74d3006231800f2",
+      "title": "Хаджи-Мурат",
+      "author": "Лев Николаевич Толстой",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_ebb85d4ec74d3006231800f2.fb2",
+      "size": 420043,
+      "sha256": "ebb85d4ec74d3006231800f2e95c06fc35f61ddf142d87a2a9b83c5d069047a0"
+    },
+    {
+      "id": "src_9a9d5b8e9a149aff369f0831",
+      "title": "Юность",
+      "author": "Лев Николаевич Толстой",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_9a9d5b8e9a149aff369f0831.fb2",
+      "size": 574573,
+      "sha256": "9a9d5b8e9a149aff369f0831495c6d006ca89de9bbc1087bfdce7159b2dc9993"
+    },
+    {
+      "id": "src_f2eedbc09961ab683a053ae7",
+      "title": "Ася",
+      "author": "Иван Сергеевич Тургенев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_f2eedbc09961ab683a053ae7.fb2",
+      "size": 160254,
+      "sha256": "f2eedbc09961ab683a053ae7ac74c92cf4133d8ac27ef29927c801387f438b75"
+    },
+    {
+      "id": "src_4e64f2ebd6635999d6e8471a",
+      "title": "Вешние воды",
+      "author": "Иван Сергеевич Тургенев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_4e64f2ebd6635999d6e8471a.fb2",
+      "size": 466353,
+      "sha256": "4e64f2ebd6635999d6e8471a595bdd1326ba314894499f1ca7359cf6f6b37d26"
+    },
+    {
+      "id": "src_35b9985af458ee014195e380",
+      "title": "Дворянское гнездо",
+      "author": "Иван Сергеевич Тургенев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_35b9985af458ee014195e380.fb2",
+      "size": 1152420,
+      "sha256": "35b9985af458ee014195e38035986b41e41184caa0b9408c0693dbfed51bea47"
+    },
+    {
+      "id": "src_ff0ea821356e5f686197de8c",
+      "title": "Дым",
+      "author": "Иван Сергеевич Тургенев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_ff0ea821356e5f686197de8c.fb2",
+      "size": 584577,
+      "sha256": "ff0ea821356e5f686197de8cad6ec59a1e1b3a0c4d0591facc5ce495a1e4bb32"
+    },
+    {
+      "id": "src_75200c307f5488b67248968e",
+      "title": "Накануне",
+      "author": "Иван Сергеевич Тургенев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_75200c307f5488b67248968e.fb2",
+      "size": 516356,
+      "sha256": "75200c307f5488b67248968e3ebfdc861fa6b4d97f12612949b72bff10dbe67a"
+    },
+    {
+      "id": "src_76d6a3c1da428b4591d2bb8e",
+      "title": "Новь",
+      "author": "Иван Сергеевич Тургенев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_76d6a3c1da428b4591d2bb8e.fb2",
+      "size": 914165,
+      "sha256": "76d6a3c1da428b4591d2bb8e4846183b43fbb8dcfc3b1e4d4c64d96022fac916"
+    },
+    {
+      "id": "src_fbd7aa76f5e78c7a8c53ed68",
+      "title": "Первая любовь",
+      "author": "Иван Сергеевич Тургенев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_fbd7aa76f5e78c7a8c53ed68.fb2",
+      "size": 217342,
+      "sha256": "fbd7aa76f5e78c7a8c53ed688ac0dc8a0bf11075539f285e283e5fa800e7d46b"
+    },
+    {
+      "id": "src_d34bba1d43bf49f711c74889",
+      "title": "После смерти (Клара Милич)",
+      "author": "Иван Сергеевич Тургенев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_d34bba1d43bf49f711c74889.fb2",
+      "size": 191576,
+      "sha256": "d34bba1d43bf49f711c74889b271813ea46d7b5bd7a4d13c7230f3b517819c62"
+    },
+    {
+      "id": "src_4eeab9034ac2d22f285b4e36",
+      "title": "Рудин",
+      "author": "Иван Сергеевич Тургенев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_4eeab9034ac2d22f285b4e36.fb2",
+      "size": 424622,
+      "sha256": "4eeab9034ac2d22f285b4e3656aa52ed0d15dd198efffd50c02c8047445ca79d"
+    },
+    {
+      "id": "src_ec3dff3c9bced767b51b1d5f",
+      "title": "Фауст",
+      "author": "Иван Сергеевич Тургенев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_ec3dff3c9bced767b51b1d5f.fb2",
+      "size": 271151,
+      "sha256": "ec3dff3c9bced767b51b1d5f4120d9d86fea8605e861341a7a762bf583d655ca"
+    },
+    {
+      "id": "src_85bf4455da5d2f3d3a7c2ae3",
+      "title": "Алатырь",
+      "author": "Евгений Иванович Замятин",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_85bf4455da5d2f3d3a7c2ae3.fb2",
+      "size": 114941,
+      "sha256": "85bf4455da5d2f3d3a7c2ae3e9f3e783bcf4a6abff12d6d2cf85a45670dec39f"
+    },
+    {
+      "id": "src_ff5b14db325cbda882514386",
+      "title": "На куличках",
+      "author": "Евгений Иванович Замятин",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_ff5b14db325cbda882514386.fb2",
+      "size": 248815,
+      "sha256": "ff5b14db325cbda88251438697d1c1c652414169c23ced8197efbafce6308f91"
+    },
+    {
+      "id": "src_0fe9d0779024cd213cc2d54a",
+      "title": "Наводнение",
+      "author": "Евгений Иванович Замятин",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_0fe9d0779024cd213cc2d54a.fb2",
+      "size": 117724,
+      "sha256": "0fe9d0779024cd213cc2d54a9a398631f30b2492e1baca97884344d477a3daaf"
+    },
+    {
+      "id": "src_a70b2dfb14d38c1791297f70",
+      "title": "Вишневый сад",
+      "author": "Антон Павлович Чехов",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_a70b2dfb14d38c1791297f70.fb2",
+      "size": 156711,
+      "sha256": "a70b2dfb14d38c1791297f704fdb8d5fffce8e0f5431e50c24339ecccc4a4a4b"
+    },
+    {
+      "id": "src_c97e1bf0f8f646cf1288abed",
+      "title": "Дядя Ваня",
+      "author": "Антон Павлович Чехов",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_c97e1bf0f8f646cf1288abed.fb2",
+      "size": 147798,
+      "sha256": "c97e1bf0f8f646cf1288abed2f9e0a484a0b171aebd718d9c6ad09b4b16cf813"
+    },
+    {
+      "id": "src_73e35a3c18f5e34f344420d1",
+      "title": "Иванов",
+      "author": "Антон Павлович Чехов",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_73e35a3c18f5e34f344420d1.fb2",
+      "size": 199176,
+      "sha256": "73e35a3c18f5e34f344420d168762ccfbc0e82e163c467870cacf82686accbd0"
+    },
+    {
+      "id": "src_4b2c6ef900e23e3663738626",
+      "title": "Три сестры",
+      "author": "Антон Павлович Чехов",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_4b2c6ef900e23e3663738626.fb2",
+      "size": 193056,
+      "sha256": "4b2c6ef900e23e36637386261f8b4e29a1da814025d7029fff039e6a2afb154f"
+    },
+    {
+      "id": "src_bea45197ef14de0228593338",
+      "title": "Чайка",
+      "author": "Антон Павлович Чехов",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_bea45197ef14de0228593338.fb2",
+      "size": 162095,
+      "sha256": "bea45197ef14de02285933388729c5a12b8c817d1999afdc66b213003caa516f"
+    },
+    {
+      "id": "src_c201f1af9c661fef5f49e3c6",
+      "title": "Анатэма",
+      "author": "Леонид Николаевич Андреев",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_c201f1af9c661fef5f49e3c6.fb2",
+      "size": 368759,
+      "sha256": "c201f1af9c661fef5f49e3c687dc49069d2a548e776ad71bbec3a677d50b56c8"
+    },
+    {
+      "id": "src_d544c16f02a9df9f9c00ef6e",
+      "title": "Анфиса",
+      "author": "Леонид Николаевич Андреев",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_d544c16f02a9df9f9c00ef6e.fb2",
+      "size": 293422,
+      "sha256": "d544c16f02a9df9f9c00ef6e8cc62fbe7a143e4c9550a7c242ef9d32503b51bb"
+    },
+    {
+      "id": "src_a4c0b33413b241b13a699d51",
+      "title": "Дни нашей жизни",
+      "author": "Леонид Николаевич Андреев",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_a4c0b33413b241b13a699d51.fb2",
+      "size": 253166,
+      "sha256": "a4c0b33413b241b13a699d518f5a2006eb5bcd604853d90fc91e0df6d17ce850"
+    },
+    {
+      "id": "src_d364ac60dcd92afcd256b5be",
+      "title": "Екатерина Ивановна",
+      "author": "Леонид Николаевич Андреев",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_d364ac60dcd92afcd256b5be.fb2",
+      "size": 243127,
+      "sha256": "d364ac60dcd92afcd256b5be4c98f284d71aa98d414bed2e847429528af6f42a"
+    },
+    {
+      "id": "src_5a7952805ea0cb9bb6abb380",
+      "title": "К звёздам",
+      "author": "Леонид Николаевич Андреев",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_5a7952805ea0cb9bb6abb380.fb2",
+      "size": 235229,
+      "sha256": "5a7952805ea0cb9bb6abb380af3d2756b6ffad7313ca3a4ae20eaf50419109af"
+    },
+    {
+      "id": "src_d1d3425a7f8583fd4c430e5d",
+      "title": "Лаодамия",
+      "author": "Иннокентий Федорович Анненский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_d1d3425a7f8583fd4c430e5d.fb2",
+      "size": 142873,
+      "sha256": "d1d3425a7f8583fd4c430e5dc937c4ae237168db8c8bced52996a35ac0657489"
+    },
+    {
+      "id": "src_960af7b7e94d9744a41eb904",
+      "title": "Царь Иксион",
+      "author": "Иннокентий Федорович Анненский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_960af7b7e94d9744a41eb904.fb2",
+      "size": 156487,
+      "sha256": "960af7b7e94d9744a41eb9043d44e20b0ff6e78ad95150b4fc3d99937e477d0a"
+    },
+    {
+      "id": "src_2065c40f2a8c9937db1b628f",
+      "title": "Ревность",
+      "author": "Михаил Петрович Арцыбашев",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_2065c40f2a8c9937db1b628f.fb2",
+      "size": 273807,
+      "sha256": "2065c40f2a8c9937db1b628fea1fb193429fb03f933443dde56d8a4054a0f626"
+    },
+    {
+      "id": "src_b318b9379b40e40ebf6955eb",
+      "title": "Роза и крест",
+      "author": "Александр Александрович Блок",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_b318b9379b40e40ebf6955eb.fb2",
+      "size": 154532,
+      "sha256": "b318b9379b40e40ebf6955eb6040d439f95f4abab3ff70dc6c976f8a68621fe9"
+    },
+    {
+      "id": "src_78c26868149069b05e4100c5",
+      "title": "Зеленое кольцо",
+      "author": "Зинаида Николаевна Гиппиус",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_78c26868149069b05e4100c5.fb2",
+      "size": 201091,
+      "sha256": "78c26868149069b05e4100c569acc5597cfe24568a6aa21ec1baefe5f407b8af"
+    },
+    {
+      "id": "src_edd900447ad33d50a617f204",
+      "title": "Женитьба",
+      "author": "Николай Васильевич Гоголь",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_edd900447ad33d50a617f204.fb2",
+      "size": 184045,
+      "sha256": "edd900447ad33d50a617f204b5e92e342026348433e422f2aafa790f33a77ea4"
+    },
+    {
+      "id": "src_6f6c30f7a72bad9cdbe87783",
+      "title": "Ревизор",
+      "author": "Николай Васильевич Гоголь",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_6f6c30f7a72bad9cdbe87783.fb2",
+      "size": 301270,
+      "sha256": "6f6c30f7a72bad9cdbe87783365d327c3152f32813458435c971f3aeadf89002"
+    },
+    {
+      "id": "src_61cb0f9b6252edb8c8e6b122",
+      "title": "Варвары",
+      "author": "Максим Горький",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_61cb0f9b6252edb8c8e6b122.fb2",
+      "size": 292220,
+      "sha256": "61cb0f9b6252edb8c8e6b12264a7a1d5339e853baab27629012574a4d88b6492"
+    },
+    {
+      "id": "src_34cbdb0a0d4e12fccd6725a8",
+      "title": "Враги",
+      "author": "Максим Горький",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_34cbdb0a0d4e12fccd6725a8.fb2",
+      "size": 246672,
+      "sha256": "34cbdb0a0d4e12fccd6725a8494c2c9a59ff9075dd521483b7d63f7e1bb8d306"
+    },
+    {
+      "id": "src_818506a5186917af1c178ba5",
+      "title": "Дачники",
+      "author": "Максим Горький",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_818506a5186917af1c178ba5.fb2",
+      "size": 357908,
+      "sha256": "818506a5186917af1c178ba5115f347235dd5bb4bba8b1af78ec460a0382d6d4"
+    },
+    {
+      "id": "src_7db126db755777d8d6ff8d26",
+      "title": "Дети солнца",
+      "author": "Максим Горький",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_7db126db755777d8d6ff8d26.fb2",
+      "size": 301949,
+      "sha256": "7db126db755777d8d6ff8d26ef6979c4229c63490609fd37842707f7abdd354d"
+    },
+    {
+      "id": "src_543ea7d12b7be7db85f77524",
+      "title": "Мещане",
+      "author": "Максим Горький",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_543ea7d12b7be7db85f77524.fb2",
+      "size": 278770,
+      "sha256": "543ea7d12b7be7db85f7752423f655d73dff057bfc582a2d198d34013386f351"
+    },
+    {
+      "id": "src_421c6c6e9ca627bf26686a5d",
+      "title": "На дне",
+      "author": "Максим Горький",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_421c6c6e9ca627bf26686a5d.fb2",
+      "size": 201943,
+      "sha256": "421c6c6e9ca627bf26686a5d8bd74666c9446ebe0510e1f985cc57b2764713a2"
+    },
+    {
+      "id": "src_bdd481e1568c595a255b0f9b",
+      "title": "Горе от ума",
+      "author": "Александр Сергеевич Грибоедов",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_bdd481e1568c595a255b0f9b.fb2",
+      "size": 256744,
+      "sha256": "bdd481e1568c595a255b0f9b40a1444069db3fedfb9fa081ff728123dd9e712d"
+    },
+    {
+      "id": "src_561d76c26d7b8d437168cc59",
+      "title": "Маскарад",
+      "author": "Михаил Юрьевич Лермонтов",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_561d76c26d7b8d437168cc59.fb2",
+      "size": 210950,
+      "sha256": "561d76c26d7b8d437168cc5931e9ada9c03d6895518113901fd21a7fb6532e23"
+    },
+    {
+      "id": "src_9c0e06ffea1dc814519d7130",
+      "title": "Баня",
+      "author": "Владимир Владимирович Маяковский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_9c0e06ffea1dc814519d7130.fb2",
+      "size": 446236,
+      "sha256": "9c0e06ffea1dc814519d7130751072e805271383849f1d13a2cbd23e164300d0"
+    },
+    {
+      "id": "src_a35a5d2a0fe27645e6481372",
+      "title": "Клоп",
+      "author": "Владимир Владимирович Маяковский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_a35a5d2a0fe27645e6481372.fb2",
+      "size": 261757,
+      "sha256": "a35a5d2a0fe27645e6481372cffa9ff3a5198cb8ba7ed2c42d7edc1998e4f118"
+    },
+    {
+      "id": "src_72dd3e42b6c53866e932043a",
+      "title": "Мистерия-буфф",
+      "author": "Владимир Владимирович Маяковский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_72dd3e42b6c53866e932043a.fb2",
+      "size": 255403,
+      "sha256": "72dd3e42b6c53866e932043aff66d4996b4179044e3be159762168157be592d7"
+    },
+    {
+      "id": "src_2bafd3fce3f8f76573ed0e4a",
+      "title": "Бедность не порок",
+      "author": "Александр Николаевич Островский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_2bafd3fce3f8f76573ed0e4a.fb2",
+      "size": 170424,
+      "sha256": "2bafd3fce3f8f76573ed0e4a4566b172cd0d0349103805ecbbce225c317f13a8"
+    },
+    {
+      "id": "src_57269be72188dbee927be350",
+      "title": "Без вины виноватые",
+      "author": "Александр Николаевич Островский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_57269be72188dbee927be350.fb2",
+      "size": 222125,
+      "sha256": "57269be72188dbee927be3509501ee5a4e700c4bbcb8861b3abc69ecac61ea82"
+    },
+    {
+      "id": "src_7bb0d30e5838206f2a8106ba",
+      "title": "Бесприданница",
+      "author": "Александр Николаевич Островский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_7bb0d30e5838206f2a8106ba.fb2",
+      "size": 242042,
+      "sha256": "7bb0d30e5838206f2a8106ba1680cf1db490d33361b7233fa91c7c9a858fbcca"
+    },
+    {
+      "id": "src_9e9ff3ab99968ce000818bfc",
+      "title": "Бешеные деньги",
+      "author": "Александр Николаевич Островский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_9e9ff3ab99968ce000818bfc.fb2",
+      "size": 290616,
+      "sha256": "9e9ff3ab99968ce000818bfc6a347345065aadc5914b2869e2913691742c951b"
+    },
+    {
+      "id": "src_801f72c736c6a303f371af9d",
+      "title": "Волки и овцы",
+      "author": "Александр Николаевич Островский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_801f72c736c6a303f371af9d.fb2",
+      "size": 329462,
+      "sha256": "801f72c736c6a303f371af9d614d1526f333d7166a6f9162b0033553d8d62e82"
+    },
+    {
+      "id": "src_a0eecd3d51201613ba530da6",
+      "title": "Горячее сердце",
+      "author": "Александр Николаевич Островский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_a0eecd3d51201613ba530da6.fb2",
+      "size": 272476,
+      "sha256": "a0eecd3d51201613ba530da6e5058dc0b33531a4b3a57f54ffd98532f3eed40b"
+    },
+    {
+      "id": "src_f8a9474c0c5555f5adf9a66f",
+      "title": "Доходное место",
+      "author": "Александр Николаевич Островский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_f8a9474c0c5555f5adf9a66f.fb2",
+      "size": 249851,
+      "sha256": "f8a9474c0c5555f5adf9a66fc834ac819a4d7376ef718414d40377925956141c"
+    },
+    {
+      "id": "src_cb3952e3ae499a9305f7abe6",
+      "title": "Лес",
+      "author": "Александр Николаевич Островский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_cb3952e3ae499a9305f7abe6.fb2",
+      "size": 328552,
+      "sha256": "cb3952e3ae499a9305f7abe67ed25d6e925161141e2e15479b645455510b3193"
+    },
+    {
+      "id": "src_91958360abe47f26406a62ad",
+      "title": "На всякого мудреца довольно простоты",
+      "author": "Александр Николаевич Островский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_91958360abe47f26406a62ad.fb2",
+      "size": 253936,
+      "sha256": "91958360abe47f26406a62ad354bee3ffbecd4a97c0e8649d90c907b029379c7"
+    },
+    {
+      "id": "src_3a9790d1ab77accbf281fdae",
+      "title": "Не все коту масленица",
+      "author": "Александр Николаевич Островский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_3a9790d1ab77accbf281fdae.fb2",
+      "size": 164115,
+      "sha256": "3a9790d1ab77accbf281fdae73bb14b3d8570714708bd0424ad52e1e8c3f947b"
+    },
+    {
+      "id": "src_db45b24a279a916eeb0444d6",
+      "title": "Последняя жертва",
+      "author": "Александр Николаевич Островский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_db45b24a279a916eeb0444d6.fb2",
+      "size": 313686,
+      "sha256": "db45b24a279a916eeb0444d65b5261341828bdd1e31211d1cdea286c15b998a7"
+    },
+    {
+      "id": "src_3ed9d882359a1e9dd0685e9c",
+      "title": "Свои люди - сочтемся",
+      "author": "Александр Николаевич Островский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_3ed9d882359a1e9dd0685e9c.fb2",
+      "size": 236464,
+      "sha256": "3ed9d882359a1e9dd0685e9c1aec18cb55e1689bd12fd56913f760e2019daf0f"
+    },
+    {
+      "id": "src_b391c29d13426aac07a5d3f8",
+      "title": "Снегурочка",
+      "author": "Александр Николаевич Островский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_b391c29d13426aac07a5d3f8.fb2",
+      "size": 231023,
+      "sha256": "b391c29d13426aac07a5d3f8431c743adc01983220ef556a9f8da492ec1f9ee5"
+    },
+    {
+      "id": "src_b2be490f2a36e1ddfb4038a1",
+      "title": "Таланты и поклонники",
+      "author": "Александр Николаевич Островский",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_b2be490f2a36e1ddfb4038a1.fb2",
+      "size": 313152,
+      "sha256": "b2be490f2a36e1ddfb4038a1f5ba711886f10c86760297093eeaf4971a11d4d5"
+    },
+    {
+      "id": "src_341a643a2b7558a5648fc5b6",
+      "title": "Борис Годунов",
+      "author": "Александр Сергеевич Пушкин",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_341a643a2b7558a5648fc5b6.fb2",
+      "size": 251055,
+      "sha256": "341a643a2b7558a5648fc5b6522dcf8494c40b93fc79e250eb505f280c38fe83"
+    },
+    {
+      "id": "src_59c207eb3608e5372a05469d",
+      "title": "Дело",
+      "author": "Александр Васильевич Сухово-Кобылин",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_59c207eb3608e5372a05469d.fb2",
+      "size": 316080,
+      "sha256": "59c207eb3608e5372a05469d40cfe58193c31b555e73a132026941d010a725d4"
+    },
+    {
+      "id": "src_d5c4753ca0d738f13bcd38f2",
+      "title": "Смерть Тарелкина",
+      "author": "Александр Васильевич Сухово-Кобылин",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_d5c4753ca0d738f13bcd38f2.fb2",
+      "size": 218472,
+      "sha256": "d5c4753ca0d738f13bcd38f29f45b236e9c46dccf4bd43a8a264f7dcaf8621e4"
+    },
+    {
+      "id": "src_e54f2477a63ac837988d8a3c",
+      "title": "Смерть Иоанна Грозного",
+      "author": "Алексей Константинович Толстой",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_e54f2477a63ac837988d8a3c.fb2",
+      "size": 332402,
+      "sha256": "e54f2477a63ac837988d8a3ca288aa5d79a9edee86674bbbba102f5d645904c5"
+    },
+    {
+      "id": "src_6cc927ed9e9ed25f3d52f81a",
+      "title": "Царь Борис",
+      "author": "Алексей Константинович Толстой",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_6cc927ed9e9ed25f3d52f81a.fb2",
+      "size": 282132,
+      "sha256": "6cc927ed9e9ed25f3d52f81a6886d8c47841639b6146346b0b564a27dc47433b"
+    },
+    {
+      "id": "src_54a2f4eaca6148cf5b2e956b",
+      "title": "Царь Федор Иоаннович",
+      "author": "Алексей Константинович Толстой",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_54a2f4eaca6148cf5b2e956b.fb2",
+      "size": 331803,
+      "sha256": "54a2f4eaca6148cf5b2e956bee902a5b030e15e6d39809bde96ef40196c0e816"
+    },
+    {
+      "id": "src_f214de21cd7f16fd594706aa",
+      "title": "Месяц в деревне",
+      "author": "Иван Сергеевич Тургенев",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_f214de21cd7f16fd594706aa.fb2",
+      "size": 370038,
+      "sha256": "f214de21cd7f16fd594706aa42b43606672b89e5c514a0266100c810dcec4fba"
+    },
+    {
+      "id": "src_944b72411f51f480cf30c2fb",
+      "title": "Нахлебник",
+      "author": "Иван Сергеевич Тургенев",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_944b72411f51f480cf30c2fb.fb2",
+      "size": 454376,
+      "sha256": "944b72411f51f480cf30c2fbb9180b7dd77cfb53d145161b124f745c461cb97c"
+    },
+    {
+      "id": "src_a718169660dee09e6ca26a3d",
+      "title": "Провинциалка",
+      "author": "Иван Сергеевич Тургенев",
+      "genre": "Пьеса",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_a718169660dee09e6ca26a3d.fb2",
+      "size": 354610,
+      "sha256": "a718169660dee09e6ca26a3df498d232c98366a12429fd571a5722fde92ab0ee"
+    },
+    {
+      "id": "src_fbadb73ce350ab424711bc48",
+      "title": "Аленький цветочек",
+      "author": "Сергей Тимофеевич Аксаков",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_fbadb73ce350ab424711bc48.fb2",
+      "size": 83712,
+      "sha256": "fbadb73ce350ab424711bc486a96838db80c4a53365276303af2dd6145902839"
+    },
+    {
+      "id": "src_a5a5774b09f06196a4858b78",
+      "title": "Ангелочек",
+      "author": "Леонид Николаевич Андреев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_a5a5774b09f06196a4858b78.fb2",
+      "size": 201633,
+      "sha256": "a5a5774b09f06196a4858b78ee7b2c38480258139da7cb672790dd5b5194b69b"
+    },
+    {
+      "id": "src_e9b2be88521e0eae07b89eb5",
+      "title": "Большой шлем",
+      "author": "Леонид Николаевич Андреев",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_e9b2be88521e0eae07b89eb5.fb2",
+      "size": 148974,
+      "sha256": "e9b2be88521e0eae07b89eb5460580e9d455812b331766789a54af04632a563a"
+    },
+    {
+      "id": "src_a2b38fab27d6fe492f988d1e",
+      "title": "Дама с собачкой",
+      "author": "Антон Павлович Чехов",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_a2b38fab27d6fe492f988d1e.fb2",
+      "size": 123533,
+      "sha256": "a2b38fab27d6fe492f988d1ef27e9491e730f503b4b4630e0e6bb131286c54f3"
+    },
+    {
+      "id": "src_a1a700762e10987c2e66201a",
+      "title": "Ионыч",
+      "author": "Антон Павлович Чехов",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_a1a700762e10987c2e66201a.fb2",
+      "size": 100244,
+      "sha256": "a1a700762e10987c2e66201a7ff80500795fdb91e11ad47901365f897a46146b"
+    },
+    {
+      "id": "src_ebae0c48db13fdfdb3d1fe37",
+      "title": "Каштанка",
+      "author": "Антон Павлович Чехов",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_ebae0c48db13fdfdb3d1fe37.fb2",
+      "size": 69065,
+      "sha256": "ebae0c48db13fdfdb3d1fe37017a49582db7b64ed0687d4474f3f9ef480628e3"
+    },
+    {
+      "id": "src_778bb1fadb543ce463ff96a3",
+      "title": "Степь",
+      "author": "Антон Павлович Чехов",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_778bb1fadb543ce463ff96a3.fb2",
+      "size": 326296,
+      "sha256": "778bb1fadb543ce463ff96a33a8645566ab37d02e253d41ac8e55fc3a63da522"
+    },
+    {
+      "id": "src_f321e5e85cf18928e728124b",
+      "title": "Крокодил",
+      "author": "Федор Михайлович Достоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_f321e5e85cf18928e728124b.fb2",
+      "size": 160597,
+      "sha256": "f321e5e85cf18928e728124bb78030364f5b67daa0b0314c5fbab93d39cde5e5"
+    },
+    {
+      "id": "src_2d049603f12037c34052e49e",
+      "title": "Маленький герой",
+      "author": "Федор Михайлович Достоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_2d049603f12037c34052e49e.fb2",
+      "size": 159004,
+      "sha256": "2d049603f12037c34052e49e657847a0b28bdb1a0755c60835e3812291b096fe"
+    },
+    {
+      "id": "src_458178c2e16f18bbec54a991",
+      "title": "Скверный анекдот",
+      "author": "Федор Михайлович Достоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_458178c2e16f18bbec54a991.fb2",
+      "size": 210378,
+      "sha256": "458178c2e16f18bbec54a9913a9ae65c2b585b595635d33a035fb8cfdb2510d2"
+    },
+    {
+      "id": "src_e20c43ab0b45cf3b0cf8519b",
+      "title": "Слабое сердце",
+      "author": "Федор Михайлович Достоевский",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_e20c43ab0b45cf3b0cf8519b.fb2",
+      "size": 175206,
+      "sha256": "e20c43ab0b45cf3b0cf8519ba3efe7db4256f18d08511e3171eb4de63ea4c788"
+    },
+    {
+      "id": "src_bff174d6b945335026f2749a",
+      "title": "Коновалов",
+      "author": "Максим Горький",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_bff174d6b945335026f2749a.fb2",
+      "size": 178411,
+      "sha256": "bff174d6b945335026f2749ac931f8300c13e212482e183838ac3fc809abe0e5"
+    },
+    {
+      "id": "src_d63ea6564005106c8112d8bd",
+      "title": "Мальва",
+      "author": "Максим Горький",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_d63ea6564005106c8112d8bd.fb2",
+      "size": 155275,
+      "sha256": "d63ea6564005106c8112d8bd0f6e693f82d72cc1b269614427dfae361d82fa77"
+    },
+    {
+      "id": "src_3e772d78e251a389705b8bbd",
+      "title": "Русские сказки",
+      "author": "Максим Горький",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_3e772d78e251a389705b8bbd.fb2",
+      "size": 175759,
+      "sha256": "3e772d78e251a389705b8bbd13a25755485843bcdf73efac04e9b7148926d6c9"
+    },
+    {
+      "id": "src_b425f1bfc7a9106fff0bec35",
+      "title": "Сказки об Италии",
+      "author": "Максим Горький",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_b425f1bfc7a9106fff0bec35.fb2",
+      "size": 488178,
+      "sha256": "b425f1bfc7a9106fff0bec35528298507388078dfe524bc43434e329ae6fa5d4"
+    },
+    {
+      "id": "src_6d99af3341d7614811463f14",
+      "title": "Старуха Изергиль",
+      "author": "Максим Горький",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_6d99af3341d7614811463f14.fb2",
+      "size": 74401,
+      "sha256": "6d99af3341d7614811463f14f461c2f4d8b13c0a770f2d9abac6303744cdbd72"
+    },
+    {
+      "id": "src_a2406f3ba91a946381eb62f1",
+      "title": "Челкаш",
+      "author": "Максим Горький",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_a2406f3ba91a946381eb62f1.fb2",
+      "size": 110904,
+      "sha256": "a2406f3ba91a946381eb62f159476c60984af0fbe3304801d07bc25f0c212b87"
+    },
+    {
+      "id": "src_83e3423a5d934229b713c89d",
+      "title": "Река играет",
+      "author": "Владимир Галактионович Короленко",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_83e3423a5d934229b713c89d.fb2",
+      "size": 96146,
+      "sha256": "83e3423a5d934229b713c89d509f1ed052787d0c7f04e68be067a23bc7ef225b"
+    },
+    {
+      "id": "src_101da9b9e47a68b9e9d4b516",
+      "title": "Сон Макара",
+      "author": "Владимир Галактионович Короленко",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_101da9b9e47a68b9e9d4b516.fb2",
+      "size": 96154,
+      "sha256": "101da9b9e47a68b9e9d4b516a3c8407db0c8a2b07da7d00e6f0a5fdb4b1c5f63"
+    },
+    {
+      "id": "src_ec3236642f990c768925b0dc",
+      "title": "Белый пудель",
+      "author": "Александр Иванович Куприн",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_ec3236642f990c768925b0dc.fb2",
+      "size": 114272,
+      "sha256": "ec3236642f990c768925b0dcb0ff7d709fb7797825cb4b371c393ab822ed52bc"
+    },
+    {
+      "id": "src_67fcc003ebca899455582083",
+      "title": "В цирке",
+      "author": "Александр Иванович Куприн",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_67fcc003ebca899455582083.fb2",
+      "size": 105637,
+      "sha256": "67fcc003ebca8994555820832adc8772992e04728f90dfbd41627b4d4a60c313"
+    },
+    {
+      "id": "src_0935237aebe0ddd962e261c9",
+      "title": "Штабс-капитан Рыбников",
+      "author": "Александр Иванович Куприн",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_0935237aebe0ddd962e261c9.fb2",
+      "size": 137131,
+      "sha256": "0935237aebe0ddd962e261c929a962ece6116df4d30c796b42904da9eee1f08d"
+    },
+    {
+      "id": "src_b62909a9dbfe48cec1b9bbe5",
+      "title": "Городок в табакерке",
+      "author": "Владимир Федорович Одоевский",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_b62909a9dbfe48cec1b9bbe5.fb2",
+      "size": 26939,
+      "sha256": "b62909a9dbfe48cec1b9bbe5e313bf4e48c5f269187f437dc3430128e4e981cb"
+    },
+    {
+      "id": "src_a22fd4be4dce0982058971ce",
+      "title": "Сказки",
+      "author": "Александр Сергеевич Пушкин",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_a22fd4be4dce0982058971ce.fb2",
+      "size": 190802,
+      "sha256": "a22fd4be4dce0982058971cefe936205e58e4ce378be013c9b085dcda040f39a"
+    },
+    {
+      "id": "src_50a54c9037a97434caa151eb",
+      "title": "Альберт",
+      "author": "Лев Николаевич Толстой",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_50a54c9037a97434caa151eb.fb2",
+      "size": 112895,
+      "sha256": "50a54c9037a97434caa151eb5f47ebe175bf6ed98a1843afb2e5b62fb3bf02bc"
+    },
+    {
+      "id": "src_9f3b8768b71175a5141e8022",
+      "title": "Хозяин и работник",
+      "author": "Лев Николаевич Толстой",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_9f3b8768b71175a5141e8022.fb2",
+      "size": 195984,
+      "sha256": "9f3b8768b71175a5141e8022b54125998cd833a2955cf6a27107f7cb92b4ac18"
+    },
+    {
+      "id": "src_b7a0abd88032ab65aa37f33e",
+      "title": "Холстомер",
+      "author": "Лев Николаевич Толстой",
+      "genre": "Проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_b7a0abd88032ab65aa37f33e.fb2",
+      "size": 133327,
+      "sha256": "b7a0abd88032ab65aa37f33e20c3cfa1a2c006fb6c4e425c28e9f6901f84cfed"
+    },
+    {
+      "id": "src_67fb77cca440cd928a6257b1",
+      "title": "Записки охотника",
+      "author": "Иван Сергеевич Тургенев",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_67fb77cca440cd928a6257b1.fb2",
+      "size": 1214477,
+      "sha256": "67fb77cca440cd928a6257b198c38ca8b8be3ba4b4381c926650fda41a0a244f"
+    },
+    {
+      "id": "src_035b56d86fbf62a20a403100",
+      "title": "Муму",
+      "author": "Иван Сергеевич Тургенев",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_035b56d86fbf62a20a403100.fb2",
+      "size": 98671,
+      "sha256": "035b56d86fbf62a20a40310080b9d58d300c5919bd66c04eed2d5eb95dbc7e0b"
+    },
+    {
+      "id": "src_c19f31b48469a7489ad63bb5",
+      "title": "Призраки",
+      "author": "Иван Сергеевич Тургенев",
+      "genre": "Рассказы и сказки",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_c19f31b48469a7489ad63bb5.fb2",
+      "size": 191876,
+      "sha256": "c19f31b48469a7489ad63bb5dc45ec7ccede92a5f2cfbd1cb1f3e303e5afc3f6"
+    },
+    {
+      "id": "src_02112d2cff79cc7563c3cc4c",
+      "title": "Кипарисовый ларец",
+      "author": "Иннокентий Федорович Анненский",
+      "genre": "Поэзия",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_02112d2cff79cc7563c3cc4c.fb2",
+      "size": 138956,
+      "sha256": "02112d2cff79cc7563c3cc4c372b1876fa3e9668869b390243b2bb8d2270f9e2"
+    },
+    {
+      "id": "src_97a2ae418a0958b21233f00a",
+      "title": "Будем как солнце",
+      "author": "Константин Дмитриевич Бальмонт",
+      "genre": "Поэзия",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_97a2ae418a0958b21233f00a.fb2",
+      "size": 398118,
+      "sha256": "97a2ae418a0958b21233f00a2fbb629bff163be7ed0e5991502013b6116262fe"
+    },
+    {
+      "id": "src_43a450917040b323897c7ee4",
+      "title": "В безбрежности",
+      "author": "Константин Дмитриевич Бальмонт",
+      "genre": "Поэзия",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_43a450917040b323897c7ee4.fb2",
+      "size": 122867,
+      "sha256": "43a450917040b323897c7ee4c5d6a095f1b94b727b0a68b9ac3527f4a44892ac"
+    },
+    {
+      "id": "src_255a66dfb9bff474e34fb628",
+      "title": "Горящие здания",
+      "author": "Константин Дмитриевич Бальмонт",
+      "genre": "Поэзия",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_255a66dfb9bff474e34fb628.fb2",
+      "size": 174785,
+      "sha256": "255a66dfb9bff474e34fb62882b62f3fc5bf4d8b72a49a00a03cb212e86ffd32"
+    },
+    {
+      "id": "src_7ada41b8711c0d2dab4a5499",
+      "title": "Литургия красоты",
+      "author": "Константин Дмитриевич Бальмонт",
+      "genre": "Поэзия",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_7ada41b8711c0d2dab4a5499.fb2",
+      "size": 309092,
+      "sha256": "7ada41b8711c0d2dab4a5499283d6570dcc54238af4778c828c005cf9f3ecfc6"
+    },
+    {
+      "id": "src_dcf1b597447b9442aec3282d",
+      "title": "Двенадцать",
+      "author": "Александр Александрович Блок",
+      "genre": "Поэзия",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_dcf1b597447b9442aec3282d.fb2",
+      "size": 16606,
+      "sha256": "dcf1b597447b9442aec3282dd99fee2c3a98cbc85a5cc3bbccff070c0f7b0d0d"
+    },
+    {
+      "id": "src_45953b29da4dd81b234d9cce",
+      "title": "Вечерние огни",
+      "author": "Афанасий Афанасьевич Фет",
+      "genre": "Поэзия",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_45953b29da4dd81b234d9cce.fb2",
+      "size": 1117593,
+      "sha256": "45953b29da4dd81b234d9cced1ad6b535370d150e26a4e783127361c8c93435f"
+    },
+    {
+      "id": "src_67c26e63cf6c92bbbdf1b386",
+      "title": "Хорошо!",
+      "author": "Владимир Владимирович Маяковский",
+      "genre": "Поэзия",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_67c26e63cf6c92bbbdf1b386.fb2",
+      "size": 253529,
+      "sha256": "67c26e63cf6c92bbbdf1b386736f9ea32104e57090ed97844eafa5fdd2941267"
+    },
+    {
+      "id": "src_5a2b857a1b43514bf6e84615",
+      "title": "Войнаровский",
+      "author": "Кондратий Федорович Рылеев",
+      "genre": "Поэзия",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_5a2b857a1b43514bf6e84615.fb2",
+      "size": 149425,
+      "sha256": "5a2b857a1b43514bf6e84615e96f68d1cb02982cf832923b1a8bed8a38664fe7"
+    },
+    {
+      "id": "src_3946e47ea5e9402647005899",
+      "title": "Думы",
+      "author": "Кондратий Федорович Рылеев",
+      "genre": "Поэзия",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_3946e47ea5e9402647005899.fb2",
+      "size": 558941,
+      "sha256": "3946e47ea5e9402647005899b2d19a6361b9715b8cd798d396ffb4fcf743629f"
+    },
+    {
+      "id": "src_5087e48b44058d0aa03700b6",
+      "title": "Пламенный круг",
+      "author": "Федор Сологуб",
+      "genre": "Поэзия",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_5087e48b44058d0aa03700b6.fb2",
+      "size": 175889,
+      "sha256": "5087e48b44058d0aa03700b64d7c29b42d1a5ddec0c0fb4a413ec10ac3747dff"
+    },
+    {
+      "id": "src_9734e47aadcd1140a29bc14d",
+      "title": "Семейная хроника",
+      "author": "Сергей Тимофеевич Аксаков",
+      "genre": "Мемуары и путешествия",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_9734e47aadcd1140a29bc14d.fb2",
+      "size": 866719,
+      "sha256": "9734e47aadcd1140a29bc14dbd750a836d51aa4fc33f3bf702b69409f1b9be5e"
+    },
+    {
+      "id": "src_3c175533fac47731721fe2d8",
+      "title": "В странах Солнца",
+      "author": "Константин Дмитриевич Бальмонт",
+      "genre": "Мемуары и путешествия",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_3c175533fac47731721fe2d8.fb2",
+      "size": 227731,
+      "sha256": "3c175533fac47731721fe2d85fbf03cc5c39ed82a3ff38947259ce7d142b5e7e"
+    },
+    {
+      "id": "src_0b43c2fad09e1d4816b5e3df",
+      "title": "Одноэтажная Америка",
+      "author": "Илья Ильф и Евгений Петров",
+      "genre": "Мемуары и путешествия",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_0b43c2fad09e1d4816b5e3df.fb2",
+      "size": 1379048,
+      "sha256": "cda80b6e9e5fe05e8c85a97f921bc09c58176e618eb690a97d8d69d71540adbf"
+    },
+    {
+      "id": "src_ef16d6e4690de210bb458c77",
+      "title": "Некрополь",
+      "author": "Владислав Фелицианович Ходасевич",
+      "genre": "Мемуары и путешествия",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_ef16d6e4690de210bb458c77.fb2",
+      "size": 618772,
+      "sha256": "ef16d6e4690de210bb458c7711c0c42f7fbb3f6d0568ae67a6d2b009a39ad7fd"
+    },
+    {
+      "id": "src_6fa5efa064a39b00a62929b1",
+      "title": "Исповедь",
+      "author": "Лев Николаевич Толстой",
+      "genre": "Автобиографическая проза",
+      "translator": "",
+      "url": "https://samsara3000.github.io/relit-library/books/src_6fa5efa064a39b00a62929b1.fb2",
+      "size": 334376,
+      "sha256": "6fa5efa064a39b00a62929b1c73921f2de8aafc45530888b0dc2a25462d6bb4d"
+    },
+    {
+      "id": "src_7f3645e41c4b2435d2f6db7c",
+      "title": "Отравленный пояс",
+      "author": "Артур Конан Дойл",
+      "genre": "Роман и повесть",
+      "translator": "Мандельштам",
+      "url": "https://samsara3000.github.io/relit-library/books/src_7f3645e41c4b2435d2f6db7c.fb2",
+      "size": 302904,
+      "sha256": "73d0d8cfb727327ddc02780f75c8cd8f0dfb40965ff84566c389d988d318a046"
+    },
+    {
+      "id": "src_d80e584241b7e776427b9b05",
+      "title": "Приключения Михея Кларка",
+      "author": "Артур Конан Дойл",
+      "genre": "Роман и повесть",
+      "translator": "Облеухов",
+      "url": "https://samsara3000.github.io/relit-library/books/src_d80e584241b7e776427b9b05.fb2",
+      "size": 1806451,
+      "sha256": "6a8a120e8476dca4a75898a569791b181d16f225d68b68bdace542a2a024ee1d"
+    },
+    {
+      "id": "src_b623d605698badb5fe079efc",
+      "title": "Сэр Найджел",
+      "author": "Артур Конан Дойл",
+      "genre": "Роман и повесть",
+      "translator": "Чистякова-Вэр",
+      "url": "https://samsara3000.github.io/relit-library/books/src_b623d605698badb5fe079efc.fb2",
+      "size": 1103837,
+      "sha256": "05456470d0d6f5b78773ee799e5c4c5495a117d0d793dcdc11a43776b2e6591a"
+    },
+    {
+      "id": "src_42af3ae3659c349f97ff72ca",
+      "title": "Дядя Бернак",
+      "author": "Артур Конан Дойл",
+      "genre": "Роман и повесть",
+      "translator": "Штейнберг",
+      "url": "https://samsara3000.github.io/relit-library/books/src_42af3ae3659c349f97ff72ca.fb2",
+      "size": 568285,
+      "sha256": "1fa0e528885e209b56bcf8bb26d0bd34deb0eddc0193295fdea6531913635091"
+    },
+    {
+      "id": "src_4782b7f315a41f5ffb1b5273",
+      "title": "Письма Старка Монро",
+      "author": "Артур Конан Дойл",
+      "genre": "Роман и повесть",
+      "translator": "Энгельгардт",
+      "url": "https://samsara3000.github.io/relit-library/books/src_4782b7f315a41f5ffb1b5273.fb2",
+      "size": 350251,
+      "sha256": "d2e12de96fed90f199e19963100c279b13413e420b7330e9a644ee77452b3d19"
+    },
+    {
+      "id": "src_012036393353b93ff59bb57a",
+      "title": "Скандал в Богемии",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Латернер",
+      "url": "https://samsara3000.github.io/relit-library/books/src_012036393353b93ff59bb57a.fb2",
+      "size": 72756,
+      "sha256": "ab6f913580a56ba742b3441a50d8797545c028e88435438809ad0ebe5f6f293c"
+    },
+    {
+      "id": "src_b2c842b7a331dc85d027b55d",
+      "title": "Союз рыжих",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_b2c842b7a331dc85d027b55d.fb2",
+      "size": 93394,
+      "sha256": "78e12c3f622fb6cc55a266a678ac3230b7c0abc1fd173f41795a6a722972e595"
+    },
+    {
+      "id": "src_87b1c8a4f7aef174eb608ef9",
+      "title": "Берилловая диадема",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_87b1c8a4f7aef174eb608ef9.fb2",
+      "size": 87265,
+      "sha256": "555145b1eb9a5a6bd205712bf2b8dc737df025cc38471b86565423ac4aa5f4b9"
+    },
+    {
+      "id": "src_fdabb7c58e1552ca22cd7d6d",
+      "title": "Голубой карбункул",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Латернер",
+      "url": "https://samsara3000.github.io/relit-library/books/src_fdabb7c58e1552ca22cd7d6d.fb2",
+      "size": 47579,
+      "sha256": "3ef6fe38b71b0f6f52bc4293a28ef312302eb5bfbe84575d9c7d5d02b5e56bd2"
+    },
+    {
+      "id": "src_eed041e1c58c75a1a1fbb859",
+      "title": "Знатный холостяк",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Репина",
+      "url": "https://samsara3000.github.io/relit-library/books/src_eed041e1c58c75a1a1fbb859.fb2",
+      "size": 73661,
+      "sha256": "af41645b6fcadfb53181763467986bfe67f77ac8c10f5f57668ff84ee485d3b3"
+    },
+    {
+      "id": "src_53fe4213bb77bec5468c3b07",
+      "title": "Медные буки",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Репина",
+      "url": "https://samsara3000.github.io/relit-library/books/src_53fe4213bb77bec5468c3b07.fb2",
+      "size": 87090,
+      "sha256": "75e33188da7a36e0e61d3309b998031968e84ab6e5cafe2cfa314309d2bf9d22"
+    },
+    {
+      "id": "src_015c059197cee31e51751a69",
+      "title": "Пёстрая лента",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_015c059197cee31e51751a69.fb2",
+      "size": 93551,
+      "sha256": "2c2a314634db0f35d514684333d44f495c77f086553499c23c0dca47f748ac69"
+    },
+    {
+      "id": "src_65968ec54bd9685a9e95139e",
+      "title": "Серебряный",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Туфанов",
+      "url": "https://samsara3000.github.io/relit-library/books/src_65968ec54bd9685a9e95139e.fb2",
+      "size": 88716,
+      "sha256": "be1ced533abfdd224e4462fa6eb01e1196b68d7e8cfe6a7ea27275442eb67dc3"
+    },
+    {
+      "id": "src_1cf5832ddc2953c8c0c4139e",
+      "title": "Горбун",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "д`Андре",
+      "url": "https://samsara3000.github.io/relit-library/books/src_1cf5832ddc2953c8c0c4139e.fb2",
+      "size": 68796,
+      "sha256": "3b76f0c934acf8e7c6a6c5816a09912f673630f05d6515589e0bb50af715b1b8"
+    },
+    {
+      "id": "src_f91fbfdc590a55e7bfcf8680",
+      "title": "Грек-переводчик",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Туфанов",
+      "url": "https://samsara3000.github.io/relit-library/books/src_f91fbfdc590a55e7bfcf8680.fb2",
+      "size": 66507,
+      "sha256": "5ce285e65a81bdaa76a398f805fababb216b37dd9c8cdc3b7473cc31ff49b7a0"
+    },
+    {
+      "id": "src_970fc1985d3fae2b9f9179eb",
+      "title": "Жёлтое лицо",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "д'Андре",
+      "url": "https://samsara3000.github.io/relit-library/books/src_970fc1985d3fae2b9f9179eb.fb2",
+      "size": 69567,
+      "sha256": "b34ca89854ad0765fb53888e3cc7a833e4543aa799eb9086592f0b1e16d117de"
+    },
+    {
+      "id": "src_34e1bde871a81b9aa39e82ba",
+      "title": "Морской договор",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Репина",
+      "url": "https://samsara3000.github.io/relit-library/books/src_34e1bde871a81b9aa39e82ba.fb2",
+      "size": 123688,
+      "sha256": "53997b129f6283fb2493fae1db3565405ebbe0fe933babf549fec2dbe260586a"
+    },
+    {
+      "id": "src_52bd930c78aae6eb2bd4a65a",
+      "title": "Обряд дома Месгрейвов",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Репина",
+      "url": "https://samsara3000.github.io/relit-library/books/src_52bd930c78aae6eb2bd4a65a.fb2",
+      "size": 75216,
+      "sha256": "443c5898c954e7d961e29cc5c514180d909a634faeb61cccf73dc7574a82ab7e"
+    },
+    {
+      "id": "src_004c428c90841246e67b8c34",
+      "title": "Последнее дело Холмса",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Туфанов",
+      "url": "https://samsara3000.github.io/relit-library/books/src_004c428c90841246e67b8c34.fb2",
+      "size": 63351,
+      "sha256": "563ec6d718dd65f0541d8da493e3454096ac1d4a8ab4f174270b1af356963bec"
+    },
+    {
+      "id": "src_167cecc4c0da6cf125826df6",
+      "title": "Одинокая велосипедистка",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_167cecc4c0da6cf125826df6.fb2",
+      "size": 75580,
+      "sha256": "e9ee176a2b5e0c8e5a051e37e3511dc0a0c56e56a23efb6953ba9a524792d686"
+    },
+    {
+      "id": "src_4b1700edee8298ec764b24a8",
+      "title": "Подрядчик из Норвуда",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_4b1700edee8298ec764b24a8.fb2",
+      "size": 92582,
+      "sha256": "26a6b55dc4a3994c648f44e2b6648ebe511cdd663b08e4db8f3ae2a1b49276d6"
+    },
+    {
+      "id": "src_12b1d99464c010fba0fe380b",
+      "title": "Пустой дом",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_12b1d99464c010fba0fe380b.fb2",
+      "size": 83425,
+      "sha256": "6495d50b2790fa7f6ffdf0cbf9f42ebb2fe2137ebcb0ac956ed72f74677d2746"
+    },
+    {
+      "id": "src_3aa370391f8117a88010ea55",
+      "title": "Второе пятно",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_3aa370391f8117a88010ea55.fb2",
+      "size": 106585,
+      "sha256": "c142f635bc53a867cacf985ae1fa2838b930a4b0ac6d097c30331e4c8b2f07fb"
+    },
+    {
+      "id": "src_cd4e33e408cc2babbdef286c",
+      "title": "Пропавший регбист",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_cd4e33e408cc2babbdef286c.fb2",
+      "size": 82176,
+      "sha256": "f880b716cd2ca46f0af258530aad6997b4ad2b6821ae4abc171b810bc5fed7c0"
+    },
+    {
+      "id": "src_60377d5b629b021fc80c53bd",
+      "title": "Случай в интернате",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Облеухов",
+      "url": "https://samsara3000.github.io/relit-library/books/src_60377d5b629b021fc80c53bd.fb2",
+      "size": 96518,
+      "sha256": "285381bfb7e5719e5a2d8b1d8c84320718dcf0f7701d4660d4bfd3c6031dfda5"
+    },
+    {
+      "id": "src_053defb9e5082d78d532c45a",
+      "title": "Три студента",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Облеухов",
+      "url": "https://samsara3000.github.io/relit-library/books/src_053defb9e5082d78d532c45a.fb2",
+      "size": 80734,
+      "sha256": "d9bc1c5189f10e8562ff35097a5c2c3fcb87afe1176c475d689e255cbf43b3e6"
+    },
+    {
+      "id": "src_fcde1fa0cde2897cbd6633c0",
+      "title": "Убийство в Эбби-Грейндж",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Черский",
+      "url": "https://samsara3000.github.io/relit-library/books/src_fcde1fa0cde2897cbd6633c0.fb2",
+      "size": 120531,
+      "sha256": "bba76b63d2a507be96e155200ed9d5a2a4bb1a802e8f957286d01883af32a965"
+    },
+    {
+      "id": "src_24c2795406078fdbd221cb02",
+      "title": "Чёрный Питер",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Облеухов",
+      "url": "https://samsara3000.github.io/relit-library/books/src_24c2795406078fdbd221cb02.fb2",
+      "size": 90697,
+      "sha256": "3cbed0d34e527856516f950459b9af43077a2841c89be27589cc18077145f932"
+    },
+    {
+      "id": "src_c5e76cf5efc8ae7cfe8eaf79",
+      "title": "Шесть Наполеонов",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_c5e76cf5efc8ae7cfe8eaf79.fb2",
+      "size": 94174,
+      "sha256": "60518a3563be2a75fc28c42071b0f49edc1e905492f90226e7e7e94fc42bc929"
+    },
+    {
+      "id": "src_3357ec3ec0bde69749dc063a",
+      "title": "Загадка Торского моста",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_3357ec3ec0bde69749dc063a.fb2",
+      "size": 65120,
+      "sha256": "4eb6d1282280e04232f5dc6c985cc08918ffe403764f684b676ad5d0ce97a2fb"
+    },
+    {
+      "id": "src_e86ecfa51f63792bb27dacf5",
+      "title": "Вампир в Суссексе",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_e86ecfa51f63792bb27dacf5.fb2",
+      "size": 50359,
+      "sha256": "f144d647b2ca2890657707b02cfb2804e7c028ef12d3d69395d1b9c46c07c829"
+    },
+    {
+      "id": "src_6f32634bad5758f1ac04b0cd",
+      "title": "Жилица под вуалью",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_6f32634bad5758f1ac04b0cd.fb2",
+      "size": 47345,
+      "sha256": "8f6183abbd50d230dcaa8d574f87ca306e11e7cf918389c83358210605036b90"
+    },
+    {
+      "id": "src_9b4c37ef45e6dfd03196ff98",
+      "title": "Приключение в усадьбе Шоском",
+      "author": "Артур Конан Дойл",
+      "genre": "Шерлок Холмс",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_9b4c37ef45e6dfd03196ff98.fb2",
+      "size": 67609,
+      "sha256": "6d51ae80e97a0ed659c5310c145fab391dc73fdeb30c0820b67359bf5efb92e8"
+    },
+    {
+      "id": "src_383380885282cdd29ba361e1",
+      "title": "Подвиги морского разбойника",
+      "author": "Артур Конан Дойл",
+      "genre": "Рассказы и приключения",
+      "translator": "Облеухов",
+      "url": "https://samsara3000.github.io/relit-library/books/src_383380885282cdd29ba361e1.fb2",
+      "size": 142374,
+      "sha256": "938124101c1891b031fd96026b43af7448290d440cf67560df0faa9e04e930da"
+    },
+    {
+      "id": "src_22e1476cb74dc457601f8536",
+      "title": "Остров привидений",
+      "author": "Артур Конан Дойл",
+      "genre": "Рассказы и приключения",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_22e1476cb74dc457601f8536.fb2",
+      "size": 39831,
+      "sha256": "407aa4685e434855c26454232a484121bb9d14b0092acb367da95c73f75ffd94"
+    },
+    {
+      "id": "src_e3587c9939ff771177c66c19",
+      "title": "Новая катакомба",
+      "author": "Артур Конан Дойл",
+      "genre": "Рассказы и приключения",
+      "translator": "Облеухов",
+      "url": "https://samsara3000.github.io/relit-library/books/src_e3587c9939ff771177c66c19.fb2",
+      "size": 54395,
+      "sha256": "b240e8d7488286bc59a95695be0ba7bdd1bfe905a5d85c8ae30c5682c7e3b04e"
+    },
+    {
+      "id": "src_891fedcae59d7d897464ce38",
+      "title": "Человек с часами",
+      "author": "Артур Конан Дойл",
+      "genre": "Рассказы и приключения",
+      "translator": "Ильина",
+      "url": "https://samsara3000.github.io/relit-library/books/src_891fedcae59d7d897464ce38.fb2",
+      "size": 58587,
+      "sha256": "05c0b8a1404f119224ad56db0fbc0e9ab880098027e609924f5b56ee0e509d38"
+    },
+    {
+      "id": "src_3016cd6bed81153523298e51",
+      "title": "Отозвание легионов",
+      "author": "Артур Конан Дойл",
+      "genre": "Рассказы и приключения",
+      "translator": "Ледерле",
+      "url": "https://samsara3000.github.io/relit-library/books/src_3016cd6bed81153523298e51.fb2",
+      "size": 25772,
+      "sha256": "cc117e2ab1c335abee2f9a90549f6009fe90121eff7e3f78e5bd34eb8ad0bb33"
+    },
+    {
+      "id": "src_2da438fbca52eb5097f1f072",
+      "title": "Кожаная воронка",
+      "author": "Артур Конан Дойл",
+      "genre": "Рассказы и приключения",
+      "translator": "Ильина",
+      "url": "https://samsara3000.github.io/relit-library/books/src_2da438fbca52eb5097f1f072.fb2",
+      "size": 42277,
+      "sha256": "569db675f03cdf19bb89b715367952cb78e8446cc6e8044dbe63fee3f55fb1a4"
+    },
+    {
+      "id": "src_6430b3ed0b6e9cfde903473b",
+      "title": "Ужас высот",
+      "author": "Артур Конан Дойл",
+      "genre": "Рассказы и приключения",
+      "translator": "Журавская",
+      "url": "https://samsara3000.github.io/relit-library/books/src_6430b3ed0b6e9cfde903473b.fb2",
+      "size": 47376,
+      "sha256": "fbcd05092c2f70b030e418aecbb09a481a3e5fc4da2b9289f43986f6802c77c5"
+    },
+    {
+      "id": "src_1cefbfcf195b5de27a291b34",
+      "title": "Ночь среди нигилистов",
+      "author": "Артур Конан Дойл",
+      "genre": "Рассказы и приключения",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_1cefbfcf195b5de27a291b34.fb2",
+      "size": 49008,
+      "sha256": "87211a318bc0c5a9f08c38dff5c14f1952ec49cfd93dedee3ddd1ab478120704"
+    },
+    {
+      "id": "src_2feed51a0057451824839088",
+      "title": "Зелёное знамя",
+      "author": "Артур Конан Дойл",
+      "genre": "Рассказы и приключения",
+      "translator": "Облеухов",
+      "url": "https://samsara3000.github.io/relit-library/books/src_2feed51a0057451824839088.fb2",
+      "size": 66383,
+      "sha256": "854217b191b24a8613fff12d95e750e7a30cfc8918555a1c517868c00d455ec7"
+    },
+    {
+      "id": "src_f6f662ee1df248e18448df54",
+      "title": "Владелец Чёрного замка",
+      "author": "Артур Конан Дойл",
+      "genre": "Рассказы и приключения",
+      "translator": "Облеухов",
+      "url": "https://samsara3000.github.io/relit-library/books/src_f6f662ee1df248e18448df54.fb2",
+      "size": 51072,
+      "sha256": "814c32b2822e2e5b83416dcda00ab9a4174352d6f98aa63cc040aa9718914f2d"
+    },
+    {
+      "id": "src_929c189a19b19eb124f095ab",
+      "title": "Чёрный доктор",
+      "author": "Артур Конан Дойл",
+      "genre": "Рассказы и приключения",
+      "translator": "Дубровина",
+      "url": "https://samsara3000.github.io/relit-library/books/src_929c189a19b19eb124f095ab.fb2",
+      "size": 72359,
+      "sha256": "1ce32ca451137af028eda9fa5ab3c94e36117fd20f5be24aee1f5b53ea40e4ac"
+    },
+    {
+      "id": "src_82d5eb9040df730f9335b916",
+      "title": "Бочонок с икрой",
+      "author": "Артур Конан Дойл",
+      "genre": "Рассказы и приключения",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_82d5eb9040df730f9335b916.fb2",
+      "size": 50847,
+      "sha256": "97ceb3cd33081ceb20333e2bec958128cb293ba7084aea69264f72c458751586"
+    },
+    {
+      "id": "src_854da83ba99632b586d61d11",
+      "title": "Последняя галера",
+      "author": "Артур Конан Дойл",
+      "genre": "Рассказы и приключения",
+      "translator": "Чистякова-Вэр",
+      "url": "https://samsara3000.github.io/relit-library/books/src_854da83ba99632b586d61d11.fb2",
+      "size": 30263,
+      "sha256": "82b26f76f1c8b671eec129ac194471c4e57ffd55e5b9228d984cba3391758738"
+    },
+    {
+      "id": "src_b9cbaf395b8b4d3293e2e895",
+      "title": "Серебряное зеркало",
+      "author": "Артур Конан Дойл",
+      "genre": "Рассказы и приключения",
+      "translator": "Не указан",
+      "url": "https://samsara3000.github.io/relit-library/books/src_b9cbaf395b8b4d3293e2e895.fb2",
+      "size": 40064,
+      "sha256": "23c38d8d908c2923e82ce9d42e44fd2dc0f5e1fef352523ca2bdac96ad06a654"
+    }
+  ]
+}

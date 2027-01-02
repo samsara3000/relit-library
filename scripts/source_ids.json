@@ -1,0 +1,1125 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "path": "docs/doyle/data/wiki/w19.json",
+      "sha256": "ad5ead90af507f648424f47420776e003512629d73728bb206c0dce3c743acd3"
+    },
+    {
+      "path": "Texts/Balmont/Translation/Шота  Руставели Витязь в барсовой шкуре.xml",
+      "sha256": "7e60e60948462ca4c7388bb5e6d38513d480710adf360427ccfbac9b807b9e1a"
+    },
+    {
+      "path": "Texts/Tolstoy_Lev/Анна Каренина.xml",
+      "sha256": "fa58c90a6ab712a399106abfb59cb3ac4dd7be7059d41581c9782d768aafc2ef"
+    },
+    {
+      "path": "Texts/Ostrovskii/Translations/Карло Гольдони Кофейная.xml",
+      "sha256": "e4793c294e7a2dd0e70221915ead12c7b9dd41d899bc7d2eef8aba8119ab321f"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w51.json",
+      "sha256": "a0d3063b43555e0f070df73cbdaecc69addb33f4c57082a7acd1fb2cc1718d93"
+    },
+    {
+      "path": "Texts/Zamyatin/Мы.xml",
+      "sha256": "8d059b42a1fef8f3d78542ddf15a67e013b1a84ac936479617e453c9b2acdbce"
+    },
+    {
+      "path": "Texts/Zhukovskii/Ундина.xml",
+      "sha256": "20bc625480660a2fc6cbeb392dcbb5c40a3794baa1bc5cb43b1f8bbcdc99739f"
+    },
+    {
+      "path": "Texts/Pushkin/Капитанская дочка.xml",
+      "sha256": "ef27bebcbeda25352f4869b3134167e3963fbfc6c253e10f5a02d43ef26f517e"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w54.json",
+      "sha256": "5b19f12b0316bcb82f8f72f89974fb3848ef72894700b02a3617ca9dac86d499"
+    },
+    {
+      "path": "Texts/Ostrovskii/Translations/Паришурама Дэвадаса (Баядера).xml",
+      "sha256": "26c813cea61dfb3d248e4cded92a5d61c78ef6b1737cc057f0648f1af731f9b9"
+    },
+    {
+      "path": "Texts/Zhukovskii/Наль и Дамаянти.xml",
+      "sha256": "5e040cdd18b8bbcdbee95d6cf3604650a3029bd7fd5d8f4216426e8809392757"
+    },
+    {
+      "path": "Texts/Zhukovskii/Рустем и Зораб.xml",
+      "sha256": "1c25eda77d39fdb6ce462d89096b26762bf6f7869b502a2dfe96baed354c1f6f"
+    },
+    {
+      "path": "Texts/Bryusov/Translations/Армянская средневековая лирика.xml",
+      "sha256": "f8c9ade05dd08534165459ff5b70d22585beac20df468a73f7ce240a57ba211f"
+    },
+    {
+      "path": "Texts/Balmont/Translation/Любовь и ненависть.xml",
+      "sha256": "dbb4ff08940232eec70fdd2cdfedc3dc6fb38bec2310419db492856969fa24bc"
+    },
+    {
+      "path": "Texts/Maikov/Translation/Песни славянских народов.xml",
+      "sha256": "a58e6403c0cf7d52ceecc029ce1747681d4119401e19a7d06f7cd2b349bd47de"
+    },
+    {
+      "path": "Texts/Khodasevich/Translations/Из еврейских поэтов.xml",
+      "sha256": "9a1b6429dc67b173c0e3eb6c9b72e494820f0989fef71a8cea5bf1d2ec815c2c"
+    },
+    {
+      "path": "Texts/Dostoevsky/Идиот.xml",
+      "sha256": "bb225b89a207fedb5a609aba0d31d572cae3a09d9d5d0474eeec708bfe9756f0"
+    },
+    {
+      "path": "Texts/Goncharov/Обрыв.xml",
+      "sha256": "ef9dc4e0363df3e2384c5d16df433f03baa3a36198fb351eb6b093d7a35cf1e0"
+    },
+    {
+      "path": "Texts/Dostoevsky/Бесы.xml",
+      "sha256": "1012fd7cee04068e77a3789ddcc494d0c2dc0468f741c77937799b143c56f73b"
+    },
+    {
+      "path": "Texts/Tolstoy_Lev/Воскресение.xml",
+      "sha256": "817a87d6097a4550d7ecb589efeae5368888c15c769e1cdd83a20ee258a784ad"
+    },
+    {
+      "path": "Texts/Kuprin/Олеся.xml",
+      "sha256": "19c8876ab59bf13875490350da5356f9ed1d3326da3fd3f9eb576bc2b392f130"
+    },
+    {
+      "path": "Texts/Lermontov/Герой нашего времени.xml",
+      "sha256": "b963b86af73eb50431a5315dd1cc8c85097b16772546ae84fa76aeaec98ead4c"
+    },
+    {
+      "path": "Texts/Turgenev/Отцы и дети.xml",
+      "sha256": "c700e88b5f3df81d58be169977f7d82eb69634b4e65e7a43a76cd689e019f1b6"
+    },
+    {
+      "path": "Texts/Artsybashev/Санин.xml",
+      "sha256": "ef392672683d7ec66a508bd8756734c784d5a283e39d3fe2797245cc150057ec"
+    },
+    {
+      "path": "Texts/Dostoevsky/Бедные люди.xml",
+      "sha256": "b1696c7e8e3c6ee42545aa2918b52ed902d4d561b80785e67f183df6227680bb"
+    },
+    {
+      "path": "Texts/Dostoevsky/Белые ночи.xml",
+      "sha256": "285f11bc27eddd9e7cb786ae32b2fbf000fa65ae693259f900336b9fd54d28e3"
+    },
+    {
+      "path": "Texts/Dostoevsky/Вечный муж.xml",
+      "sha256": "492be13bd8ec2ebfc5f0c314b3318895c71d50aa03ee379d51a94ffd8a19d58d"
+    },
+    {
+      "path": "Texts/Dostoevsky/Дядюшкин сон.xml",
+      "sha256": "84c953eff921399ac0532829218ffe5d0528907ddcd05c336f9c81a10095f5c3"
+    },
+    {
+      "path": "Texts/Dostoevsky/Записки из подполья.xml",
+      "sha256": "1f24f02a6ec9ec2158ca04ed1dccdde626b19f8c81117c01f5658adedb44b759"
+    },
+    {
+      "path": "Texts/Dostoevsky/Игрок.xml",
+      "sha256": "bacf69f89dfbf2231e989726ad57ba0d63122522807301c940706b5eeaf2e276"
+    },
+    {
+      "path": "Texts/Dostoevsky/Кроткая.xml",
+      "sha256": "8dc23a86c9c9639bad156d6579c4c7aea985a9601c71b23beff25e3e571de831"
+    },
+    {
+      "path": "Texts/Dostoevsky/Подросток.xml",
+      "sha256": "a957a4e197eb9b263a82001e44e0a0f523d50d14ec8cd77874b0f54beb71479e"
+    },
+    {
+      "path": "Texts/Dostoevsky/Село Степанчиково и его обитатели.xml",
+      "sha256": "60762d8b44d3cf7eee86dab516160fd151776add39a50682640fcccdfb942c67"
+    },
+    {
+      "path": "Texts/Dostoevsky/Униженные и оскорбленные.xml",
+      "sha256": "96f799622fc667d4fe50447260df4f46620c7b6de3b081ac4a133c8ddb192124"
+    },
+    {
+      "path": "Texts/Dostoevsky/Criticism /Записки из мертвого дома.xml",
+      "sha256": "58afda1139623a1a0eab12ca45dded7b00ef149e20b745733fd66aa0bec69d81"
+    },
+    {
+      "path": "Texts/Andreev/Рассказ о семи повешенных.xml",
+      "sha256": "bb799e6628a9d4e5711982406558e13c07beb85f526121df08215f0f883c9a88"
+    },
+    {
+      "path": "Texts/Andreev/В тумане.xml",
+      "sha256": "6ede45e68a4e13b764ae256552afd3d0d49dc0b92581f1ad644ec76fb6d88162"
+    },
+    {
+      "path": "Texts/Andreev/Губернатор.xml",
+      "sha256": "d85639b907324d3273ccc9abf9de41ec0cf6a36fecc5d4f025325cd760edcbf8"
+    },
+    {
+      "path": "Texts/Andreev/Жизнь Василия Фивейского.xml",
+      "sha256": "8484778b94b4a03b7e255371622f8b97fabbd874f3c7abba93d6dc1fafb620e5"
+    },
+    {
+      "path": "Texts/Andreev/Иуда Искариот.xml",
+      "sha256": "878ccae458b9e1bf36a6f375b3f6465097d6fd0f69084d0ab11d3a83ec30761b"
+    },
+    {
+      "path": "Texts/Andreev/Красный смех.xml",
+      "sha256": "d2f6203a35b1f5c9faae261f295a6c31a85a6614fd47e8af2567400c16cb34d3"
+    },
+    {
+      "path": "Texts/Andreev/Иго войны.xml",
+      "sha256": "3cde9b3ad030b661c411895b62066e5d677017dc29470bb65a3034a177400182"
+    },
+    {
+      "path": "Texts/Artsybashev/Рабочий Шевырев.xml",
+      "sha256": "ce25e13ff4b0db0145ad0f2ac0112eb5514eb78df16539c66c8bbb345c677c6c"
+    },
+    {
+      "path": "Texts/Artsybashev/Роман маленькой женщины.xml",
+      "sha256": "3409cdaa9f4eb136c28b550a1d8149a6f7193e2ffd6a82e7238088813e7df5ba"
+    },
+    {
+      "path": "Texts/Artsybashev/Смерть Ланде.xml",
+      "sha256": "2a8cc2db370f4c507603149b5d9a4f3f01921570a2584b252b7273f1aad0f6b5"
+    },
+    {
+      "path": "Texts/Artsybashev/У последней черты.xml",
+      "sha256": "c34164dd2d21ab7cc362c4db61f06b21c509bf17ae3bc2b3606be32efd1ce8a6"
+    },
+    {
+      "path": "Texts/Bestuzhev-Marlinskii/Аммалат-бек.xml",
+      "sha256": "24275dde70136a8a97db9c169ddd5f9553b3b7bac4c88293d8cd7604f28c20bb"
+    },
+    {
+      "path": "Texts/Bestuzhev-Marlinskii/Испытание.xml",
+      "sha256": "407d5fbf75828fd02f282baff685cb0cf5fe7ca5a29a3274abb2e9009bb94188"
+    },
+    {
+      "path": "Texts/Bestuzhev-Marlinskii/Латник.xml",
+      "sha256": "116ee7287697aedd6d08ab920054c2cf6c7335df511302b4848bfbcecc4d7745"
+    },
+    {
+      "path": "Texts/Bestuzhev-Marlinskii/Лейтенант Белозор.xml",
+      "sha256": "6cc532d1b5280263b6a2a8f19ca2acd4989f621567676605c518342603390cc9"
+    },
+    {
+      "path": "Texts/Bestuzhev-Marlinskii/Мореход Никитин.xml",
+      "sha256": "e65d73f0fff3e42acaa1fc24b7d7fa145224cbd910588e30e032d7fdb56fbc26"
+    },
+    {
+      "path": "Texts/Bestuzhev-Marlinskii/Мулла-нур.xml",
+      "sha256": "3eaa8a5bf86e76c693de1db67361f7cda79d0e2e96df37fa7d1063389c20acf1"
+    },
+    {
+      "path": "Texts/Bestuzhev-Marlinskii/Ревельский турнир.xml",
+      "sha256": "5e706470263b3d6eadf4782ed8e7825b58aa8c647de4433150197913252c6442"
+    },
+    {
+      "path": "Texts/Bestuzhev-Marlinskii/Роман и Ольга.xml",
+      "sha256": "7a4efc0311c03d3d3854c444ec028ad4e57b859dc7f3e0d70fc456b9c0116a46"
+    },
+    {
+      "path": "Texts/Bestuzhev-Marlinskii/Фрегат Надежда.xml",
+      "sha256": "b92b1755a88d333de38ebdeaffdebd6a623e84a71efb412cb9708af3de5faf10"
+    },
+    {
+      "path": "Texts/Esenin/Яр.xml",
+      "sha256": "637514f7033a3a5a56f2356b76f7343c0a04fcaaa164c1ff8b25a727b712a1fa"
+    },
+    {
+      "path": "Texts/Fet/Семейство Гольц.xml",
+      "sha256": "3d8818590e0c9345aa34efe704b808e32b6946ab50867ed323e402f36a13b5c9"
+    },
+    {
+      "path": "Texts/Garshin/Надежда Николаевна.xml",
+      "sha256": "f397fd92413724394623c1e07560cd2b492e92161afc57848e5e5df01f848455"
+    },
+    {
+      "path": "Texts/Gertzen/Кто виноват.xml",
+      "sha256": "11a81922e36f54e3c9ba8a1f7c632c9902d88370c4ae503dbbbd18b389f8a1e7"
+    },
+    {
+      "path": "Texts/Gippiyus/Чертова кукла.xml",
+      "sha256": "3b776c8388dcda6d6cfbc12eb6b0f2df7e4a57fb712cd80966f6314f0b14514c"
+    },
+    {
+      "path": "Texts/Gogol/Вий.xml",
+      "sha256": "66f631ecab3cd0131f294a4eec617d4f19de014f1833589ca2b4d307ac0d5a11"
+    },
+    {
+      "path": "Texts/Gogol/Невский проспект.xml",
+      "sha256": "c36b3145a77e8a6cd7f5d3517a05a851a1748de8d4f83ce6b528d884ddf846fb"
+    },
+    {
+      "path": "Texts/Gogol/Нос.xml",
+      "sha256": "9a445b7f43a9a8f6886dca8faa634578ea5b4899bb5721249a071d5d26d2505d"
+    },
+    {
+      "path": "Texts/Gogol/Портрет.xml",
+      "sha256": "24727aeac3b6952a7981160a85eb175e97ffe6741603ea8d0383a896f1e6197b"
+    },
+    {
+      "path": "Texts/Gogol/Тарас Бульба.xml",
+      "sha256": "1474ffa3e675eedbe89fe2c341a123042c7747e954fcbf658f61f5c8d094d970"
+    },
+    {
+      "path": "Texts/Gogol/Шинель.xml",
+      "sha256": "1236859158c709aec9ac81b3150300adf4386a16c6de38524c063a2a6cbaf096"
+    },
+    {
+      "path": "Texts/Gorkii/Бывшие люди.xml",
+      "sha256": "fa0d01e6467af548cb8e814c251d4619deeb1d91a6894cdb5333154504da6a79"
+    },
+    {
+      "path": "Texts/Gorkii/В людях.xml",
+      "sha256": "60df39c25716850077b9034fe5b2fbc861644d8a46799bd7269da77ec84f13bd"
+    },
+    {
+      "path": "Texts/Gorkii/Варенька Олесова.xml",
+      "sha256": "da121e90b3446ecc4780a20bd3a4ac630943c08aa0587dc239dd7d240cfb1ecb"
+    },
+    {
+      "path": "Texts/Gorkii/Дело Артамоновых.xml",
+      "sha256": "40edc08e4ed3b33e8acad42a989d3eb29777001c331a9e663bc7cce44343faa0"
+    },
+    {
+      "path": "Texts/Gorkii/Жизнь ненужного человека.xml",
+      "sha256": "e8dfd204750aca1c47dabb0b8ae8dc9759c15e04ba5ecb5ce894fbf8f5fa24fc"
+    },
+    {
+      "path": "Texts/Gorkii/Мать.xml",
+      "sha256": "46ee51c65c113cb4fe0440407be730c6c1e5ae3aa71a506085c7dbe0c0318ed0"
+    },
+    {
+      "path": "Texts/Gorkii/Мои университеты.xml",
+      "sha256": "9149ff32721225c86650b256e0e6a58c9d9c82d3db83322f9a2eaf9c694d6145"
+    },
+    {
+      "path": "Texts/Gorkii/Супруги Орловы.xml",
+      "sha256": "67327fd4ea237bfc0384b02edb575f6da8fd3a45f516134e2af27ee667b9419c"
+    },
+    {
+      "path": "Texts/Gorkii/Трое.xml",
+      "sha256": "8acc6bd2992fa0535505f73bba31f0031939c6ee2886cfb435bb16347cee9b80"
+    },
+    {
+      "path": "Texts/Gorkii/Фома Гордеев.xml",
+      "sha256": "dac034c4072dd67ef2384c31cf0eedb6759055a556af836379ea7f3a7d789c4a"
+    },
+    {
+      "path": "Texts/Grigorovich/Антон-Горемыка.xml",
+      "sha256": "f8071b9a618b42a49bcc572030755c9f25494e3c13896f5041e4e0e024fd50a5"
+    },
+    {
+      "path": "Texts/Grigorovich/Гуттаперчевый мальчик.xml",
+      "sha256": "7fde9105117b069142fae2c32aea5e000433db30e56c8110548aab2577193577"
+    },
+    {
+      "path": "Texts/Grigorovich/Деревня.xml",
+      "sha256": "8a2544898c3478c9d7547f8e8dda1a0f8b7dbe4e6fb203ea396b49bb5077b869"
+    },
+    {
+      "path": "Texts/Grigorovich/Переселенцы.xml",
+      "sha256": "2c0a716ca17eac456e3bd9bce196b86fc88ee331c2a38d83cbf9d5ca1064a563"
+    },
+    {
+      "path": "Texts/Grigorovich/Рыбаки.xml",
+      "sha256": "938548616ded12e23e5bee2353c854877c28014fa7febe86df0c99ff97da88a7"
+    },
+    {
+      "path": "Texts/Ilf and Petrov/Двенадцать стульев.xml",
+      "sha256": "db1bc894f116a927a8f2d03c2ccbb29edd3dd128e1e1b0c7750f5bb6dd8a4e4f"
+    },
+    {
+      "path": "Texts/Ilf and Petrov/Золотой теленок.xml",
+      "sha256": "b4e3e776797ea17d93a336a7735a45140177a59ea15f0774ef02297d716fb92e"
+    },
+    {
+      "path": "Texts/Ilf and Petrov/Светлая личность.xml",
+      "sha256": "c1f775f3053fecc5afc1be6007a2388c7052ac69f5334f23ec90596364232e4f"
+    },
+    {
+      "path": "Texts/Korolenko/Без языка.xml",
+      "sha256": "a17ec89348c667d490274f97fb782497c80300371bd8303fd5510b18abf45a4b"
+    },
+    {
+      "path": "Texts/Korolenko/В дурном обществе.xml",
+      "sha256": "76ffc202320cf78b7a3378c19803bfc33de489662d8b0a957975605423f4734b"
+    },
+    {
+      "path": "Texts/Korolenko/Слепой музыкант.xml",
+      "sha256": "c503be66c987abc7e072f20b5014dce7df9e266091b4a655996ce5ccd0edbb62"
+    },
+    {
+      "path": "Texts/Kuprin/Впотьмах.xml",
+      "sha256": "54f7b20de859d3445e29038e7926d34ec836a184fee416e46b290faf2a9c834f"
+    },
+    {
+      "path": "Texts/Kuprin/Гранатовый браслет.xml",
+      "sha256": "ebc7a239a72644033df4f5b8b302d7932f4d0e4ba242ab0d0192c5906c00973b"
+    },
+    {
+      "path": "Texts/Kuprin/Жанета.xml",
+      "sha256": "44518714edaca752a727df6a92624b4508f2b6345667de96f323b166b0e268af"
+    },
+    {
+      "path": "Texts/Kuprin/Колесо времени.xml",
+      "sha256": "9bff9c6884eb550ca5c88c6d6adf975796ba61113b9aa5ba04c8fdce6294d8bc"
+    },
+    {
+      "path": "Texts/Kuprin/Молох.xml",
+      "sha256": "fec78aba6cbcd9c4d281f19af2a48f93ad95953dbf9c51e729d6e2a96a4b46e1"
+    },
+    {
+      "path": "Texts/Kuprin/На переломе (Кадеты).xml",
+      "sha256": "5cdf1e11fcc50a4eb6b529636f2665ccf489873e0ca4830a44cde8f315810667"
+    },
+    {
+      "path": "Texts/Kuprin/Поединок.xml",
+      "sha256": "8d6b01d9e2e742561c0ce8dff51168f010e59b7f68861c0a8ac8554e797f4628"
+    },
+    {
+      "path": "Texts/Kuprin/Суламифь.xml",
+      "sha256": "57d3cb2a3b4bb68c296792322a346394d99a76f7b78535964a4c997ea6ed58ac"
+    },
+    {
+      "path": "Texts/Kuprin/Юнкера.xml",
+      "sha256": "7d08911ed262902e3f00f26de14c807db7e22bfe8d907e1de7cc825916f5c3df"
+    },
+    {
+      "path": "Texts/Kuprin/Яма.xml",
+      "sha256": "9f2b0177dfcd6acb9719fb2c5591b0714299d1ecfdd7a2da75c0bc76a3335e0a"
+    },
+    {
+      "path": "Texts/Odoevskii/Княжна Зизи.xml",
+      "sha256": "c8ea0d10766801dee31680ead8ac8e7fb8e94290abbd84884a4976ec87179e40"
+    },
+    {
+      "path": "Texts/Odoevskii/Княжна Мими.xml",
+      "sha256": "8aca7072a59e1f9576ef7da67303ec29f88b34b580ea77eb97d5ec4beb1ade79"
+    },
+    {
+      "path": "Texts/Odoevskii/Косморама.xml",
+      "sha256": "23ffbb8f2be05d9687ec516e1896c29f1b9a94e19d48b2aad809e687976ee91b"
+    },
+    {
+      "path": "Texts/Odoevskii/Русские ночи.xml",
+      "sha256": "074ffde3a47fd8fd6f84d9ec38fbb280576fd61bed2610d75b4e07dbdf41eae9"
+    },
+    {
+      "path": "Texts/Odoevskii/Саламандра.xml",
+      "sha256": "4c53ba665b1f1a0cee8f1a720ff83a68c555d1f94b17ae0fa01d35050420263e"
+    },
+    {
+      "path": "Texts/Odoevskii/Сильфида.xml",
+      "sha256": "31c2c41d9a119cd7ae36473d51203009e22b4f165a5b9c3f5bd0e2dca1bc5c33"
+    },
+    {
+      "path": "Texts/Pushkin/Пиковая дама.xml",
+      "sha256": "c0fafca94aa8ea2b3554e5400fe64472db0b817ccc4d8200950804c51b015958"
+    },
+    {
+      "path": "Texts/Reshetnikov/ Где лучше.xml",
+      "sha256": "523045bee1d60b7c43eaaf5a84e631854c181ce2d4a5d17f2a3f5e42db684cde"
+    },
+    {
+      "path": "Texts/Reshetnikov/Глумовы.xml",
+      "sha256": "c352f3249f518b25bb81e7dfa58f19c4907f867b8a079cd8883f73ef804d3b4b"
+    },
+    {
+      "path": "Texts/Reshetnikov/Горнорабочие.xml",
+      "sha256": "9c635655eb6f0b47ae078c5c1a43c608e1850b9524052dbce754298eb5807f6f"
+    },
+    {
+      "path": "Texts/Reshetnikov/Подлиповцы.xml",
+      "sha256": "458fcd3b563c36314a1851831c2cd585f2b12cf22a74273884638bc3c638006f"
+    },
+    {
+      "path": "Texts/Reshetnikov/Свой хлеб.xml",
+      "sha256": "a4839678ed407680f2d3ae1cf7f8fe0a2fdd9928efac89ed58d96d8d0f69bf9c"
+    },
+    {
+      "path": "Texts/Saltykov-Shchedrin/Господа Головлевы.xml",
+      "sha256": "5e6121a9734d9488e090eec2425bd2ebf96cdaa53986fe86d551ba561248e844"
+    },
+    {
+      "path": "Texts/Saltykov-Shchedrin/История одного города.xml",
+      "sha256": "25d9e81cf4111623e92728b89caaf59dd16c70d08dcc7eca20ea5b1b8c2f1730"
+    },
+    {
+      "path": "Texts/Sologub/Мелкий бес.xml",
+      "sha256": "2e5ce8ce11fb062699cd35da10d142ad4fce81e3aa3ef78ed0e0d728e6b9843e"
+    },
+    {
+      "path": "Texts/Sologub/Тяжелые сны.xml",
+      "sha256": "81ca3f1c28b9e39a4c0c2a86ca384d8de15393e32fc1d716387eb6c3a245ccdf"
+    },
+    {
+      "path": "Texts/Tolstoy_Aleksei/Упырь.xml",
+      "sha256": "f65bb4ef524df938e82db23f041b7aa39ab21ef0d16d83b8edcfdc530cbb6aab"
+    },
+    {
+      "path": "Texts/Tolstoy_Lev/Детство.xml",
+      "sha256": "a5172ec1a1942ef560bb8d173a199cd22c060488db76ce2a25660bbd7383dbb7"
+    },
+    {
+      "path": "Texts/Tolstoy_Lev/Казаки.xml",
+      "sha256": "fe149dbf335de5fc4d1c03b2268debf71b26b8d984ea919f44f88632eb46273f"
+    },
+    {
+      "path": "Texts/Tolstoy_Lev/Крейцерова соната.xml",
+      "sha256": "9d67d28b8f8ddb5065bd8cb854c40646aec290bd1fe04ee9cf6cb9ecdff9ab1b"
+    },
+    {
+      "path": "Texts/Tolstoy_Lev/Отец Сергий.xml",
+      "sha256": "e056716cb2180153a607e8fe44b30cac02823447fcdef1e437dfc3b26bdb4d98"
+    },
+    {
+      "path": "Texts/Tolstoy_Lev/Отрочество.xml",
+      "sha256": "fdfee93c7d3b9866883576adc28486ea52898589b1b4e789fd840db6bb7fe1e3"
+    },
+    {
+      "path": "Texts/Tolstoy_Lev/Поликушка.xml",
+      "sha256": "6a0ff31143e6bf8faefb0f5ec33e88d919cc749d830c445399f048c40e1c7aae"
+    },
+    {
+      "path": "Texts/Tolstoy_Lev/Смерть Ивана Ильича.xml",
+      "sha256": "aa6292d5246330fc2a67405634255a5538d2f83f840ba3470bd3d45638b5cd69"
+    },
+    {
+      "path": "Texts/Tolstoy_Lev/Хаджи-Мурат.xml",
+      "sha256": "ebb85d4ec74d3006231800f2e95c06fc35f61ddf142d87a2a9b83c5d069047a0"
+    },
+    {
+      "path": "Texts/Tolstoy_Lev/Юность.xml",
+      "sha256": "9a9d5b8e9a149aff369f0831495c6d006ca89de9bbc1087bfdce7159b2dc9993"
+    },
+    {
+      "path": "Texts/Turgenev/Ася.xml",
+      "sha256": "f2eedbc09961ab683a053ae7ac74c92cf4133d8ac27ef29927c801387f438b75"
+    },
+    {
+      "path": "Texts/Turgenev/Вешние воды.xml",
+      "sha256": "4e64f2ebd6635999d6e8471a595bdd1326ba314894499f1ca7359cf6f6b37d26"
+    },
+    {
+      "path": "Texts/Turgenev/Дворянское гнездо.xml",
+      "sha256": "35b9985af458ee014195e38035986b41e41184caa0b9408c0693dbfed51bea47"
+    },
+    {
+      "path": "Texts/Turgenev/Дым.xml",
+      "sha256": "ff0ea821356e5f686197de8cad6ec59a1e1b3a0c4d0591facc5ce495a1e4bb32"
+    },
+    {
+      "path": "Texts/Turgenev/Накануне.xml",
+      "sha256": "75200c307f5488b67248968e3ebfdc861fa6b4d97f12612949b72bff10dbe67a"
+    },
+    {
+      "path": "Texts/Turgenev/Новь.xml",
+      "sha256": "76d6a3c1da428b4591d2bb8e4846183b43fbb8dcfc3b1e4d4c64d96022fac916"
+    },
+    {
+      "path": "Texts/Turgenev/Первая любовь.xml",
+      "sha256": "fbd7aa76f5e78c7a8c53ed688ac0dc8a0bf11075539f285e283e5fa800e7d46b"
+    },
+    {
+      "path": "Texts/Turgenev/После смерти (Клара Милич).xml",
+      "sha256": "d34bba1d43bf49f711c74889b271813ea46d7b5bd7a4d13c7230f3b517819c62"
+    },
+    {
+      "path": "Texts/Turgenev/Рудин.xml",
+      "sha256": "4eeab9034ac2d22f285b4e3656aa52ed0d15dd198efffd50c02c8047445ca79d"
+    },
+    {
+      "path": "Texts/Turgenev/Фауст.xml",
+      "sha256": "ec3dff3c9bced767b51b1d5f4120d9d86fea8605e861341a7a762bf583d655ca"
+    },
+    {
+      "path": "Texts/Zamyatin/Алатырь.xml",
+      "sha256": "85bf4455da5d2f3d3a7c2ae3e9f3e783bcf4a6abff12d6d2cf85a45670dec39f"
+    },
+    {
+      "path": "Texts/Zamyatin/На куличках.xml",
+      "sha256": "ff5b14db325cbda88251438697d1c1c652414169c23ced8197efbafce6308f91"
+    },
+    {
+      "path": "Texts/Zamyatin/Наводнение.xml",
+      "sha256": "0fe9d0779024cd213cc2d54a9a398631f30b2492e1baca97884344d477a3daaf"
+    },
+    {
+      "path": "Texts/Chekhov/Plays/Вишневый сад.xml",
+      "sha256": "a70b2dfb14d38c1791297f704fdb8d5fffce8e0f5431e50c24339ecccc4a4a4b"
+    },
+    {
+      "path": "Texts/Chekhov/Plays/Дядя Ваня.xml",
+      "sha256": "c97e1bf0f8f646cf1288abed2f9e0a484a0b171aebd718d9c6ad09b4b16cf813"
+    },
+    {
+      "path": "Texts/Chekhov/Plays/Иванов.xml",
+      "sha256": "73e35a3c18f5e34f344420d168762ccfbc0e82e163c467870cacf82686accbd0"
+    },
+    {
+      "path": "Texts/Chekhov/Plays/Три сестры.xml",
+      "sha256": "4b2c6ef900e23e36637386261f8b4e29a1da814025d7029fff039e6a2afb154f"
+    },
+    {
+      "path": "Texts/Chekhov/Plays/Чайка.xml",
+      "sha256": "bea45197ef14de02285933388729c5a12b8c817d1999afdc66b213003caa516f"
+    },
+    {
+      "path": "Texts/Andreev/Анатэма.xml",
+      "sha256": "c201f1af9c661fef5f49e3c687dc49069d2a548e776ad71bbec3a677d50b56c8"
+    },
+    {
+      "path": "Texts/Andreev/Анфиса.xml",
+      "sha256": "d544c16f02a9df9f9c00ef6e8cc62fbe7a143e4c9550a7c242ef9d32503b51bb"
+    },
+    {
+      "path": "Texts/Andreev/Дни нашей жизни.xml",
+      "sha256": "a4c0b33413b241b13a699d518f5a2006eb5bcd604853d90fc91e0df6d17ce850"
+    },
+    {
+      "path": "Texts/Andreev/Екатерина Ивановна.xml",
+      "sha256": "d364ac60dcd92afcd256b5be4c98f284d71aa98d414bed2e847429528af6f42a"
+    },
+    {
+      "path": "Texts/Andreev/К звёздам.xml",
+      "sha256": "5a7952805ea0cb9bb6abb380af3d2756b6ffad7313ca3a4ae20eaf50419109af"
+    },
+    {
+      "path": "Texts/Annenskii/Лаодамия.xml",
+      "sha256": "d1d3425a7f8583fd4c430e5dc937c4ae237168db8c8bced52996a35ac0657489"
+    },
+    {
+      "path": "Texts/Annenskii/Царь Иксион.xml",
+      "sha256": "960af7b7e94d9744a41eb9043d44e20b0ff6e78ad95150b4fc3d99937e477d0a"
+    },
+    {
+      "path": "Texts/Artsybashev/Ревность.xml",
+      "sha256": "2065c40f2a8c9937db1b628fea1fb193429fb03f933443dde56d8a4054a0f626"
+    },
+    {
+      "path": "Texts/Blok/Роза и крест.xml",
+      "sha256": "b318b9379b40e40ebf6955eb6040d439f95f4abab3ff70dc6c976f8a68621fe9"
+    },
+    {
+      "path": "Texts/Gippiyus/Зеленое кольцо.xml",
+      "sha256": "78c26868149069b05e4100c569acc5597cfe24568a6aa21ec1baefe5f407b8af"
+    },
+    {
+      "path": "Texts/Gogol/Женитьба.xml",
+      "sha256": "edd900447ad33d50a617f204b5e92e342026348433e422f2aafa790f33a77ea4"
+    },
+    {
+      "path": "Texts/Gogol/Ревизор.xml",
+      "sha256": "6f6c30f7a72bad9cdbe87783365d327c3152f32813458435c971f3aeadf89002"
+    },
+    {
+      "path": "Texts/Gorkii/Варвары.xml",
+      "sha256": "61cb0f9b6252edb8c8e6b12264a7a1d5339e853baab27629012574a4d88b6492"
+    },
+    {
+      "path": "Texts/Gorkii/Враги.xml",
+      "sha256": "34cbdb0a0d4e12fccd6725a8494c2c9a59ff9075dd521483b7d63f7e1bb8d306"
+    },
+    {
+      "path": "Texts/Gorkii/Дачники.xml",
+      "sha256": "818506a5186917af1c178ba5115f347235dd5bb4bba8b1af78ec460a0382d6d4"
+    },
+    {
+      "path": "Texts/Gorkii/Дети солнца.xml",
+      "sha256": "7db126db755777d8d6ff8d26ef6979c4229c63490609fd37842707f7abdd354d"
+    },
+    {
+      "path": "Texts/Gorkii/Мещане.xml",
+      "sha256": "543ea7d12b7be7db85f7752423f655d73dff057bfc582a2d198d34013386f351"
+    },
+    {
+      "path": "Texts/Gorkii/На дне.xml",
+      "sha256": "421c6c6e9ca627bf26686a5d8bd74666c9446ebe0510e1f985cc57b2764713a2"
+    },
+    {
+      "path": "Texts/Griboedov/Горе от ума.xml",
+      "sha256": "bdd481e1568c595a255b0f9b40a1444069db3fedfb9fa081ff728123dd9e712d"
+    },
+    {
+      "path": "Texts/Lermontov/Маскарад.xml",
+      "sha256": "561d76c26d7b8d437168cc5931e9ada9c03d6895518113901fd21a7fb6532e23"
+    },
+    {
+      "path": "Texts/Mayakovskii/Баня.xml",
+      "sha256": "9c0e06ffea1dc814519d7130751072e805271383849f1d13a2cbd23e164300d0"
+    },
+    {
+      "path": "Texts/Mayakovskii/Клоп.xml",
+      "sha256": "a35a5d2a0fe27645e6481372cffa9ff3a5198cb8ba7ed2c42d7edc1998e4f118"
+    },
+    {
+      "path": "Texts/Mayakovskii/Мистерия-буфф.xml",
+      "sha256": "72dd3e42b6c53866e932043aff66d4996b4179044e3be159762168157be592d7"
+    },
+    {
+      "path": "Texts/Ostrovskii/Бедность не порок.xml",
+      "sha256": "2bafd3fce3f8f76573ed0e4a4566b172cd0d0349103805ecbbce225c317f13a8"
+    },
+    {
+      "path": "Texts/Ostrovskii/Без вины виноватые.xml",
+      "sha256": "57269be72188dbee927be3509501ee5a4e700c4bbcb8861b3abc69ecac61ea82"
+    },
+    {
+      "path": "Texts/Ostrovskii/Бесприданница.xml",
+      "sha256": "7bb0d30e5838206f2a8106ba1680cf1db490d33361b7233fa91c7c9a858fbcca"
+    },
+    {
+      "path": "Texts/Ostrovskii/Бешеные деньги.xml",
+      "sha256": "9e9ff3ab99968ce000818bfc6a347345065aadc5914b2869e2913691742c951b"
+    },
+    {
+      "path": "Texts/Ostrovskii/Волки и овцы.xml",
+      "sha256": "801f72c736c6a303f371af9d614d1526f333d7166a6f9162b0033553d8d62e82"
+    },
+    {
+      "path": "Texts/Ostrovskii/Горячее сердце.xml",
+      "sha256": "a0eecd3d51201613ba530da6e5058dc0b33531a4b3a57f54ffd98532f3eed40b"
+    },
+    {
+      "path": "Texts/Ostrovskii/Доходное место.xml",
+      "sha256": "f8a9474c0c5555f5adf9a66fc834ac819a4d7376ef718414d40377925956141c"
+    },
+    {
+      "path": "Texts/Ostrovskii/Лес.xml",
+      "sha256": "cb3952e3ae499a9305f7abe67ed25d6e925161141e2e15479b645455510b3193"
+    },
+    {
+      "path": "Texts/Ostrovskii/На всякого мудреца довольно простоты.xml",
+      "sha256": "91958360abe47f26406a62ad354bee3ffbecd4a97c0e8649d90c907b029379c7"
+    },
+    {
+      "path": "Texts/Ostrovskii/Не все коту масленица.xml",
+      "sha256": "3a9790d1ab77accbf281fdae73bb14b3d8570714708bd0424ad52e1e8c3f947b"
+    },
+    {
+      "path": "Texts/Ostrovskii/Последняя жертва.xml",
+      "sha256": "db45b24a279a916eeb0444d65b5261341828bdd1e31211d1cdea286c15b998a7"
+    },
+    {
+      "path": "Texts/Ostrovskii/Свои люди - сочтемся.xml",
+      "sha256": "3ed9d882359a1e9dd0685e9c1aec18cb55e1689bd12fd56913f760e2019daf0f"
+    },
+    {
+      "path": "Texts/Ostrovskii/Снегурочка.xml",
+      "sha256": "b391c29d13426aac07a5d3f8431c743adc01983220ef556a9f8da492ec1f9ee5"
+    },
+    {
+      "path": "Texts/Ostrovskii/Таланты и поклонники.xml",
+      "sha256": "b2be490f2a36e1ddfb4038a1f5ba711886f10c86760297093eeaf4971a11d4d5"
+    },
+    {
+      "path": "Texts/Pushkin/Борис Годунов.xml",
+      "sha256": "341a643a2b7558a5648fc5b6522dcf8494c40b93fc79e250eb505f280c38fe83"
+    },
+    {
+      "path": "Texts/Sukhovo-Kobylin/Дело.xml",
+      "sha256": "59c207eb3608e5372a05469d40cfe58193c31b555e73a132026941d010a725d4"
+    },
+    {
+      "path": "Texts/Sukhovo-Kobylin/Смерть Тарелкина.xml",
+      "sha256": "d5c4753ca0d738f13bcd38f29f45b236e9c46dccf4bd43a8a264f7dcaf8621e4"
+    },
+    {
+      "path": "Texts/Tolstoy_Aleksei/Смерть Иоанна Грозного.xml",
+      "sha256": "e54f2477a63ac837988d8a3ca288aa5d79a9edee86674bbbba102f5d645904c5"
+    },
+    {
+      "path": "Texts/Tolstoy_Aleksei/Царь Борис.xml",
+      "sha256": "6cc927ed9e9ed25f3d52f81a6886d8c47841639b6146346b0b564a27dc47433b"
+    },
+    {
+      "path": "Texts/Tolstoy_Aleksei/Царь Федор Иоаннович.xml",
+      "sha256": "54a2f4eaca6148cf5b2e956bee902a5b030e15e6d39809bde96ef40196c0e816"
+    },
+    {
+      "path": "Texts/Turgenev/Месяц в деревне.xml",
+      "sha256": "f214de21cd7f16fd594706aa42b43606672b89e5c514a0266100c810dcec4fba"
+    },
+    {
+      "path": "Texts/Turgenev/Нахлебник.xml",
+      "sha256": "944b72411f51f480cf30c2fbb9180b7dd77cfb53d145161b124f745c461cb97c"
+    },
+    {
+      "path": "Texts/Turgenev/Провинциалка.xml",
+      "sha256": "a718169660dee09e6ca26a3df498d232c98366a12429fd571a5722fde92ab0ee"
+    },
+    {
+      "path": "Texts/Aksakov/Аленький цветочек.xml",
+      "sha256": "fbadb73ce350ab424711bc486a96838db80c4a53365276303af2dd6145902839"
+    },
+    {
+      "path": "Texts/Andreev/Ангелочек.xml",
+      "sha256": "a5a5774b09f06196a4858b78ee7b2c38480258139da7cb672790dd5b5194b69b"
+    },
+    {
+      "path": "Texts/Andreev/Большой шлем.xml",
+      "sha256": "e9b2be88521e0eae07b89eb5460580e9d455812b331766789a54af04632a563a"
+    },
+    {
+      "path": "Texts/Chekhov/Individual Stories/Дама с собачкой.xml",
+      "sha256": "a2b38fab27d6fe492f988d1ef27e9491e730f503b4b4630e0e6bb131286c54f3"
+    },
+    {
+      "path": "Texts/Chekhov/Individual Stories/Ионыч.xml",
+      "sha256": "a1a700762e10987c2e66201a7ff80500795fdb91e11ad47901365f897a46146b"
+    },
+    {
+      "path": "Texts/Chekhov/Individual Stories/Каштанка.xml",
+      "sha256": "ebae0c48db13fdfdb3d1fe37017a49582db7b64ed0687d4474f3f9ef480628e3"
+    },
+    {
+      "path": "Texts/Chekhov/Individual Stories/Степь.xml",
+      "sha256": "778bb1fadb543ce463ff96a33a8645566ab37d02e253d41ac8e55fc3a63da522"
+    },
+    {
+      "path": "Texts/Dostoevsky/Крокодил.xml",
+      "sha256": "f321e5e85cf18928e728124bb78030364f5b67daa0b0314c5fbab93d39cde5e5"
+    },
+    {
+      "path": "Texts/Dostoevsky/Маленький герой.xml",
+      "sha256": "2d049603f12037c34052e49e657847a0b28bdb1a0755c60835e3812291b096fe"
+    },
+    {
+      "path": "Texts/Dostoevsky/Скверный анекдот.xml",
+      "sha256": "458178c2e16f18bbec54a9913a9ae65c2b585b595635d33a035fb8cfdb2510d2"
+    },
+    {
+      "path": "Texts/Dostoevsky/Слабое сердце.xml",
+      "sha256": "e20c43ab0b45cf3b0cf8519ba3efe7db4256f18d08511e3171eb4de63ea4c788"
+    },
+    {
+      "path": "Texts/Gorkii/Коновалов.xml",
+      "sha256": "bff174d6b945335026f2749ac931f8300c13e212482e183838ac3fc809abe0e5"
+    },
+    {
+      "path": "Texts/Gorkii/Мальва.xml",
+      "sha256": "d63ea6564005106c8112d8bd0f6e693f82d72cc1b269614427dfae361d82fa77"
+    },
+    {
+      "path": "Texts/Gorkii/Русские сказки.xml",
+      "sha256": "3e772d78e251a389705b8bbd13a25755485843bcdf73efac04e9b7148926d6c9"
+    },
+    {
+      "path": "Texts/Gorkii/Сказки об Италии.xml",
+      "sha256": "b425f1bfc7a9106fff0bec35528298507388078dfe524bc43434e329ae6fa5d4"
+    },
+    {
+      "path": "Texts/Gorkii/Старуха Изергиль.xml",
+      "sha256": "6d99af3341d7614811463f14f461c2f4d8b13c0a770f2d9abac6303744cdbd72"
+    },
+    {
+      "path": "Texts/Gorkii/Челкаш.xml",
+      "sha256": "a2406f3ba91a946381eb62f159476c60984af0fbe3304801d07bc25f0c212b87"
+    },
+    {
+      "path": "Texts/Korolenko/Река играет.xml",
+      "sha256": "83e3423a5d934229b713c89d509f1ed052787d0c7f04e68be067a23bc7ef225b"
+    },
+    {
+      "path": "Texts/Korolenko/Сон Макара.xml",
+      "sha256": "101da9b9e47a68b9e9d4b516a3c8407db0c8a2b07da7d00e6f0a5fdb4b1c5f63"
+    },
+    {
+      "path": "Texts/Kuprin/Белый пудель.xml",
+      "sha256": "ec3236642f990c768925b0dcb0ff7d709fb7797825cb4b371c393ab822ed52bc"
+    },
+    {
+      "path": "Texts/Kuprin/В цирке.xml",
+      "sha256": "67fcc003ebca8994555820832adc8772992e04728f90dfbd41627b4d4a60c313"
+    },
+    {
+      "path": "Texts/Kuprin/Штабс-капитан Рыбников.xml",
+      "sha256": "0935237aebe0ddd962e261c929a962ece6116df4d30c796b42904da9eee1f08d"
+    },
+    {
+      "path": "Texts/Odoevskii/Городок в табакерке.xml",
+      "sha256": "b62909a9dbfe48cec1b9bbe5e313bf4e48c5f269187f437dc3430128e4e981cb"
+    },
+    {
+      "path": "Texts/Pushkin/Сказки.xml",
+      "sha256": "a22fd4be4dce0982058971cefe936205e58e4ce378be013c9b085dcda040f39a"
+    },
+    {
+      "path": "Texts/Tolstoy_Lev/Альберт.xml",
+      "sha256": "50a54c9037a97434caa151eb5f47ebe175bf6ed98a1843afb2e5b62fb3bf02bc"
+    },
+    {
+      "path": "Texts/Tolstoy_Lev/Хозяин и работник.xml",
+      "sha256": "9f3b8768b71175a5141e8022b54125998cd833a2955cf6a27107f7cb92b4ac18"
+    },
+    {
+      "path": "Texts/Tolstoy_Lev/Холстомер.xml",
+      "sha256": "b7a0abd88032ab65aa37f33e20c3cfa1a2c006fb6c4e425c28e9f6901f84cfed"
+    },
+    {
+      "path": "Texts/Turgenev/Записки охотника.xml",
+      "sha256": "67fb77cca440cd928a6257b198c38ca8b8be3ba4b4381c926650fda41a0a244f"
+    },
+    {
+      "path": "Texts/Turgenev/Муму.xml",
+      "sha256": "035b56d86fbf62a20a40310080b9d58d300c5919bd66c04eed2d5eb95dbc7e0b"
+    },
+    {
+      "path": "Texts/Turgenev/Призраки.xml",
+      "sha256": "c19f31b48469a7489ad63bb5dc45ec7ccede92a5f2cfbd1cb1f3e303e5afc3f6"
+    },
+    {
+      "path": "Texts/Annenskii/Кипарисовый ларец.xml",
+      "sha256": "02112d2cff79cc7563c3cc4c372b1876fa3e9668869b390243b2bb8d2270f9e2"
+    },
+    {
+      "path": "Texts/Balmont/Будем как солнце.xml",
+      "sha256": "97a2ae418a0958b21233f00a2fbb629bff163be7ed0e5991502013b6116262fe"
+    },
+    {
+      "path": "Texts/Balmont/В безбрежности.xml",
+      "sha256": "43a450917040b323897c7ee4c5d6a095f1b94b727b0a68b9ac3527f4a44892ac"
+    },
+    {
+      "path": "Texts/Balmont/Горящие здания.xml",
+      "sha256": "255a66dfb9bff474e34fb62882b62f3fc5bf4d8b72a49a00a03cb212e86ffd32"
+    },
+    {
+      "path": "Texts/Balmont/Литургия красоты.xml",
+      "sha256": "7ada41b8711c0d2dab4a5499283d6570dcc54238af4778c828c005cf9f3ecfc6"
+    },
+    {
+      "path": "Texts/Blok/Двенадцать.xml",
+      "sha256": "dcf1b597447b9442aec3282dd99fee2c3a98cbc85a5cc3bbccff070c0f7b0d0d"
+    },
+    {
+      "path": "Texts/Fet/Вечерние огни.xml",
+      "sha256": "45953b29da4dd81b234d9cced1ad6b535370d150e26a4e783127361c8c93435f"
+    },
+    {
+      "path": "Texts/Mayakovskii/Хорошо!.xml",
+      "sha256": "67c26e63cf6c92bbbdf1b386736f9ea32104e57090ed97844eafa5fdd2941267"
+    },
+    {
+      "path": "Texts/Ryleev/Войнаровский.xml",
+      "sha256": "5a2b857a1b43514bf6e84615e96f68d1cb02982cf832923b1a8bed8a38664fe7"
+    },
+    {
+      "path": "Texts/Ryleev/Думы.xml",
+      "sha256": "3946e47ea5e9402647005899b2d19a6361b9715b8cd798d396ffb4fcf743629f"
+    },
+    {
+      "path": "Texts/Sologub/Пламенный круг.xml",
+      "sha256": "5087e48b44058d0aa03700b64d7c29b42d1a5ddec0c0fb4a413ec10ac3747dff"
+    },
+    {
+      "path": "Texts/Aksakov/Семейная хроника.xml",
+      "sha256": "9734e47aadcd1140a29bc14dbd750a836d51aa4fc33f3bf702b69409f1b9be5e"
+    },
+    {
+      "path": "Texts/Balmont/В странах Солнца.xml",
+      "sha256": "3c175533fac47731721fe2d85fbf03cc5c39ed82a3ff38947259ce7d142b5e7e"
+    },
+    {
+      "path": "Texts/Ilf and Petrov/Одноэтажная Америка.xml",
+      "sha256": "0b43c2fad09e1d4816b5e3df5cf429b89bf66050ca9bdd852fb1180ca4cbf210"
+    },
+    {
+      "path": "Texts/Khodasevich/Некрополь.xml",
+      "sha256": "ef16d6e4690de210bb458c7711c0c42f7fbb3f6d0568ae67a6d2b009a39ad7fd"
+    },
+    {
+      "path": "Texts/Tolstoy_Lev/Исповедь.xml",
+      "sha256": "6fa5efa064a39b00a62929b1c73921f2de8aafc45530888b0dc2a25462d6bb4d"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w60.json",
+      "sha256": "7f3645e41c4b2435d2f6db7c9d2662e2e71413eb1f626d6d69e1f6be481d4826"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w65.json",
+      "sha256": "d80e584241b7e776427b9b053e1ed4653710d61d4bae15dd9b2a0185afc3c004"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w67.json",
+      "sha256": "b623d605698badb5fe079efccb08f1e2b103081084277ba7c2f12c464eeaefaf"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w48.json",
+      "sha256": "42af3ae3659c349f97ff72ca905dda5ed0d7537d8183ea106368ae87e35b03f2"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w62.json",
+      "sha256": "4782b7f315a41f5ffb1b52737f64431788893cc4459f41463e791a9722d89e34"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w00.json",
+      "sha256": "012036393353b93ff59bb57a5dc2b6dbaee5feadbca2f3f1d7c898af7c52aadb"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w01.json",
+      "sha256": "b2c842b7a331dc85d027b55d59f52747a376406ed3eb376a1d42d743639f63ce"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w07.json",
+      "sha256": "87b1c8a4f7aef174eb608ef99b4f1c9352d620e144bc3767669bd9d721baded7"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w02.json",
+      "sha256": "fdabb7c58e1552ca22cd7d6d25a138b838a1ed913263e9ae67d8bd5e251f26d3"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w05.json",
+      "sha256": "eed041e1c58c75a1a1fbb8593078f18b5f41a691566fb3ca87a8c149e5761cec"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w08.json",
+      "sha256": "53fe4213bb77bec5468c3b07eb945fff40acfc0c74864aa4a79472ac018f8caa"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w03.json",
+      "sha256": "015c059197cee31e51751a69d05964a6b8c6a72085b0ab5271dff09fd3eb1bbc"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w09.json",
+      "sha256": "65968ec54bd9685a9e95139e4668f603151c3b02a4e5f1a3837b8bc3857de59d"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w12.json",
+      "sha256": "1cf5832ddc2953c8c0c4139e62ac34d9953c89e4ff977500307cebac38ab3670"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w14.json",
+      "sha256": "f91fbfdc590a55e7bfcf868039bbbd5ee9535d31e9e7430d3601823132270903"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w10.json",
+      "sha256": "970fc1985d3fae2b9f9179eba862069ab671080460bc8690e3ce032bddd98b06"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w16.json",
+      "sha256": "34e1bde871a81b9aa39e82ba9085111135639722b92dfb8ca610fd2be8086b4f"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w11.json",
+      "sha256": "52bd930c78aae6eb2bd4a65a559733a4ddfef61b54becde93ea0b6d9a48d40ad"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w17.json",
+      "sha256": "004c428c90841246e67b8c34b4cdf0a1b0dcf875d357798af2d3b1288799134d"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w22.json",
+      "sha256": "167cecc4c0da6cf125826df6ff6c447f94cc8658800217f65160acf9c8e4a21e"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w21.json",
+      "sha256": "4b1700edee8298ec764b24a87965d8ec5cb0e3d4befd6f7c4f7c5ad33391b3a9"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w20.json",
+      "sha256": "12b1d99464c010fba0fe380b8fc7dc77bfc13db7bd39e87d47187cb072a5f7b7"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w31.json",
+      "sha256": "3aa370391f8117a88010ea554ffce1410392f1328153bd84acfc7f01444f0f82"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w29.json",
+      "sha256": "cd4e33e408cc2babbdef286c642a8d78bc5026273a69a829af9e61518b4a43b2"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w23.json",
+      "sha256": "60377d5b629b021fc80c53bd9971f6cb340b2f487cf6ec20385856e3b8d9c4b9"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w28.json",
+      "sha256": "053defb9e5082d78d532c45a9de0cf4eb2980b695059b172456c6ab19337f820"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w32.json",
+      "sha256": "fcde1fa0cde2897cbd6633c0ad289c276d557d131a04fcfa6c65b302db08080a"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w24.json",
+      "sha256": "24c2795406078fdbd221cb02f62b353e42d6238a22311efb7567918c078428a9"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w26.json",
+      "sha256": "c5e76cf5efc8ae7cfe8eaf794dbc0c75500e9a751b2b970cbb672d03bd9722ec"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w35.json",
+      "sha256": "3357ec3ec0bde69749dc063aaf5f258e4ca1ba4b234bf4029ac364c93aec773f"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w34.json",
+      "sha256": "e86ecfa51f63792bb27dacf525948de3ca9e32dcd89f509ff4a3b22c23cad63d"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w36.json",
+      "sha256": "6f32634bad5758f1ac04b0cd5d4b09b2b696f632b02617b6eae50460686d6f1a"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w37.json",
+      "sha256": "9b4c37ef45e6dfd03196ff981788f44e2566756153a96fb05751a634fcabbece"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w63.json",
+      "sha256": "383380885282cdd29ba361e12470c77d3b5dd0e146f2065915116bd9afeab9bb"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w58.json",
+      "sha256": "22e1476cb74dc457601f85366fc56f75c1ea7675e0c1c203da28a24c633c943d"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w56.json",
+      "sha256": "e3587c9939ff771177c66c19126740cc43c1b33a62468dbea86c23543654cba1"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w70.json",
+      "sha256": "891fedcae59d7d897464ce38c59ec701bdc52e1d5fb2ca5ca7089cb24c3f0409"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w59.json",
+      "sha256": "3016cd6bed81153523298e516c52b1d7832357dfe9de4f41eb7b9ce01e4af618"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w47.json",
+      "sha256": "2da438fbca52eb5097f1f0720bbd0dfeb51660d238e9c336d0706de4cef87b24"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w44.json",
+      "sha256": "6430b3ed0b6e9cfde903473b0e8551340c8251728178c060e9abc8817f25e77e"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w57.json",
+      "sha256": "1cefbfcf195b5de27a291b34ecbeb973cbd0a584c7b0a73b946c28bca9d01a73"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w52.json",
+      "sha256": "2feed51a00574518248390883f3b033af85e04bc2e7e30e21609cc85f69f28aa"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w39.json",
+      "sha256": "f6f662ee1df248e18448df54e9dd5868b7974acbfb5e39d354628171c9dc0c41"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w72.json",
+      "sha256": "929c189a19b19eb124f095abac79b900b651a09da32c8dee3f3781ebef7b3d27"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w46.json",
+      "sha256": "82d5eb9040df730f9335b916966116a0a41c8b3180502fc9ba6bc10c4feac217"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w64.json",
+      "sha256": "854da83ba99632b586d61d116e129dd829e83dc40ccd1eb5483b57e34b7816ef"
+    },
+    {
+      "path": "docs/doyle/data/wiki/w66.json",
+      "sha256": "b9cbaf395b8b4d3293e2e895a1543e5f28831c922eaa5aa92903df0727315a62"
+    }
+  ]
+}
